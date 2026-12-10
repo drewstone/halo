@@ -1,4 +1,6 @@
 {
+  "device": "cpu",
+  "gpu": null,
   "stories": 100,
   "tokens_scored": 21121,
   "sum_nll_nats": 29548.31987161712,

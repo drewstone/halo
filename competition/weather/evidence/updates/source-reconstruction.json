@@ -1,0 +1,86 @@
+{
+  "build_steps": "source/BUILD.md",
+  "corresponding_source_manifests": {
+    "7zip": "https://github.com/ip7z/7zip/tree/d3296e39e1f1f92c7b41c0c3848e65640428d42d/C",
+    "libzstd": "c01ae78b0467ea7153881ba297ca814e9df10852e97cd89778da6ace8557ebdf",
+    "xdelta3": "5aae397299ef57052c4b305c2123468b65fcf37837a3e543c0048bb3eb99ce8c",
+    "xz-utils": "a9d6c2e7561c928d75594277a3b9f2ffe3b61293d272e282aab5110de18d0109",
+    "zlib": "01d8c26d0549eacbbd65bc4b51c076c407e9e429d081e4d472a13ec499ec2a3a"
+  },
+  "exact_native_builds": {
+    "libqwen.so": {
+      "rebuilt_sha256": "0770616e85ad16f0d297b05dad50b8223e9a86a920199a7d12c4327353dedaca",
+      "registered_sha256": "0770616e85ad16f0d297b05dad50b8223e9a86a920199a7d12c4327353dedaca"
+    },
+    "warm_ppmd": {
+      "rebuilt_sha256": "6584a7c61dd8249990030d56d7297f99351d25c311f42ac6568557104fc84f9a",
+      "registered_sha256": "6584a7c61dd8249990030d56d7297f99351d25c311f42ac6568557104fc84f9a"
+    },
+    "zstd_decode": {
+      "rebuilt_sha256": "2b66ea21bda69c6d4e350a9bfb4cd8d4a20d9dbfb571794364d265ff88f255ee",
+      "registered_sha256": "2b66ea21bda69c6d4e350a9bfb4cd8d4a20d9dbfb571794364d265ff88f255ee"
+    }
+  },
+  "exact_published_distribution_packages": {
+    "liblzma5": {
+      "deb_sha256": "5bcf5da2339331e21d3f42a831e82c61c54c6b2f29804010e8d59abd0ae52167",
+      "deb_url": "https://archive.ubuntu.com/ubuntu/pool/main/x/xz-utils/liblzma5_5.6.1+really5.4.5-1ubuntu0.4_amd64.deb",
+      "extracted_file": "usr/lib/x86_64-linux-gnu/liblzma.so.5",
+      "extracted_sha256": "26b37d25f7ca2a2d348de8ecabacda12e921cd933b21fa069a179760db77219d",
+      "version": "5.6.1+really5.4.5-1ubuntu0.4"
+    },
+    "libzstd-dev": {
+      "deb_sha256": "9c5d4428904e88e691e82ee4a810161c1ded1037a139b7c4aabeeb6742ad6faa",
+      "deb_url": "https://archive.ubuntu.com/ubuntu/pool/main/libz/libzstd/libzstd-dev_1.5.5+dfsg2-2ubuntu0.1_amd64.deb",
+      "extracted_file": "usr/lib/x86_64-linux-gnu/libzstd.a",
+      "extracted_sha256": "546d003179c63ea30f481260011a89327ede91a66c693e9952eae475b6b4c6ec",
+      "version": "1.5.5+dfsg2-2ubuntu0.1"
+    },
+    "xdelta3": {
+      "deb_sha256": "211bf0fe07f1bb95870dd6da981f56c2e17237286b261f1fe2d77d34ff1f106e",
+      "deb_url": "https://archive.ubuntu.com/ubuntu/pool/universe/x/xdelta3/xdelta3_3.0.11-dfsg-1.2_amd64.deb",
+      "extracted_file": "usr/bin/xdelta3",
+      "extracted_sha256": "dc6bdc6ee86b2b3e389c937610c0b2508e31ca53c197de6f9c176909c546a846",
+      "version": "3.0.11-dfsg-1.2"
+    }
+  },
+  "license_and_notice_files_sha256": {
+    "licenses/LICENSE-CODE": "87a3f091ec773f0f8bae6652cfe07cbc3c2167a774c955b4275de01eaeafeaaa",
+    "licenses/TinyQwen-MIT.txt": "6b5c6beb1f335234d5833ef880de6e47fcb661961b94ebd997a49d5a3d9c6b41",
+    "licenses/TinyQwen-NOTICE.txt": "ac75dca61745dc2421c2ddb59c2714836d972f2d177112cb556ba8455fa825cf",
+    "licenses/Zstandard-1.5.5-BSD.txt": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8",
+    "source/distributions/7zip-C/License.txt": "dac8389b6bc39339537bc351772106afe7951cb242cdf03e855b67c3a683deb1",
+    "source/distributions/common-licenses/GPL-2": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "source/distributions/common-licenses/GPL-3": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "source/distributions/common-licenses/LGPL-2": "681e386e44a19d7d0674b4320272c90e66b6610b741e7e6305f8219c42e85366",
+    "source/distributions/common-licenses/LGPL-2.1": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+    "source/distributions/liblzma-copyright.txt": "a2dc8fac0f496e1c58aff67018cf0c6b88336316afa5642f9335b71642e28aa8",
+    "source/distributions/libzstd-copyright.txt": "35e85e8e9bbb71492c5f5dddf39ed65b68775a02ad8d710c25d097b497f06c49",
+    "source/distributions/xdelta3-copyright.txt": "fffcc0af87e60b4671515b8610f3a06b719728df5d5857aab4f04e7e1c6e8cc2",
+    "source/distributions/zlib-copyright.txt": "9e5b96d63773a5d177ba264254390f792be07e41748ebd94730981c6cac31cc6"
+  },
+  "scope": "Exact native rebuilds used Ubuntu 24.04 x86-64 and GCC 13.3.0. The exact Zstandard wrapper used the verified Ubuntu distribution static archive. The three additional source builds used the staged patched upstream source and have separate binary digests.",
+  "separately_compiled_complete_corresponding_source": {
+    "xdelta3-lzma": {
+      "complete_exact_seed_and_revision_recoveries": 1010,
+      "independent_parquet_rows_compared": 1010,
+      "source_built_library_sha256": "183864072505f3564a79ba558fc916603ea05354c608b4179391bb4e58323968",
+      "source_built_program_sha256": "ebcc39b2e471ed20181c73712cb8506fe8ee2e123ca1c8470328171a1283eed9",
+      "wire_sha256": "e7ffc226efd562e65c70b44518b1dd7f6926215fa362ee118c5a99169214279d"
+    },
+    "xdelta3-vcdiff": {
+      "complete_exact_seed_and_revision_recoveries": 1010,
+      "independent_parquet_rows_compared": 1010,
+      "source_built_library_sha256": "183864072505f3564a79ba558fc916603ea05354c608b4179391bb4e58323968",
+      "source_built_program_sha256": "ebcc39b2e471ed20181c73712cb8506fe8ee2e123ca1c8470328171a1283eed9",
+      "wire_sha256": "f192c00c0db71a825c4fe350c167287f0ae28ca0e9f7ccf9a8a288dd650838ba"
+    },
+    "zstd-patch": {
+      "complete_exact_seed_and_revision_recoveries": 1010,
+      "independent_parquet_rows_compared": 1010,
+      "source_built_library_sha256": "36f8ce65dbdb9539df3256a06dee1606c704c1c0411e97af166cd2be61f6c7c0",
+      "source_built_program_sha256": "ad80348c8bd5a87602bc3c476ad8ecba8255eb3491b7552714e3612bcbcc9834",
+      "wire_sha256": "64a8b19156a5529cd2a0c3cf257ed441fff2e4de8b08c688c75b321bf5a01da5"
+    }
+  }
+}

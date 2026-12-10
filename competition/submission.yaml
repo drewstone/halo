@@ -126,6 +126,7 @@ result:
     - {label: "Bytes for one installation and all 1,010 forecasts, zstd-patch versus full trained receiver", baseline: 1023199, value: 3424228}
     - {label: "Smaller receiver, matched stock versus trained, 950 update frames in bytes", baseline: 771621, value: 515292}
     - {label: "Smaller receiver, matched stock versus trained, one installation and all 1,010 forecasts in bytes", baseline: 2762846, value: 2518145}
+    - {label: "Summed trained candidate frame lengths in bytes, joined insertions versus each insertion with reconstructed left context", baseline: 566363, value: 516263}
     - {label: "TinyStories first 100 validation stories, 21,121 targets, CPU FP32 nats per token", baseline: 1.3990019351175191, value: 4.713821510663804}
 
 # ------------------------------------------------------------------------------------------------------------

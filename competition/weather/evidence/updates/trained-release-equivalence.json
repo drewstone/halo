@@ -1,0 +1,66 @@
+{
+  "arms": {
+    "pooled-trained-q8": {
+      "bulletins": 1010,
+      "changed_member_hashes": {
+        "context_model.py": {
+          "readable_sha256": "9fa4139c87f9349fefcaf996438f72c4e014e0c977b5efdb40177ce24f52db48",
+          "registered_sha256": "49e0eb3778e3f537a4cdac2f139f9330a728ff540e7d3c3fb8b9e05b4d3354e7"
+        },
+        "receiver.py": {
+          "readable_sha256": "5eabc7c118a8623790cde01da36b11b39bd18a7e48806f40049efc25ddeeae43",
+          "registered_sha256": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f"
+        }
+      },
+      "changed_receiver_members": [
+        "context_model.py",
+        "receiver.py"
+      ],
+      "exact_receipts_excluding_timing": 1010,
+      "readable_one_install_total_bytes": 2518605,
+      "readable_receiver_bytes": 1843920,
+      "readable_receiver_exact_reconstructions": 1010,
+      "readable_receiver_sha256": "1ef97c11755b30843dc6395941ddd572ed1689b986d1b936763e183d25e5af7e",
+      "registered_one_install_total_bytes": 2518145,
+      "registered_receiver_bytes": 1843460,
+      "registered_receiver_sha256": "a55eeb0baabbcb811d000cf5405828efbd84ff4e2bfbb50b8a3eea3fe5e6436c",
+      "supplemental_readable_install_difference_bytes": 460,
+      "unchanged_revision_frame_bytes": 515292,
+      "unchanged_seed_frame_bytes": 159393,
+      "wire_bytes_including_seeds": 674685,
+      "wire_sha256": "820c30c8652880bf53e649158e2708719353781686f0ebb05f2f07f4d11fcd39"
+    },
+    "pooled-trained-stack": {
+      "bulletins": 1010,
+      "changed_member_hashes": {
+        "context_model.py": {
+          "readable_sha256": "9fa4139c87f9349fefcaf996438f72c4e014e0c977b5efdb40177ce24f52db48",
+          "registered_sha256": "49e0eb3778e3f537a4cdac2f139f9330a728ff540e7d3c3fb8b9e05b4d3354e7"
+        },
+        "receiver.py": {
+          "readable_sha256": "5eabc7c118a8623790cde01da36b11b39bd18a7e48806f40049efc25ddeeae43",
+          "registered_sha256": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f"
+        }
+      },
+      "changed_receiver_members": [
+        "context_model.py",
+        "receiver.py"
+      ],
+      "exact_receipts_excluding_timing": 1010,
+      "readable_one_install_total_bytes": 3424732,
+      "readable_receiver_bytes": 2750172,
+      "readable_receiver_exact_reconstructions": 1010,
+      "readable_receiver_sha256": "82d4783e67bcc574ac1895316286058cacb82ce1447a2fd6c0cca6afd6bd5624",
+      "registered_one_install_total_bytes": 3424228,
+      "registered_receiver_bytes": 2749668,
+      "registered_receiver_sha256": "d59a7ed530791121c14def97e833840fb57e45b36861ae619d78235c3124868d",
+      "supplemental_readable_install_difference_bytes": 504,
+      "unchanged_revision_frame_bytes": 515167,
+      "unchanged_seed_frame_bytes": 159393,
+      "wire_bytes_including_seeds": 674560,
+      "wire_sha256": "bdd6b4e2688eecedbec4183f8f4e55f8e0563814933913f389c306d3383ab8db"
+    }
+  },
+  "checkpoint": "cpu-4cd0dc1e7f89",
+  "terminal_provenance_sha256": "2add3765d0e81173fa2111494c0ca319ea6d5c8ffd21e28a3853a655c397d5bf"
+}

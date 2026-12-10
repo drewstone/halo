@@ -1,0 +1,86 @@
+{
+  "all_framed_output_sha256": "4e95e294831adb2ad2c30d0dee7943a54de28f9466e575c2f7dd7aae398801d6",
+  "all_reconstructed_source_bytes_sha256": "01f0ea2f4696d70fa4b990b5da35cbeff90563d4ccf208d209d6bc28d74bd9f8",
+  "independent_original_parquet_sha256": "542c42e331f8e85f5f810cebfda548d7d000243e769e135e1f0b0625f70811db",
+  "independent_parquet_raw_byte_comparisons": 3030,
+  "independent_per_message_receipts_sha256": "dc379f5327dab7fff186ed8bd7352963bdae2dcc4be95c10e21966c4e9cbe4c1",
+  "independent_subscriber_reconstructions": 3030,
+  "input_visibility": "Only the charged installed receiver directory and system runtime were mounted for the decoder. Its complete input was the selected wire on standard input. The original Parquet and source manifest were opened only by the validation process.",
+  "materializer_sha256": "02cb60fe86205f0c0dce79b69590420e2162b97c8cd8ead33f2fd49d7e0ac0b5",
+  "official_model_sha256": "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92",
+  "per_receiver": {
+    "chronological_bulletins": 1010,
+    "initial_seed_bulletins": 60,
+    "offices": 60,
+    "original_bytes": 6225622,
+    "subsequent_revisions": 950
+  },
+  "reader_instructions": "README.md, Verify a complete subscription",
+  "receivers": {
+    "pooled-trained-q8": {
+      "concatenated_bulletins_sha256": "01f0ea2f4696d70fa4b990b5da35cbeff90563d4ccf208d209d6bc28d74bd9f8",
+      "exact_bulletins": 1010,
+      "framed_output_bytes": 6229662,
+      "framed_output_sha256": "4e95e294831adb2ad2c30d0dee7943a54de28f9466e575c2f7dd7aae398801d6",
+      "independent_parquet_rows_compared": 1010,
+      "manifest_sha256": "1507c887799dc7ed05eb509909bbda751de0069539129465179c3f3f29f8ba14",
+      "offices": 60,
+      "original_bytes": 6225622,
+      "receiver_sha256": "a55eeb0baabbcb811d000cf5405828efbd84ff4e2bfbb50b8a3eea3fe5e6436c",
+      "wire_sha256": "820c30c8652880bf53e649158e2708719353781686f0ebb05f2f07f4d11fcd39"
+    },
+    "pooled-trained-stack": {
+      "concatenated_bulletins_sha256": "01f0ea2f4696d70fa4b990b5da35cbeff90563d4ccf208d209d6bc28d74bd9f8",
+      "exact_bulletins": 1010,
+      "framed_output_bytes": 6229662,
+      "framed_output_sha256": "4e95e294831adb2ad2c30d0dee7943a54de28f9466e575c2f7dd7aae398801d6",
+      "independent_parquet_rows_compared": 1010,
+      "manifest_sha256": "1507c887799dc7ed05eb509909bbda751de0069539129465179c3f3f29f8ba14",
+      "offices": 60,
+      "original_bytes": 6225622,
+      "receiver_sha256": "d59a7ed530791121c14def97e833840fb57e45b36861ae619d78235c3124868d",
+      "wire_sha256": "bdd6b4e2688eecedbec4183f8f4e55f8e0563814933913f389c306d3383ab8db"
+    },
+    "ppm-last": {
+      "concatenated_bulletins_sha256": "01f0ea2f4696d70fa4b990b5da35cbeff90563d4ccf208d209d6bc28d74bd9f8",
+      "exact_bulletins": 1010,
+      "framed_output_bytes": 6229662,
+      "framed_output_sha256": "4e95e294831adb2ad2c30d0dee7943a54de28f9466e575c2f7dd7aae398801d6",
+      "independent_parquet_rows_compared": 1010,
+      "manifest_sha256": "1507c887799dc7ed05eb509909bbda751de0069539129465179c3f3f29f8ba14",
+      "offices": 60,
+      "original_bytes": 6225622,
+      "receiver_sha256": "3b241a6c4832ee4c9d8b80c7f9dd903a8317e942b458f95b4c66ab20d678ad94",
+      "wire_sha256": "246a2b62cfc75dfd724b8f20b27a8727c0a5d088779d7c56ab6fd11e399c657c"
+    }
+  },
+  "registered_manifest_sha256": "1507c887799dc7ed05eb509909bbda751de0069539129465179c3f3f29f8ba14",
+  "subscriber_environment": {
+    "architecture": "x86_64",
+    "available_root_paths": [
+      "bin",
+      "dev",
+      "lib",
+      "lib64",
+      "proc",
+      "receiver",
+      "tmp",
+      "usr"
+    ],
+    "dataset_visible": false,
+    "different_network_namespace_than_host": true,
+    "network_interfaces": [
+      "lo"
+    ],
+    "private_home_visible": false,
+    "private_mount_visible": false,
+    "proc_pids": 2,
+    "python": "3.12.3",
+    "python_isolated": true,
+    "python_site_disabled": true,
+    "zlib": "1.3"
+  },
+  "supplemental_source_reconstruction_proof_sha256": "30c465821a1d333e85fe2becf75267ea6256a13bb771c4cdb012d7895404512c",
+  "test": "Start in a fresh Linux temporary directory with a staged dataset copy. Restore each physical wire sequentially in a separate isolated receiver, then compare all restored bytes with both the materialized sources and the separate released Parquet raw column.",
+  "verifier_sha256": "d93ac70e795d8011ebefcb3087ec68a94a1bcd10e44775a5b548070c27d0a802"
+}

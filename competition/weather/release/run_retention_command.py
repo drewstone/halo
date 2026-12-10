@@ -42,6 +42,7 @@ def model_path(spec):
         allow_patterns=["config.json","tokenizer.json","model.safetensors","tokenizer_config.json","generation_config.json"]))
 env = dict(os.environ, PYTHON=sys.executable, HF_HUB_DISABLE_TELEMETRY="1", HF_HUB_DISABLE_IMPLICIT_TOKEN="1",
            WANDB_MODE="disabled", TOKENIZERS_PARALLELISM="false", OPENBLAS_NUM_THREADS="1", MKL_NUM_THREADS="1", OMP_NUM_THREADS="1")
+env.pop("BASH_ENV", None)
 with tempfile.TemporaryDirectory(prefix="weather-paired-retention-") as temp:
     work = pathlib.Path(temp)
     code, parquet = work / "story_loss.py", work / "validation.parquet"

@@ -1,0 +1,31 @@
+{
+  "platform": "official Halo 1.3.0 x86-64 Linux",
+  "seed": 42,
+  "measured_archive_sha256": [
+    "003133ac6b9e6ba2a234bce5b75a3cf8fe902f389c5423a8380aca689d89c72d",
+    "43697413207e54049d2ff1ee8df58f2ba5016dbf4922574179d872dbd6a509d3"
+  ],
+  "weights_sha256": "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92",
+  "frames_equal": 180,
+  "frame_bytes": 203593,
+  "receiver_bytes": 1751428,
+  "receiver_sha256": "a205197dd5eaf436ef8b22704c79f761b2581d83ee7602a25313233c67a1a27d",
+  "first_delivery_bytes": 1955021,
+  "equal_fields": [
+    "metric",
+    "seed",
+    "workers",
+    "files_sha256",
+    "panel_sha256",
+    "bulletins",
+    "offices",
+    "raw_bytes",
+    "frame_bytes",
+    "decoder_bytes",
+    "decoder_sha256",
+    "first_delivery_bytes",
+    "records",
+    "roundtrips_verified",
+    "installed_gzip_frame_bytes"
+  ]
+}

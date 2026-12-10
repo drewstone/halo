@@ -11,4 +11,4 @@ judge_url=$("$python" -c 'from pathlib import Path; import sys; print(Path(sys.a
   --url "$judge_url" \
   --sha256 43697413207e54049d2ff1ee8df58f2ba5016dbf4922574179d872dbd6a509d3 \
   --model "$release_dir/model" --compare-with "$release_dir/base-model" --workers 3 |
-  bash --noprofile --norc -eu
+  env -u BASH_ENV bash --noprofile --norc -eu

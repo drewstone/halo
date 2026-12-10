@@ -1,0 +1,38 @@
+{
+  "method": "Full offline release entry point, from independent clean base and entry checkouts in a read-only official Linux filesystem with the complete staged model, stock and judge. All source bytes restored.",
+  "official_image_sha256": "aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "verified_frames_per_arm": 180,
+  "seed": 42,
+  "replays": [
+    {
+      "checkout": "e4048dd7cbbfbc71dacf58281fa0f9063675af9f",
+      "report_sha256": "59bff37e25da8a8503f29b35806a379fa93c684b08eaba45c5575904481fc66e",
+      "model_frame_bytes": [
+        590780,
+        203593
+      ],
+      "first_delivery_bytes": [
+        2330772,
+        1955021
+      ]
+    },
+    {
+      "checkout": "b9194a395fd5d1665c87ab6b6bf669eab74371c4",
+      "report_sha256": "c0fb4bd6d686f02197101eb2228f2ad9f6ee755189b0a2ffd034c6a3f225cead",
+      "model_frame_bytes": [
+        590780,
+        203593
+      ],
+      "first_delivery_bytes": [
+        2330772,
+        1955021
+      ]
+    }
+  ],
+  "targeted_qa": {
+    "official_ruff": "passed",
+    "formatted_files": 30,
+    "tests_passed": 2,
+    "log_sha256": "1f447097630ead8ec196d9a3294d3bff992b37a43c5cda24f7f632cc26f3baa8"
+  }
+}

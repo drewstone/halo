@@ -8,7 +8,10 @@
     "observed-installation-frontier.json": "931fbd1ed2e84ecca242c849b618f975efb387251c24926c0682b597cbb7c8b2",
     "packages.json": "f3e7755732f8c6b37777be34d9450a67e9d0662db48d6f3836c4de13d4036c23",
     "release-equivalence.json": "3c99dac418b19937594f11c84783c2a48957f756d4ad346a8808bb8eda8e98c4",
-    "results.json": "ad0cc983d8c2b5414992e98bbcfc40c9bee4b119d986dcd26b9c42785da097b6"
+    "results.json": "ad0cc983d8c2b5414992e98bbcfc40c9bee4b119d986dcd26b9c42785da097b6",
+    "source-reconstruction.json": "30c465821a1d333e85fe2becf75267ea6256a13bb771c4cdb012d7895404512c",
+    "subscriber-acceptance.json": "9c714091814f4ee97cbc8d548136d4af15764c606a42b6172f6812c27f841259",
+    "trained-release-equivalence.json": "ca7d1a40cbcc71aced5e8504f16ca8d91c55532f8955e3efe08bf7096f601cc1"
   },
   "full_api_records_sha256": {
     "frames.csv.gz": "d5e22d985ba8035db5c7a0612919c617dd853d1afd6a7d95084bd7fd2dd15827",
@@ -21,6 +24,6 @@
     "receiver_component_and_frame_checks": "revisions/evidence/results.json",
     "source": "revisions/source/"
   },
-  "hub_subtree_checksums_sha256": "4393abeb11d92278359cc5806e26e1c05cadca41be274c5a488fc572cbd1b58a",
+  "hub_subtree_checksums_sha256": "f3d2cc91c3491aaf74d6aada70439f0aba2290f21a0ef1822ff2300c1bf572ee",
   "model_selection": "Final terminal CPU checkpoint. The registered H100 supplier runs did not start."
 }

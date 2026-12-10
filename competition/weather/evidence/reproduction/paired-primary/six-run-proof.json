@@ -1,0 +1,108 @@
+{
+  "literal_command_sha256": "48285a9491f87ac652c263ddb3a7ce7c743aea58a8c085355d50038a2f8f2034",
+  "archive_sha256": "43697413207e54049d2ff1ee8df58f2ba5016dbf4922574179d872dbd6a509d3",
+  "selected_model_sha256": "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92",
+  "stock_weights_sha256": "7b2bc4d7350d9630d09aecd54c60cd4b079c8a54721acafea74f2c87268b712f",
+  "official_image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "cpu_affinity_count": 3,
+  "elapsed_seconds": 1113.4100991420128,
+  "runs": [
+    {
+      "seed": 17,
+      "clean_checkout": "e4048dd7cbbfbc71dacf58281fa0f9063675af9f",
+      "variant": "clean-base",
+      "report_sha256": "ecbef1bf9c454cd58c27e33205718d55843f1ef904caa025e133e86f296de9ea",
+      "frame_bytes": [
+        590780,
+        203593
+      ],
+      "first_delivery_bytes": [
+        2330772,
+        1955021
+      ],
+      "elapsed_seconds": 194.1393621360039,
+      "gzip_report": "clean-base-17.json.gz"
+    },
+    {
+      "seed": 42,
+      "clean_checkout": "c017efb66e6d0dce624adfbb7c0fda3bf9389cee",
+      "variant": "clean-entry",
+      "report_sha256": "ca6912a1aa5e47cdaa3daf77dbcd8a7ac388f5e32ba0d6cd8787b3038c1b4782",
+      "frame_bytes": [
+        590780,
+        203593
+      ],
+      "first_delivery_bytes": [
+        2330772,
+        1955021
+      ],
+      "elapsed_seconds": 183.3869230160053,
+      "gzip_report": "clean-entry-42.json.gz"
+    },
+    {
+      "seed": 83,
+      "clean_checkout": "e4048dd7cbbfbc71dacf58281fa0f9063675af9f",
+      "variant": "clean-base",
+      "report_sha256": "ba964e9356a6f13b0d1fbbdfb428ba550e69160ba312ca4289b15ea70bc07462",
+      "frame_bytes": [
+        590780,
+        203593
+      ],
+      "first_delivery_bytes": [
+        2330772,
+        1955021
+      ],
+      "elapsed_seconds": 186.32879153398972,
+      "gzip_report": "clean-base-83.json.gz"
+    },
+    {
+      "seed": 17,
+      "clean_checkout": "c017efb66e6d0dce624adfbb7c0fda3bf9389cee",
+      "variant": "clean-entry",
+      "report_sha256": "56d222efadcdff2b881bbf24bef016b1a01d3e7179e15ae2aff9f66003cae114",
+      "frame_bytes": [
+        590780,
+        203593
+      ],
+      "first_delivery_bytes": [
+        2330772,
+        1955021
+      ],
+      "elapsed_seconds": 193.06882690099883,
+      "gzip_report": "clean-entry-17.json.gz"
+    },
+    {
+      "seed": 42,
+      "clean_checkout": "e4048dd7cbbfbc71dacf58281fa0f9063675af9f",
+      "variant": "clean-base",
+      "report_sha256": "0dd3d6fcef59d0377262032da4e85eb2d6a665d02942c73f7eb6ec7dc5c03f5c",
+      "frame_bytes": [
+        590780,
+        203593
+      ],
+      "first_delivery_bytes": [
+        2330772,
+        1955021
+      ],
+      "elapsed_seconds": 170.32812810399628,
+      "gzip_report": "clean-base-42.json.gz"
+    },
+    {
+      "seed": 83,
+      "clean_checkout": "c017efb66e6d0dce624adfbb7c0fda3bf9389cee",
+      "variant": "clean-entry",
+      "report_sha256": "79e34254f93b5f82042733588d0e036e8b5ddd2b14ef57de4137ed7ec679b673",
+      "frame_bytes": [
+        590780,
+        203593
+      ],
+      "first_delivery_bytes": [
+        2330772,
+        1955021
+      ],
+      "elapsed_seconds": 179.1044051909994,
+      "gzip_report": "clean-entry-83.json.gz"
+    }
+  ],
+  "wire_protocol": "The same literal was run from the pristine base and contribution at each seed. Both explicitly specified checkpoints were scored in the same invocation. The byte-identical scorer was served over unauthenticated loopback HTTP from a local copy."
+}

@@ -137,7 +137,9 @@ def main():
         }
         run_config = output / "resolved-sft.yaml"
         run_config.write_text(yaml.safe_dump(resolved, sort_keys=False))
-        train = [sys.executable, "scripts/training/sft.py", str(run_config)]
+        entry = "scripts/training/sft.py" if args.device == "cuda" else "competition/weather/cpu_sft.py"
+        receipt["training_entry_sha256"] = digest(REPO / entry)
+        train = [sys.executable, entry, str(run_config)]
         env = os.environ | {
             "PYTHONPATH": os.pathsep.join([str(REPO), os.environ.get("PYTHONPATH", "")]),
             "HF_HUB_OFFLINE": "1",

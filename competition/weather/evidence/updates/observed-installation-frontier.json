@@ -1,0 +1,70 @@
+{
+  "assumptions": "Charge each complete receiver and all original office seeds once. Each subsequent update costs that receiver's observed mean number of framed bytes. Horizons beyond the panel are illustrative.",
+  "intervals": [
+    {
+      "cheapest": [
+        "deflate-last",
+        "edits-deflate",
+        "zlib-only"
+      ],
+      "first_update_inclusive": 0,
+      "last_update_inclusive": 0
+    },
+    {
+      "cheapest": [
+        "deflate-last"
+      ],
+      "first_update_inclusive": 1,
+      "last_update_inclusive": 105
+    },
+    {
+      "cheapest": [
+        "ppm-last"
+      ],
+      "first_update_inclusive": 106,
+      "last_update_inclusive": 2364
+    },
+    {
+      "cheapest": [
+        "pooled-plain1m-ppm"
+      ],
+      "first_update_inclusive": 2365,
+      "last_update_inclusive": 28133
+    },
+    {
+      "cheapest": [
+        "pooled-trained-q8"
+      ],
+      "first_update_inclusive": 28134,
+      "last_update_inclusive": 6887180
+    },
+    {
+      "cheapest": [
+        "pooled-trained-stack"
+      ],
+      "first_update_inclusive": 6887181,
+      "last_update_inclusive": null
+    }
+  ],
+  "observed_updates": 950,
+  "receiver_options": [
+    "deflate-last",
+    "edits-deflate",
+    "pooled-empty-ppm",
+    "pooled-no-model",
+    "pooled-plain1m-ppm",
+    "pooled-plain4m-ppm",
+    "pooled-pretrained-q8",
+    "pooled-pretrained-stack",
+    "pooled-trained-q8",
+    "pooled-trained-stack",
+    "ppm-last",
+    "ppm-last-plus-1m",
+    "ppm-last-plus-4m",
+    "ppm-static-4m",
+    "xdelta3-lzma",
+    "xdelta3-vcdiff",
+    "zlib-only",
+    "zstd-patch"
+  ]
+}

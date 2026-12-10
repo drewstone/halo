@@ -1,0 +1,76 @@
+{
+  "metric": "independent_fixed_q8_frame_bytes",
+  "bulletins": 180,
+  "offices": 60,
+  "raw_bytes": 1106038,
+  "base_frame_bytes": 590780,
+  "trained_frame_bytes": 203593,
+  "saved_frame_bytes": 387187,
+  "relative_saving": 0.6553827143776025,
+  "office_bootstrap_ci95": [
+    0.647142042381985,
+    0.6635053996335895
+  ],
+  "bootstrap_resamples": 10000,
+  "bootstrap_seed": 42,
+  "bootstrap_generator": "numpy.random.default_rng / PCG64",
+  "base_decoder_bytes": 1739992,
+  "trained_decoder_bytes": 1751428,
+  "base_first_delivery_bytes": 2330772,
+  "trained_first_delivery_bytes": 1955021,
+  "base_elapsed_seconds": [
+    93.83949316800863,
+    86.8441067560052,
+    91.16447859199252
+  ],
+  "trained_elapsed_seconds": [
+    93.23560050700326,
+    90.38758419700025,
+    89.42222689499613
+  ],
+  "base_weights_sha256": "7b2bc4d7350d9630d09aecd54c60cd4b079c8a54721acafea74f2c87268b712f",
+  "trained_weights_sha256": "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92",
+  "panel_sha256": "3bd8b0a5123bc333b57ad9a8fe891f45e9e83f08d19a14bcf67513f3ca72177d",
+  "base_files_sha256": {
+    "config.json": "c575affa5ec071851f67cc17781e3de6fa8937592cac47395032b18da3ef07e9",
+    "tokenizer.json": "b43c4972b337a7cb89449c0e3051625756a62d4fcf97a2683a2852da2755f6d9",
+    "model.safetensors": "7b2bc4d7350d9630d09aecd54c60cd4b079c8a54721acafea74f2c87268b712f"
+  },
+  "base_receiver_sha256": "8fdf0e362955c78c05d6e7354a18d724e08e98c9d2261a817b0436a367451dcf",
+  "trained_files_sha256": {
+    "config.json": "43c28d036748c33b678041ea5dab217ad03228a6e68dda2d37b2844ff67bb1e4",
+    "tokenizer.json": "b43c4972b337a7cb89449c0e3051625756a62d4fcf97a2683a2852da2755f6d9",
+    "model.safetensors": "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92"
+  },
+  "trained_receiver_sha256": "a205197dd5eaf436ef8b22704c79f761b2581d83ee7602a25313233c67a1a27d",
+  "candidate": "Native Halo terminal weather-only checkpoint on AMD Ryzen AI Max+ 395 CPU",
+  "repeated_measurements": [
+    "literal-december-cpu-clean-base-17.json",
+    "literal-december-cpu-clean-entry-42.json",
+    "literal-december-cpu-clean-base-83.json"
+  ],
+  "base_installed_bits_per_source_byte": 4.273126239785613,
+  "trained_installed_bits_per_source_byte": 1.4725931658767601,
+  "strongest_non_neural_installed": {
+    "method": "ppmd7-order10-4m",
+    "frame_bytes": 198483,
+    "receiver_bytes": 909144,
+    "first_delivery_bytes": 1107627
+  },
+  "strongest_non_neural_cold": {
+    "method": "deflate-9",
+    "frame_bytes": 483243,
+    "receiver_bytes": 452,
+    "first_delivery_bytes": 483695
+  },
+  "trained_inside_installed_baselines": {
+    "ppmd7-order10-4m": false,
+    "zstd-19": true,
+    "deflate-9": true
+  },
+  "trained_inside_cold_baselines": {
+    "ppmd7-order10-4m": false,
+    "zstd-19": false,
+    "deflate-9": false
+  }
+}

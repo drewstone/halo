@@ -1,0 +1,20 @@
+{
+  "code_revision": "c017efb66e6d0dce624adfbb7c0fda3bf9389cee",
+  "halo_base": "e4048dd7cbbfbc71dacf58281fa0f9063675af9f",
+  "image_manifest_sha256": "aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "pytest_command": "python3 -m pytest -q -p no:cacheprovider -m cpu tests/cpu/data/test_competition_weather_command.py tests/cpu/data/test_competition_weather_holdout.py tests/cpu/conventions",
+  "tests_passed": 765,
+  "skipped": 4,
+  "subtests_passed": 4085,
+  "seconds": 621.34,
+  "skip_reasons": [
+    "SKIPPED [3] tests/common/tokenizers.py:47: tokenizer unsloth/gpt-oss-20b-BF16 is not in the local HF cache",
+    "SKIPPED [1] tests/common/tokenizers.py:47: tokenizer Qwen/Qwen3-0.6B is not in the local HF cache"
+  ],
+  "log_sha256": "b3074dcee145a2dc91f1a50d421560dd97f13d0f5b97cc10175cc10639122ff0",
+  "ruff": [
+    "ruff 0.9.10",
+    "All checks passed!",
+    "29 files already formatted"
+  ]
+}

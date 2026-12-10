@@ -1,0 +1,24 @@
+{
+  "candidate": "cpu",
+  "checkpoint_fields": {
+    "base_weights_sha256": "7b2bc4d7350d9630d09aecd54c60cd4b079c8a54721acafea74f2c87268b712f",
+    "changed_float_values_vs_original_fp16": 1834816,
+    "device": "cpu",
+    "epoch": 2.0,
+    "finite_tensors": 24,
+    "parameters": 1836544,
+    "published_tokenizer_sha256": "b43c4972b337a7cb89449c0e3051625756a62d4fcf97a2683a2852da2755f6d9",
+    "saved_tokenizer_sha256": "b43c4972b337a7cb89449c0e3051625756a62d4fcf97a2683a2852da2755f6d9",
+    "steps": 1118,
+    "tokenizer_components_equal": true,
+    "weights_sha256": "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92"
+  },
+  "decoder_archive_bytes": 1751428,
+  "decoder_archive_sha256": "a205197dd5eaf436ef8b22704c79f761b2581d83ee7602a25313233c67a1a27d",
+  "physical_per_message_table_sha256": "c2a6b9da1459f99041305c1fcbd06a4ec94dd8ca94f65910f0b647d3f0ccd39d",
+  "primary_sha256": "ad0cc983d8c2b5414992e98bbcfc40c9bee4b119d986dcd26b9c42785da097b6",
+  "quantization_inputs_sha256": "7272093851707bb66340de4da9316f1c06b424c962b4e6a9bf03e95405a7e45e",
+  "release_and_research_code_independently_adjudicated_same_artifacts": true,
+  "terminal_model_sha256": "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92",
+  "terminal_verification_sha256": "64ce843699bd21203128c07cfbfe4809262a4759a088848b551a4d61de4a647e"
+}

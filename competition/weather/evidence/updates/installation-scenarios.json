@@ -1,0 +1,261 @@
+{
+  "assumption": "Same observed average bytes per update, each complete receiver installed once, and the same fixed initial office seeds. Projected threshold is descriptive, not a measured deployment beyond this sample. A null threshold means a non-improving marginal update size for this comparison.",
+  "comparisons": [
+    {
+      "conventional_receiver": "zlib-only",
+      "first_strict_saving_at_observed_mean_update_count": 1261,
+      "installation_extra_bytes": 2747376,
+      "mean_bytes_saved_per_update": 2179.0094736842107,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 2070059,
+      "trained_receiver": "pooled-trained-stack"
+    },
+    {
+      "conventional_receiver": "deflate-last",
+      "first_strict_saving_at_observed_mean_update_count": 8979,
+      "installation_extra_bytes": 2747376,
+      "mean_bytes_saved_per_update": 305.9873684210526,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 290688,
+      "trained_receiver": "pooled-trained-stack"
+    },
+    {
+      "conventional_receiver": "edits-deflate",
+      "first_strict_saving_at_observed_mean_update_count": 8057,
+      "installation_extra_bytes": 2747376,
+      "mean_bytes_saved_per_update": 341.0210526315789,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 323970,
+      "trained_receiver": "pooled-trained-stack"
+    },
+    {
+      "conventional_receiver": "zstd-patch",
+      "first_strict_saving_at_observed_mean_update_count": 9831,
+      "installation_extra_bytes": 2657880,
+      "mean_bytes_saved_per_update": 270.3694736842105,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 256851,
+      "trained_receiver": "pooled-trained-stack"
+    },
+    {
+      "conventional_receiver": "xdelta3-vcdiff",
+      "first_strict_saving_at_observed_mean_update_count": 4155,
+      "installation_extra_bytes": 2594136,
+      "mean_bytes_saved_per_update": 624.4547368421053,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 593232,
+      "trained_receiver": "pooled-trained-stack"
+    },
+    {
+      "conventional_receiver": "xdelta3-lzma",
+      "first_strict_saving_at_observed_mean_update_count": 4290,
+      "installation_extra_bytes": 2594136,
+      "mean_bytes_saved_per_update": 604.7484210526316,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 574511,
+      "trained_receiver": "pooled-trained-stack"
+    },
+    {
+      "conventional_receiver": "ppm-last",
+      "first_strict_saving_at_observed_mean_update_count": 13976,
+      "installation_extra_bytes": 2735796,
+      "mean_bytes_saved_per_update": 195.75157894736842,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 185964,
+      "trained_receiver": "pooled-trained-stack"
+    },
+    {
+      "conventional_receiver": "ppm-static-4m",
+      "first_strict_saving_at_observed_mean_update_count": 3183,
+      "installation_extra_bytes": 1839576,
+      "mean_bytes_saved_per_update": 577.9726315789474,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 549074,
+      "trained_receiver": "pooled-trained-stack"
+    },
+    {
+      "conventional_receiver": "ppm-last-plus-1m",
+      "first_strict_saving_at_observed_mean_update_count": 13770,
+      "installation_extra_bytes": 2486664,
+      "mean_bytes_saved_per_update": 180.58631578947367,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 171557,
+      "trained_receiver": "pooled-trained-stack"
+    },
+    {
+      "conventional_receiver": "ppm-last-plus-4m",
+      "first_strict_saving_at_observed_mean_update_count": 8751,
+      "installation_extra_bytes": 1839576,
+      "mean_bytes_saved_per_update": 210.23157894736843,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 199720,
+      "trained_receiver": "pooled-trained-stack"
+    },
+    {
+      "conventional_receiver": "pooled-empty-ppm",
+      "first_strict_saving_at_observed_mean_update_count": 12662,
+      "installation_extra_bytes": 2647680,
+      "mean_bytes_saved_per_update": 209.11894736842106,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 198663,
+      "trained_receiver": "pooled-trained-stack"
+    },
+    {
+      "conventional_receiver": "pooled-plain1m-ppm",
+      "first_strict_saving_at_observed_mean_update_count": 45104,
+      "installation_extra_bytes": 2398628,
+      "mean_bytes_saved_per_update": 53.18,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 50521,
+      "trained_receiver": "pooled-trained-stack"
+    },
+    {
+      "conventional_receiver": "pooled-plain4m-ppm",
+      "first_strict_saving_at_observed_mean_update_count": 44121,
+      "installation_extra_bytes": 1751532,
+      "mean_bytes_saved_per_update": 39.69894736842105,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 37714,
+      "trained_receiver": "pooled-trained-stack"
+    },
+    {
+      "conventional_receiver": "pooled-no-model",
+      "first_strict_saving_at_observed_mean_update_count": 9838,
+      "installation_extra_bytes": 2657880,
+      "mean_bytes_saved_per_update": 270.18842105263155,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 256679,
+      "trained_receiver": "pooled-trained-stack"
+    },
+    {
+      "conventional_receiver": "zlib-only",
+      "first_strict_saving_at_observed_mean_update_count": 846,
+      "installation_extra_bytes": 1841168,
+      "mean_bytes_saved_per_update": 2178.877894736842,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 2069934,
+      "trained_receiver": "pooled-trained-q8"
+    },
+    {
+      "conventional_receiver": "deflate-last",
+      "first_strict_saving_at_observed_mean_update_count": 6020,
+      "installation_extra_bytes": 1841168,
+      "mean_bytes_saved_per_update": 305.8557894736842,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 290563,
+      "trained_receiver": "pooled-trained-q8"
+    },
+    {
+      "conventional_receiver": "edits-deflate",
+      "first_strict_saving_at_observed_mean_update_count": 5402,
+      "installation_extra_bytes": 1841168,
+      "mean_bytes_saved_per_update": 340.88947368421054,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 323845,
+      "trained_receiver": "pooled-trained-q8"
+    },
+    {
+      "conventional_receiver": "zstd-patch",
+      "first_strict_saving_at_observed_mean_update_count": 6482,
+      "installation_extra_bytes": 1751672,
+      "mean_bytes_saved_per_update": 270.2378947368421,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 256726,
+      "trained_receiver": "pooled-trained-q8"
+    },
+    {
+      "conventional_receiver": "xdelta3-vcdiff",
+      "first_strict_saving_at_observed_mean_update_count": 2704,
+      "installation_extra_bytes": 1687928,
+      "mean_bytes_saved_per_update": 624.3231578947368,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 593107,
+      "trained_receiver": "pooled-trained-q8"
+    },
+    {
+      "conventional_receiver": "xdelta3-lzma",
+      "first_strict_saving_at_observed_mean_update_count": 2792,
+      "installation_extra_bytes": 1687928,
+      "mean_bytes_saved_per_update": 604.6168421052631,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 574386,
+      "trained_receiver": "pooled-trained-q8"
+    },
+    {
+      "conventional_receiver": "ppm-last",
+      "first_strict_saving_at_observed_mean_update_count": 9353,
+      "installation_extra_bytes": 1829588,
+      "mean_bytes_saved_per_update": 195.62,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 185839,
+      "trained_receiver": "pooled-trained-q8"
+    },
+    {
+      "conventional_receiver": "ppm-static-4m",
+      "first_strict_saving_at_observed_mean_update_count": 1616,
+      "installation_extra_bytes": 933368,
+      "mean_bytes_saved_per_update": 577.8410526315789,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 548949,
+      "trained_receiver": "pooled-trained-q8"
+    },
+    {
+      "conventional_receiver": "ppm-last-plus-1m",
+      "first_strict_saving_at_observed_mean_update_count": 8759,
+      "installation_extra_bytes": 1580456,
+      "mean_bytes_saved_per_update": 180.45473684210526,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 171432,
+      "trained_receiver": "pooled-trained-q8"
+    },
+    {
+      "conventional_receiver": "ppm-last-plus-4m",
+      "first_strict_saving_at_observed_mean_update_count": 4443,
+      "installation_extra_bytes": 933368,
+      "mean_bytes_saved_per_update": 210.1,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 199595,
+      "trained_receiver": "pooled-trained-q8"
+    },
+    {
+      "conventional_receiver": "pooled-empty-ppm",
+      "first_strict_saving_at_observed_mean_update_count": 8333,
+      "installation_extra_bytes": 1741472,
+      "mean_bytes_saved_per_update": 208.98736842105262,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 198538,
+      "trained_receiver": "pooled-trained-q8"
+    },
+    {
+      "conventional_receiver": "pooled-plain1m-ppm",
+      "first_strict_saving_at_observed_mean_update_count": 28134,
+      "installation_extra_bytes": 1492420,
+      "mean_bytes_saved_per_update": 53.04842105263158,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 50396,
+      "trained_receiver": "pooled-trained-q8"
+    },
+    {
+      "conventional_receiver": "pooled-plain4m-ppm",
+      "first_strict_saving_at_observed_mean_update_count": 21365,
+      "installation_extra_bytes": 845324,
+      "mean_bytes_saved_per_update": 39.567368421052635,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 37589,
+      "trained_receiver": "pooled-trained-q8"
+    },
+    {
+      "conventional_receiver": "pooled-no-model",
+      "first_strict_saving_at_observed_mean_update_count": 6487,
+      "installation_extra_bytes": 1751672,
+      "mean_bytes_saved_per_update": 270.0568421052632,
+      "observed_update_count": 950,
+      "reference_minus_trained_update_bytes": 256554,
+      "trained_receiver": "pooled-trained-q8"
+    }
+  ],
+  "first_strict_saving_vs_every_conventional_at_observed_mean_updates": {
+    "pooled-trained-q8": 28134,
+    "pooled-trained-stack": 45104
+  }
+}

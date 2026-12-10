@@ -7,7 +7,7 @@
 # are. Section 7 also says which submission is judged.
 #
 # You submit by pushing your final code, with this file filled in, to your public fork before the cutoff,
-# Dec 10, 11:59 PM CET. Pull requests are not submissions, and nothing replies when you push. The judges
+# Dec 13, 11:59 PM PT (Dec 14, 7:59 AM UTC). Pull requests are not submissions, and nothing replies when you push. The judges
 # rerun and measure your submission after the cutoff.
 #
 # Nothing checks this file before then. Keep to the fields below and to the type of each value: a key this
@@ -44,7 +44,7 @@ base_commit: "e4048dd7cbbfbc71dacf58281fa0f9063675af9f"
 # ------------------------------------------------------------------------------------------------------------
 # 2. How we run it                                                                              (every track)
 # ------------------------------------------------------------------------------------------------------------
-# We run this from a clean checkout on the public Halo image, on a single node, and compare with what you
+# Use the public Halo image for this base commit, release 1.3.0. Run on a single node and compare with what you
 # report in section 3. Apart from retraining and evaluating a model, the whole rerun has 30 minutes. In that
 # time your command runs at least twice on the base commit and twice on yours, so keep it to a few minutes.
 # The same command runs on the base commit, so use only scripts and config keys that exist there: Halo refuses
@@ -54,7 +54,7 @@ base_commit: "e4048dd7cbbfbc71dacf58281fa0f9063675af9f"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: ""       # ONE command that reproduces your result
+  command: "bash \"${HALO_WEATHER_RELEASE:?set to the unpacked release archive}/reproduce.sh\""
   config: "competition/weather/sft.yaml"        # path of the configuration it uses, if any
   gpus: 1           # GPUs it needs, 1 to 8, on one node
   hardware: ""      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
@@ -71,15 +71,62 @@ result:
   metric: "Total lossless fixed-Q8 forecast frame bytes"        # what you measured, for example "tokens per second per GPU" or "task success"
   unit: "bytes"
   baseline: 590780    # headline number WITHOUT your change (base commit, or the base model)
-  value: null       # the same WITH it
-  repeats: null     # how many times you measured each side. At least 3.
-  seed: null
-  conditions: ""    # anything else that fixes the measurement: batch size, context length, sampling settings
+  value: 203593
+  repeats: 3
+  seed: 42
+  conditions: "Terminal native Halo 1.3.0 checkpoint after 1,118 optimizer steps, two epochs on 71,462 weather-only rows, batch 128, 256-token limit, training seed 42. Three paired physical fixed-Q8 encoder/decoder runs at seeds 17, 42 and 83. Each covered the daily first bulletin from each of 60 held-out NWS offices, December 3–5 UTC, 180 bulletins and 1,106,038 source bytes. Linux x86-64 receivers use three CPU workers. Lower is better."
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
   # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
   # and 128k.
-  points: []        # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
+  points:
+    - {label: "Independent fixed-Q8 frames in bytes, 180 daily first bulletins", baseline: 590780, value: 203593}
+    - {label: "Independent Q8 receiver installation in bytes, Linux x86-64", baseline: 1739992, value: 1751428}
+    - {label: "Independent Q8 first delivery in bytes, installation plus all frames", baseline: 2330772, value: 1955021}
+    - {label: "Independent stand-alone gzip frames versus trained Q8 frames in bytes", baseline: 485403, value: 203593}
+    - {label: "Independent frames in bytes, ppmd7-order10-4m versus trained Q8", baseline: 198483, value: 203593}
+    - {label: "Independent first delivery in bytes, ppmd7-order10-4m versus trained Q8", baseline: 1107627, value: 1955021}
+    - {label: "Independent frames in bytes, zstd-19 versus trained Q8", baseline: 478085, value: 203593}
+    - {label: "Independent first delivery in bytes, zstd-19 versus trained Q8", baseline: 567237, value: 1955021}
+    - {label: "Independent frames in bytes, deflate-9 versus trained Q8", baseline: 483243, value: 203593}
+    - {label: "Independent first delivery in bytes, deflate-9 versus trained Q8", baseline: 483695, value: 1955021}
+    - {label: "Bytes for 950 updates, deflate-last versus full trained receiver", baseline: 805855, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, deflate-last versus full trained receiver", baseline: 967540, value: 3424228}
+    - {label: "Bytes for 950 updates, edits-deflate versus full trained receiver", baseline: 839137, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, edits-deflate versus full trained receiver", baseline: 1000822, value: 3424228}
+    - {label: "Bytes for 950 updates, pooled-empty-ppm versus full trained receiver", baseline: 713830, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, pooled-empty-ppm versus full trained receiver", baseline: 975211, value: 3424228}
+    - {label: "Bytes for 950 updates, pooled-no-model versus full trained receiver", baseline: 771846, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, pooled-no-model versus full trained receiver", baseline: 1023027, value: 3424228}
+    - {label: "Bytes for 950 updates, pooled-plain1m-ppm versus full trained receiver", baseline: 565688, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, pooled-plain1m-ppm versus full trained receiver", baseline: 1076121, value: 3424228}
+    - {label: "Bytes for 950 updates, pooled-plain4m-ppm versus full trained receiver", baseline: 552881, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, pooled-plain4m-ppm versus full trained receiver", baseline: 1710410, value: 3424228}
+    - {label: "Bytes for 950 updates, pooled-pretrained-q8 versus full trained receiver", baseline: 771621, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, pooled-pretrained-q8 versus full trained receiver", baseline: 2762846, value: 3424228}
+    - {label: "Bytes for 950 updates, pooled-pretrained-stack versus full trained receiver", baseline: 552881, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, pooled-pretrained-stack versus full trained receiver", baseline: 3450302, value: 3424228}
+    - {label: "Bytes for 950 updates, pooled-trained-q8 versus full trained receiver", baseline: 515292, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, pooled-trained-q8 versus full trained receiver", baseline: 2518145, value: 3424228}
+    - {label: "Bytes for 950 updates, ppm-last versus full trained receiver", baseline: 701131, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, ppm-last versus full trained receiver", baseline: 874396, value: 3424228}
+    - {label: "Bytes for 950 updates, ppm-last-plus-1m versus full trained receiver", baseline: 686724, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, ppm-last-plus-1m versus full trained receiver", baseline: 1109121, value: 3424228}
+    - {label: "Bytes for 950 updates, ppm-last-plus-4m versus full trained receiver", baseline: 714887, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, ppm-last-plus-4m versus full trained receiver", baseline: 1784372, value: 3424228}
+    - {label: "Bytes for 950 updates, ppm-static-4m versus full trained receiver", baseline: 1064241, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, ppm-static-4m versus full trained receiver", baseline: 2133726, value: 3424228}
+    - {label: "Bytes for 950 updates, xdelta3-lzma versus full trained receiver", baseline: 1089678, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, xdelta3-lzma versus full trained receiver", baseline: 1404603, value: 3424228}
+    - {label: "Bytes for 950 updates, xdelta3-vcdiff versus full trained receiver", baseline: 1108399, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, xdelta3-vcdiff versus full trained receiver", baseline: 1423324, value: 3424228}
+    - {label: "Bytes for 950 updates, zlib-only versus full trained receiver", baseline: 2585226, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, zlib-only versus full trained receiver", baseline: 2746911, value: 3424228}
+    - {label: "Bytes for 950 updates, zstd-patch versus full trained receiver", baseline: 772018, value: 515167}
+    - {label: "Bytes for one installation and all 1,010 forecasts, zstd-patch versus full trained receiver", baseline: 1023199, value: 3424228}
+    - {label: "Smaller receiver, matched stock versus trained, 950 update frames in bytes", baseline: 771621, value: 515292}
+    - {label: "Smaller receiver, matched stock versus trained, one installation and all 1,010 forecasts in bytes", baseline: 2762846, value: 2518145}
+    - {label: "TinyStories first 100 validation stories, 21,121 targets, CPU FP32 nats per token", baseline: 1.3990019351175191, value: 4.713821510663804}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)
@@ -105,11 +152,11 @@ finetune:
   checkpoint: ""        # HuggingFace repo with your checkpoint or adapter. Private while you work;
                         # make it public for your final submission.
   recipe: "competition/weather/sft.yaml"            # path of the Halo config you trained with
-  command: ""           # the training command you ran. Its seed goes in result.seed.
+  command: "python3 competition/weather/train.py /tmp/assets/weather-training.jsonl.gz /tmp/results/weather-eight --model-dir /tmp/assets/stock --device cpu"
   dataset: ""           # where your FULL training dataset is, on HuggingFace
   dataset_code: "competition/weather/release/rebuild_weather.py"      # path of the code that generated it
   generated_with: []    # models that generated the data, each as "<service>: <model>"
-  eval_command: ""      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
+  eval_command: "python3 competition/weather/release/fixedqwen/score.py \"$MODEL\" --panel \"$HALO_WEATHER_RELEASE/dataset/judge/december-primary.jsonl.gz\" --workers 3 --seed \"${SEED:-42}\""
   eval_data: ""         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: ""              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
@@ -163,14 +210,30 @@ writeup: ""         # address of your writeup on your HuggingFace Space or on Lo
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
                     # a "Platforms used" section.
-artifacts: []       # paths with logs, traces or profiles
+artifacts:
+  - "competition/weather/evidence/cpu-training"
+  - "competition/weather/evidence/direct"
+  - "competition/weather/evidence/updates"
+  - "competition/weather/evidence/reproduction"
+  - "competition/weather/evidence/test-sources.json"
+  - "competition/weather/evidence/overlap.json"
+  - "competition/weather/evidence/stock-stories.json"
 agents:
   - {name: "OpenAI Codex", model: "GPT-6"}
-notes: ""           # free form: anything else the judges should know
-limitations: ""     # free form: where it does not help, what it costs, what you did not test
+notes: "The registered H100 training allocation never started. The selected two-epoch native Halo run used an AMD Ryzen AI Max+ 395 CPU. The paired run command currently uses the self-contained staged release. Public artifact URLs and the eligible GPU measurement await verification. All 18 subscriber arms have independent receiver and wire digests."
+limitations: "Only NWS Area Forecast Discussions at 60 test offices over three days. Primer-backed PPMd wins independent frames. Previous-bulletin PPMd wins the cold three-day stream. At observed mean bytes the smaller trained receiver becomes cheapest at 28,134 updates, a projection beyond the 950 observed. General story-domain loss rises sharply."
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
 extra:
   model: "MehTheHedgehog/TinyQwen3-1.8M-Base"
   revision: "0cd1910958db7ddf90760a050001b92b6c5a0ffc"
+  checkpoint_sha256: "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92"
+  training_corpus_sha256: "e7f8f3a262a4f4e9c8323fa63dc72cc480b2ea788fe1e8c394e4cb88590c961f"
+  independent_office_bootstrap: "10,000 paired office resamples with seed 42. Saving versus stock is 65.53827143776025 percent with 95 percent interval 64.7142042381985 to 66.35053996335895."
+  update_panel: "1,010 forecasts. 60 paid seeds cost 159,393 bytes and 950 subsequent updates use an office-specific last decoded reference. 14 conventional arms, two stock arms and two trained arms. All 18,180 round trips were byte-exact."
+  update_saving: "37,714 bytes saved on the strongest installed conventional receiver, 6.82 percent. 918 strictly smaller updates, 32 ties and 60 of 60 offices improved. Paired office 95 percent interval for total bytes saved is 34,643.925 to 40,699."
+  update_example: "Monterey Bay forecast grew to 9,704 bytes. The revision copied 8,950 bytes from the preceding issue and inserted 754. The trained stack used 261 transmitted bytes and the strongest conventional stack used 280."
+  scope: "Training sources include 32,129 original forecasts. Exhaustive cross-set audit found zero exact and zero near matches at Jaccard 0.8 on five-word shingles."
+  parameters: "1836544"
+  publication_branch: "ft-hf-weather-entry"

@@ -1,0 +1,29 @@
+{
+  "against_stock": {
+    "reference_bytes": 590780,
+    "trained_bytes": 203593,
+    "saving_fraction": 0.6553827143776025,
+    "paired_office_95_interval": [
+      0.647142042381985,
+      0.6635053996335895
+    ],
+    "strictly_smaller_bulletins": 180,
+    "strictly_smaller_office_totals": 60
+  },
+  "against_conventional_ppmd": {
+    "reference_bytes": 198483,
+    "trained_bytes": 203593,
+    "saving_fraction": -0.025745277933122646,
+    "paired_office_95_interval": [
+      -0.037507172427673596,
+      -0.01456135766337815
+    ],
+    "strictly_smaller_bulletins": 57,
+    "strictly_smaller_office_totals": 16
+  },
+  "verified": 180,
+  "raw_bytes": 1106038,
+  "offices": 60,
+  "bootstrap_seed": 42,
+  "bootstrap_samples": 10000
+}

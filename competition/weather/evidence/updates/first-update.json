@@ -1,0 +1,69 @@
+{
+  "pooled-plain4m-ppm": {
+    "actual_body_bytes_considered": {
+      "D": 439,
+      "E": 455,
+      "H": 515,
+      "M": 260,
+      "N": 4123
+    },
+    "charged_header_bytes": 20,
+    "encoder_worker_seconds": 0.6538520040048752,
+    "forecast_id": "202612030414-AFDMTR-82c132cf32a2f89a",
+    "frame_bytes": 280,
+    "frame_sha256": "c56bbc449933b74e9cb3571ba07edb80013390779f812800b031530c8e109b0f",
+    "kind": "revision",
+    "mode": "M",
+    "office": "MTR",
+    "prior_sha256": "7618f8ed7a8c2aa1e44a3d401f857e18124472f950122bcffc1a5f05b40b51e6",
+    "raw_bytes": 9704,
+    "restored_sha256": "82c132cf32a2f89acf5ecdbc22cd35a7367a76d9926a7e9bab8ca353af10f536",
+    "target_sha256": "82c132cf32a2f89acf5ecdbc22cd35a7367a76d9926a7e9bab8ca353af10f536"
+  },
+  "pooled-pretrained-stack": {
+    "actual_body_bytes_considered": {
+      "C": 429,
+      "D": 439,
+      "E": 455,
+      "H": 515,
+      "M": 260,
+      "N": 4123,
+      "Q": 431
+    },
+    "charged_header_bytes": 20,
+    "encoder_worker_seconds": 1.093391939997673,
+    "forecast_id": "202612030414-AFDMTR-82c132cf32a2f89a",
+    "frame_bytes": 280,
+    "frame_sha256": "c56bbc449933b74e9cb3571ba07edb80013390779f812800b031530c8e109b0f",
+    "kind": "revision",
+    "mode": "M",
+    "office": "MTR",
+    "prior_sha256": "7618f8ed7a8c2aa1e44a3d401f857e18124472f950122bcffc1a5f05b40b51e6",
+    "raw_bytes": 9704,
+    "restored_sha256": "82c132cf32a2f89acf5ecdbc22cd35a7367a76d9926a7e9bab8ca353af10f536",
+    "target_sha256": "82c132cf32a2f89acf5ecdbc22cd35a7367a76d9926a7e9bab8ca353af10f536"
+  },
+  "pooled-trained-stack": {
+    "actual_body_bytes_considered": {
+      "C": 241,
+      "D": 439,
+      "E": 455,
+      "H": 515,
+      "M": 260,
+      "N": 4123,
+      "Q": 260
+    },
+    "charged_header_bytes": 20,
+    "encoder_worker_seconds": 1.1193091719906079,
+    "forecast_id": "202612030414-AFDMTR-82c132cf32a2f89a",
+    "frame_bytes": 261,
+    "frame_sha256": "43214cd74210676a17b05d900499f9519740142b9a9ca7973bba0dbf7b5b82ce",
+    "kind": "revision",
+    "mode": "C",
+    "office": "MTR",
+    "prior_sha256": "7618f8ed7a8c2aa1e44a3d401f857e18124472f950122bcffc1a5f05b40b51e6",
+    "raw_bytes": 9704,
+    "restored_sha256": "82c132cf32a2f89acf5ecdbc22cd35a7367a76d9926a7e9bab8ca353af10f536",
+    "target_sha256": "82c132cf32a2f89acf5ecdbc22cd35a7367a76d9926a7e9bab8ca353af10f536"
+  }
+}

@@ -2,3 +2,5 @@
 revisions/development/messages/*.txt binary
 # Preserve the upstream license as distributed.
 release/direct_controls/7zip-source-license.txt -text -whitespace
+# Native trainer logs are retained byte for byte, including their progress characters.
+evidence/*-training/train.log -text -whitespace

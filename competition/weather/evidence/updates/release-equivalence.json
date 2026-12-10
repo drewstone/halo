@@ -1,0 +1,124 @@
+{
+  "arms": {
+    "pooled-no-model": {
+      "bulletins": 1010,
+      "changed_member_hashes": {
+        "receiver.py": {
+          "readable_sha256": "5eabc7c118a8623790cde01da36b11b39bd18a7e48806f40049efc25ddeeae43",
+          "registered_sha256": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f"
+        }
+      },
+      "changed_receiver_members": [
+        "receiver.py"
+      ],
+      "exact_receipts_excluding_timing": 1010,
+      "readable_one_install_total_bytes": 1023143,
+      "readable_receiver_bytes": 91904,
+      "readable_receiver_exact_reconstructions": 1010,
+      "readable_receiver_sha256": "7bbd8df3ee8a1741e8bbfd9ec5d7bf982b3a81fbc71ed47c8d38465b12fcd8a7",
+      "registered_one_install_total_bytes": 1023027,
+      "registered_receiver_bytes": 91788,
+      "registered_receiver_sha256": "baefa5dbc6e21b70ff5a4923239cfeb191917a03bcccefa544ee4e80093b9c75",
+      "supplemental_readable_install_difference_bytes": 116,
+      "unchanged_revision_frame_bytes": 771846,
+      "unchanged_seed_frame_bytes": 159393,
+      "wire_bytes_including_seeds": 931239,
+      "wire_sha256": "e397626238eced0a63321b3d548b1729db618d8eab6ff5ace552b0c88638c927"
+    },
+    "pooled-plain4m-ppm": {
+      "bulletins": 1010,
+      "changed_member_hashes": {
+        "receiver.py": {
+          "readable_sha256": "5eabc7c118a8623790cde01da36b11b39bd18a7e48806f40049efc25ddeeae43",
+          "registered_sha256": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f"
+        }
+      },
+      "changed_receiver_members": [
+        "receiver.py"
+      ],
+      "exact_receipts_excluding_timing": 1010,
+      "readable_one_install_total_bytes": 1710598,
+      "readable_receiver_bytes": 998324,
+      "readable_receiver_exact_reconstructions": 1010,
+      "readable_receiver_sha256": "7fdc402cdf2553a40406645d88888627b949a95674da1991795a80f365e88134",
+      "registered_one_install_total_bytes": 1710410,
+      "registered_receiver_bytes": 998136,
+      "registered_receiver_sha256": "1e33af9ac7b4b114cf7e98d74e24941b221d7e2175c9b724adc19a6946ddc323",
+      "supplemental_readable_install_difference_bytes": 188,
+      "unchanged_revision_frame_bytes": 552881,
+      "unchanged_seed_frame_bytes": 159393,
+      "wire_bytes_including_seeds": 712274,
+      "wire_sha256": "5a2a105547c0bfa666706041dc20ce8e4f69645d5abd1fa085729eb0f2089169"
+    },
+    "pooled-pretrained-q8": {
+      "bulletins": 1010,
+      "changed_member_hashes": {
+        "context_model.py": {
+          "readable_sha256": "9fa4139c87f9349fefcaf996438f72c4e014e0c977b5efdb40177ce24f52db48",
+          "registered_sha256": "49e0eb3778e3f537a4cdac2f139f9330a728ff540e7d3c3fb8b9e05b4d3354e7"
+        },
+        "receiver.py": {
+          "readable_sha256": "5eabc7c118a8623790cde01da36b11b39bd18a7e48806f40049efc25ddeeae43",
+          "registered_sha256": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f"
+        }
+      },
+      "changed_receiver_members": [
+        "context_model.py",
+        "receiver.py"
+      ],
+      "exact_receipts_excluding_timing": 1010,
+      "readable_one_install_total_bytes": 2763258,
+      "readable_receiver_bytes": 1832244,
+      "readable_receiver_exact_reconstructions": 1010,
+      "readable_receiver_sha256": "bea286a50ae5f65edd7c1440b8b8b25c46720ad25025523cc240a8f626b5a4e7",
+      "registered_one_install_total_bytes": 2762846,
+      "registered_receiver_bytes": 1831832,
+      "registered_receiver_sha256": "3dabafc047a8f48e5dafb39ad5652e21d4b35a32c322b1c564f267f1b9007263",
+      "supplemental_readable_install_difference_bytes": 412,
+      "unchanged_revision_frame_bytes": 771621,
+      "unchanged_seed_frame_bytes": 159393,
+      "wire_bytes_including_seeds": 931014,
+      "wire_sha256": "f780dfdff0393e0d2909dfe48c1092eeb4afc31932ebc0b92aad6fc919655d16"
+    },
+    "pooled-pretrained-stack": {
+      "bulletins": 1010,
+      "changed_member_hashes": {
+        "context_model.py": {
+          "readable_sha256": "9fa4139c87f9349fefcaf996438f72c4e014e0c977b5efdb40177ce24f52db48",
+          "registered_sha256": "49e0eb3778e3f537a4cdac2f139f9330a728ff540e7d3c3fb8b9e05b4d3354e7"
+        },
+        "receiver.py": {
+          "readable_sha256": "5eabc7c118a8623790cde01da36b11b39bd18a7e48806f40049efc25ddeeae43",
+          "registered_sha256": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f"
+        }
+      },
+      "changed_receiver_members": [
+        "context_model.py",
+        "receiver.py"
+      ],
+      "exact_receipts_excluding_timing": 1010,
+      "readable_one_install_total_bytes": 3450754,
+      "readable_receiver_bytes": 2738480,
+      "readable_receiver_exact_reconstructions": 1010,
+      "readable_receiver_sha256": "2fe113dfc837a9515fdb32b2603521b909a6e0f71e1a7dc3d590ce9e54e9767a",
+      "registered_one_install_total_bytes": 3450302,
+      "registered_receiver_bytes": 2738028,
+      "registered_receiver_sha256": "470ab22ce7f5885e74737aba0fa15b283b1a4034edf94604450f7c3e048fb0aa",
+      "supplemental_readable_install_difference_bytes": 452,
+      "unchanged_revision_frame_bytes": 552881,
+      "unchanged_seed_frame_bytes": 159393,
+      "wire_bytes_including_seeds": 712274,
+      "wire_sha256": "5a2a105547c0bfa666706041dc20ce8e4f69645d5abd1fa085729eb0f2089169"
+    }
+  },
+  "component_proof_sha256": {
+    "full-classical-release-proof.json": "bb8576b8315765ffef710f2730f5e4d731b7c4dcdb5709ec2ed4467d68c47360",
+    "full-stock-release-proof.json": "2954993fa243e1681d7809649ed19f13a8579e70255386519e44ea07d07d3fcb",
+    "no-model-release-proof.json": "61a2c55fe44032a9d4ba02e3902a380f7b48a4101e3b495b3417a8046b7c9af0",
+    "simple-stock-release-proof.json": "6026a3abe0b271d926d60442fe0a590b987dbe8e7a907906d8b113839bcd1eff"
+  },
+  "manifest_sha256": "1507c887799dc7ed05eb509909bbda751de0069539129465179c3f3f29f8ba14",
+  "readable_receiver_independent_reconstructions": 4040,
+  "registered_trials_reencoded": 4040,
+  "release_source_checks_sha256": "b58ebe0277883134db23aea5a8c91d8febb875c0af0436c494fa79d15810cf67"
+}

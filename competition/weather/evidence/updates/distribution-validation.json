@@ -1,0 +1,12 @@
+{
+  "charged_frames_checked": 18180,
+  "complete_receivers": 18,
+  "decoded_official_bulletins_per_arm": 1010,
+  "materialized_official_source_bytes": 6225622,
+  "official_manifest_sha256": "1507c887799dc7ed05eb509909bbda751de0069539129465179c3f3f29f8ba14",
+  "portable_source_materialization_independently_compared_to_official_bytes": 1010,
+  "receiver_member_digests_checked": 71,
+  "source_artifacts_checked_from_pinned_manifests": 21,
+  "total_receiver_archive_bytes": 13212728,
+  "total_wire_bytes": 18195576
+}

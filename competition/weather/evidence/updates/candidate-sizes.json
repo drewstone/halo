@@ -1,0 +1,75 @@
+{
+  "arms": {
+    "pooled-pretrained-q8": {
+      "best_conventional_only_with_same_menu": 771846,
+      "emitted_router_bytes_including_message_headers": 771621,
+      "individual_candidate_bytes_including_message_headers": {
+        "C": 990452,
+        "D": 772018,
+        "E": 839137,
+        "H": 805855,
+        "N": 2585226,
+        "Q": 996878
+      },
+      "median_best_neural_minus_best_conventional_body_bytes": 136.0,
+      "neural_candidate_longer": 922,
+      "neural_candidate_strictly_shortest": 27,
+      "neural_candidate_ties_best_conventional": 1,
+      "shorter_of_two_neural_candidates": 988954
+    },
+    "pooled-pretrained-stack": {
+      "best_conventional_only_with_same_menu": 552881,
+      "emitted_router_bytes_including_message_headers": 552881,
+      "individual_candidate_bytes_including_message_headers": {
+        "C": 990452,
+        "D": 772018,
+        "E": 839137,
+        "H": 805855,
+        "M": 554322,
+        "N": 2585226,
+        "Q": 996878
+      },
+      "median_best_neural_minus_best_conventional_body_bytes": 280.0,
+      "neural_candidate_longer": 950,
+      "neural_candidate_strictly_shortest": 0,
+      "neural_candidate_ties_best_conventional": 0,
+      "shorter_of_two_neural_candidates": 988954
+    },
+    "pooled-trained-q8": {
+      "best_conventional_only_with_same_menu": 771846,
+      "emitted_router_bytes_including_message_headers": 515292,
+      "individual_candidate_bytes_including_message_headers": {
+        "C": 516263,
+        "D": 772018,
+        "E": 839137,
+        "H": 805855,
+        "N": 2585226,
+        "Q": 566363
+      },
+      "median_best_neural_minus_best_conventional_body_bytes": -175.0,
+      "neural_candidate_longer": 20,
+      "neural_candidate_strictly_shortest": 929,
+      "neural_candidate_ties_best_conventional": 1,
+      "shorter_of_two_neural_candidates": 516263
+    },
+    "pooled-trained-stack": {
+      "best_conventional_only_with_same_menu": 552881,
+      "emitted_router_bytes_including_message_headers": 515167,
+      "individual_candidate_bytes_including_message_headers": {
+        "C": 516263,
+        "D": 772018,
+        "E": 839137,
+        "H": 805855,
+        "M": 554322,
+        "N": 2585226,
+        "Q": 566363
+      },
+      "median_best_neural_minus_best_conventional_body_bytes": -30.0,
+      "neural_candidate_longer": 31,
+      "neural_candidate_strictly_shortest": 918,
+      "neural_candidate_ties_best_conventional": 1,
+      "shorter_of_two_neural_candidates": 516263
+    }
+  },
+  "scope": "Secondary descriptions of lengths physically produced by the frozen sender. Independent restoration is guaranteed for the complete transmitted streams. Unselected candidate streams were measured at the encoder."
+}

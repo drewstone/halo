@@ -1,0 +1,615 @@
+{
+  "arms": {
+    "deflate-last": {
+      "arm": "deflate-last",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 7,
+      "one_install_total_bytes": 967540,
+      "parallel_encode_wall_seconds": 0.05286330000672024,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 0.1923706730012782,
+      "per_message_sha256": "7b24b47e26d01e35aeabcf45eb93dcb13b9eec9b1bbebc1f5867b502fd726bc2",
+      "receiver_bytes": 2292,
+      "receiver_members_sha256": {
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f"
+      },
+      "receiver_sha256": "7c1adb8ccd549e66338d608c10900f774f393c4c2def124982a88bd5f0bd7299",
+      "revision_frame_bytes": 805855,
+      "revision_modes": {
+        "H": 950
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 965248,
+      "wire_sha256": "20f38e52542425dcf119d111a6287cef02cca38b1092295742bf26afd89ad9f9"
+    },
+    "edits-deflate": {
+      "arm": "edits-deflate",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 7,
+      "one_install_total_bytes": 1000822,
+      "parallel_encode_wall_seconds": 0.22204572201007977,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 0.1997785519924946,
+      "per_message_sha256": "c148632d8e0746d9dd34c4eca320ff6a7eb4a89b253c6facf3d6208e40a83f42",
+      "receiver_bytes": 2292,
+      "receiver_members_sha256": {
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f"
+      },
+      "receiver_sha256": "7c1adb8ccd549e66338d608c10900f774f393c4c2def124982a88bd5f0bd7299",
+      "revision_frame_bytes": 839137,
+      "revision_modes": {
+        "E": 950
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 998530,
+      "wire_sha256": "4febe0a5ec89fdd4eacb307d0df70a318d978a772c7f742e043017c99844ad0b"
+    },
+    "pooled-empty-ppm": {
+      "arm": "pooled-empty-ppm",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 7,
+      "one_install_total_bytes": 975211,
+      "parallel_encode_wall_seconds": 0.7424143950047437,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 0.4157163049967494,
+      "per_message_sha256": "ed4fac7127c6a60779e57418060c1333608e393957bde98ed4b999c499b20d3c",
+      "receiver_bytes": 101988,
+      "receiver_members_sha256": {
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f",
+        "warm_ppmd": "6584a7c61dd8249990030d56d7297f99351d25c311f42ac6568557104fc84f9a",
+        "zstd_decode": "2b66ea21bda69c6d4e350a9bfb4cd8d4a20d9dbfb571794364d265ff88f255ee"
+      },
+      "receiver_sha256": "50da981f4a4ff0b8c4a53597f847e70c8e3ff0e294df2c1be075cd921fba6502",
+      "revision_frame_bytes": 713830,
+      "revision_modes": {
+        "D": 96,
+        "H": 1,
+        "M": 853
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 873223,
+      "wire_sha256": "e1c15265fd587a003480edd9664ab4df8074b54ae7522c18df72c8fa0950d3a6"
+    },
+    "pooled-no-model": {
+      "arm": "pooled-no-model",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 7,
+      "one_install_total_bytes": 1023027,
+      "parallel_encode_wall_seconds": 0.516984746005619,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 0.2916314570029499,
+      "per_message_sha256": "1e2a73260692011b71f02b0a246a922c0621e5a236c79a4f658c6c8d450ec388",
+      "receiver_bytes": 91788,
+      "receiver_members_sha256": {
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f",
+        "zstd_decode": "2b66ea21bda69c6d4e350a9bfb4cd8d4a20d9dbfb571794364d265ff88f255ee"
+      },
+      "receiver_sha256": "baefa5dbc6e21b70ff5a4923239cfeb191917a03bcccefa544ee4e80093b9c75",
+      "revision_frame_bytes": 771846,
+      "revision_modes": {
+        "D": 916,
+        "E": 8,
+        "H": 26
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 931239,
+      "wire_sha256": "e397626238eced0a63321b3d548b1729db618d8eab6ff5ace552b0c88638c927"
+    },
+    "pooled-plain1m-ppm": {
+      "arm": "pooled-plain1m-ppm",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 7,
+      "one_install_total_bytes": 1076121,
+      "parallel_encode_wall_seconds": 14.204895761009539,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 15.107796517986571,
+      "per_message_sha256": "1a75875ab3f5cbdd2b787d6f59433fb5261b2f3a5c3832fb049eacc7866eaba4",
+      "receiver_bytes": 351040,
+      "receiver_members_sha256": {
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f",
+        "seed": "cfcbc6ebd14892f7653fc90b9e663c234a9ec929bb46c9bdcc5b7341fecbe895",
+        "warm_ppmd": "6584a7c61dd8249990030d56d7297f99351d25c311f42ac6568557104fc84f9a",
+        "zstd_decode": "2b66ea21bda69c6d4e350a9bfb4cd8d4a20d9dbfb571794364d265ff88f255ee"
+      },
+      "receiver_sha256": "4d40ebcc02067f6d78cdc76a05f52e357f1ad1cf4f117f0145f2156845418ba3",
+      "revision_frame_bytes": 565688,
+      "revision_modes": {
+        "D": 37,
+        "M": 913
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 725081,
+      "wire_sha256": "8c6ca1d0977d181c69a85bd56636bd7bf6c1ff65ff6150ef10d8472c31c0a57a"
+    },
+    "pooled-plain4m-ppm": {
+      "arm": "pooled-plain4m-ppm",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 7,
+      "one_install_total_bytes": 1710410,
+      "parallel_encode_wall_seconds": 119.09682884000358,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 118.40386206800758,
+      "per_message_sha256": "f441427f313b6468de515be75a2e1599d8373851ed03c184027cc3ed1c68a38e",
+      "receiver_bytes": 998136,
+      "receiver_members_sha256": {
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f",
+        "seed": "1120e29d83f88c9a40e53b0ed4cb7b605d000fa62ec74d493cbb06fca7861025",
+        "warm_ppmd": "6584a7c61dd8249990030d56d7297f99351d25c311f42ac6568557104fc84f9a",
+        "zstd_decode": "2b66ea21bda69c6d4e350a9bfb4cd8d4a20d9dbfb571794364d265ff88f255ee"
+      },
+      "receiver_sha256": "1e33af9ac7b4b114cf7e98d74e24941b221d7e2175c9b724adc19a6946ddc323",
+      "revision_frame_bytes": 552881,
+      "revision_modes": {
+        "D": 38,
+        "M": 912
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 712274,
+      "wire_sha256": "5a2a105547c0bfa666706041dc20ce8e4f69645d5abd1fa085729eb0f2089169"
+    },
+    "pooled-pretrained-q8": {
+      "arm": "pooled-pretrained-q8",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 6,
+      "one_install_total_bytes": 2762846,
+      "parallel_encode_wall_seconds": 98.39839818200562,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 1.2172340940014692,
+      "per_message_sha256": "65017e55247b23cf8929132fed62d57268e5530098b90aaf0d24ea4548318493",
+      "receiver_bytes": 1831832,
+      "receiver_members_sha256": {
+        "context_model.py": "49e0eb3778e3f537a4cdac2f139f9330a728ff540e7d3c3fb8b9e05b4d3354e7",
+        "fixed_frame.py": "f0dad01076809e9a0171683025f3171937688cf5a60b0c68ee83b359840e0755",
+        "libqwen.so": "0770616e85ad16f0d297b05dad50b8223e9a86a920199a7d12c4327353dedaca",
+        "model.q8": "f119cd9af69f9a1a7a1ea56956e908476be3e418228877ca6cf9c0163f6712d0",
+        "pieces.bin": "2166149fbd549b71bb2d1694c5d9c6996e2002fe09869a745563c6c0e425c47b",
+        "rangecoder.py": "4fcac7cc74f03eb8435670b912651e538b2aeb9f297466922feb7c1c0c7fb2f5",
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f",
+        "zstd_decode": "2b66ea21bda69c6d4e350a9bfb4cd8d4a20d9dbfb571794364d265ff88f255ee"
+      },
+      "receiver_sha256": "3dabafc047a8f48e5dafb39ad5652e21d4b35a32c322b1c564f267f1b9007263",
+      "revision_frame_bytes": 771621,
+      "revision_modes": {
+        "C": 26,
+        "D": 892,
+        "E": 6,
+        "H": 25,
+        "Q": 1
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 931014,
+      "wire_sha256": "f780dfdff0393e0d2909dfe48c1092eeb4afc31932ebc0b92aad6fc919655d16"
+    },
+    "pooled-pretrained-stack": {
+      "arm": "pooled-pretrained-stack",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 6,
+      "one_install_total_bytes": 3450302,
+      "parallel_encode_wall_seconds": 227.56163528600882,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 143.9941010600014,
+      "per_message_sha256": "eb3dc9c2c0ae8bbfc2fd9d9bac64e2fb0acb3c486126c59745cc32e9d0212484",
+      "receiver_bytes": 2738028,
+      "receiver_members_sha256": {
+        "context_model.py": "49e0eb3778e3f537a4cdac2f139f9330a728ff540e7d3c3fb8b9e05b4d3354e7",
+        "fixed_frame.py": "f0dad01076809e9a0171683025f3171937688cf5a60b0c68ee83b359840e0755",
+        "libqwen.so": "0770616e85ad16f0d297b05dad50b8223e9a86a920199a7d12c4327353dedaca",
+        "model.q8": "f119cd9af69f9a1a7a1ea56956e908476be3e418228877ca6cf9c0163f6712d0",
+        "pieces.bin": "2166149fbd549b71bb2d1694c5d9c6996e2002fe09869a745563c6c0e425c47b",
+        "rangecoder.py": "4fcac7cc74f03eb8435670b912651e538b2aeb9f297466922feb7c1c0c7fb2f5",
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f",
+        "seed": "1120e29d83f88c9a40e53b0ed4cb7b605d000fa62ec74d493cbb06fca7861025",
+        "warm_ppmd": "6584a7c61dd8249990030d56d7297f99351d25c311f42ac6568557104fc84f9a",
+        "zstd_decode": "2b66ea21bda69c6d4e350a9bfb4cd8d4a20d9dbfb571794364d265ff88f255ee"
+      },
+      "receiver_sha256": "470ab22ce7f5885e74737aba0fa15b283b1a4034edf94604450f7c3e048fb0aa",
+      "revision_frame_bytes": 552881,
+      "revision_modes": {
+        "D": 38,
+        "M": 912
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 712274,
+      "wire_sha256": "5a2a105547c0bfa666706041dc20ce8e4f69645d5abd1fa085729eb0f2089169"
+    },
+    "pooled-trained-q8": {
+      "arm": "pooled-trained-q8",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 4,
+      "one_install_total_bytes": 2518145,
+      "parallel_encode_wall_seconds": 146.92483525600983,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 100.06150846400124,
+      "per_message_sha256": "2862a19a3c6a2d7f671109c6b47e10fd51352cc4f321b66b887a07b6041e03ce",
+      "receiver_bytes": 1843460,
+      "receiver_members_sha256": {
+        "context_model.py": "49e0eb3778e3f537a4cdac2f139f9330a728ff540e7d3c3fb8b9e05b4d3354e7",
+        "fixed_frame.py": "f0dad01076809e9a0171683025f3171937688cf5a60b0c68ee83b359840e0755",
+        "libqwen.so": "0770616e85ad16f0d297b05dad50b8223e9a86a920199a7d12c4327353dedaca",
+        "model.q8": "e2dcb15b34be9aa62a4cdd724da4c959f8d871bb16617c89ec07820f9147578d",
+        "pieces.bin": "2166149fbd549b71bb2d1694c5d9c6996e2002fe09869a745563c6c0e425c47b",
+        "rangecoder.py": "4fcac7cc74f03eb8435670b912651e538b2aeb9f297466922feb7c1c0c7fb2f5",
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f",
+        "zstd_decode": "2b66ea21bda69c6d4e350a9bfb4cd8d4a20d9dbfb571794364d265ff88f255ee"
+      },
+      "receiver_sha256": "a55eeb0baabbcb811d000cf5405828efbd84ff4e2bfbb50b8a3eea3fe5e6436c",
+      "revision_frame_bytes": 515292,
+      "revision_modes": {
+        "C": 930,
+        "D": 20
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 674685,
+      "wire_sha256": "820c30c8652880bf53e649158e2708719353781686f0ebb05f2f07f4d11fcd39"
+    },
+    "pooled-trained-stack": {
+      "arm": "pooled-trained-stack",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 6,
+      "one_install_total_bytes": 3424228,
+      "parallel_encode_wall_seconds": 231.42027693000273,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 68.58856951199414,
+      "per_message_sha256": "1200742ff6433964833e016dd8ce60466b12f8bf84099219a7c2a7d7f008d7e6",
+      "receiver_bytes": 2749668,
+      "receiver_members_sha256": {
+        "context_model.py": "49e0eb3778e3f537a4cdac2f139f9330a728ff540e7d3c3fb8b9e05b4d3354e7",
+        "fixed_frame.py": "f0dad01076809e9a0171683025f3171937688cf5a60b0c68ee83b359840e0755",
+        "libqwen.so": "0770616e85ad16f0d297b05dad50b8223e9a86a920199a7d12c4327353dedaca",
+        "model.q8": "e2dcb15b34be9aa62a4cdd724da4c959f8d871bb16617c89ec07820f9147578d",
+        "pieces.bin": "2166149fbd549b71bb2d1694c5d9c6996e2002fe09869a745563c6c0e425c47b",
+        "rangecoder.py": "4fcac7cc74f03eb8435670b912651e538b2aeb9f297466922feb7c1c0c7fb2f5",
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f",
+        "seed": "1120e29d83f88c9a40e53b0ed4cb7b605d000fa62ec74d493cbb06fca7861025",
+        "warm_ppmd": "6584a7c61dd8249990030d56d7297f99351d25c311f42ac6568557104fc84f9a",
+        "zstd_decode": "2b66ea21bda69c6d4e350a9bfb4cd8d4a20d9dbfb571794364d265ff88f255ee"
+      },
+      "receiver_sha256": "d59a7ed530791121c14def97e833840fb57e45b36861ae619d78235c3124868d",
+      "revision_frame_bytes": 515167,
+      "revision_modes": {
+        "C": 919,
+        "D": 20,
+        "M": 11
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 674560,
+      "wire_sha256": "bdd6b4e2688eecedbec4183f8f4e55f8e0563814933913f389c306d3383ab8db"
+    },
+    "ppm-last": {
+      "arm": "ppm-last",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 7,
+      "one_install_total_bytes": 874396,
+      "parallel_encode_wall_seconds": 0.2592132369900355,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 0.4443529319978552,
+      "per_message_sha256": "cb135b17fe35652a32290c84f4c42fed6bbb24c75ba3e3194f13283580805d0a",
+      "receiver_bytes": 13872,
+      "receiver_members_sha256": {
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f",
+        "warm_ppmd": "6584a7c61dd8249990030d56d7297f99351d25c311f42ac6568557104fc84f9a"
+      },
+      "receiver_sha256": "3b241a6c4832ee4c9d8b80c7f9dd903a8317e942b458f95b4c66ab20d678ad94",
+      "revision_frame_bytes": 701131,
+      "revision_modes": {
+        "P": 950
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 860524,
+      "wire_sha256": "246a2b62cfc75dfd724b8f20b27a8727c0a5d088779d7c56ab6fd11e399c657c"
+    },
+    "ppm-last-plus-1m": {
+      "arm": "ppm-last-plus-1m",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 7,
+      "one_install_total_bytes": 1109121,
+      "parallel_encode_wall_seconds": 14.517782341994462,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 16.59396139200544,
+      "per_message_sha256": "1a01859e83f6bb222d2e091fcb7a13062a3c42d619051bc09551e140e079566f",
+      "receiver_bytes": 263004,
+      "receiver_members_sha256": {
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f",
+        "seed": "cfcbc6ebd14892f7653fc90b9e663c234a9ec929bb46c9bdcc5b7341fecbe895",
+        "warm_ppmd": "6584a7c61dd8249990030d56d7297f99351d25c311f42ac6568557104fc84f9a"
+      },
+      "receiver_sha256": "6dc1b6e864bfb2bd3a9d0fe1dce2339a478cf9aa05b43ff64b2cc26d311a95bd",
+      "revision_frame_bytes": 686724,
+      "revision_modes": {
+        "P": 950
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 846117,
+      "wire_sha256": "ed0f72fb1052a3b09ba9852f55a5c68330a3b6e0df957ace0b4019895c78d4d0"
+    },
+    "ppm-last-plus-4m": {
+      "arm": "ppm-last-plus-4m",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 7,
+      "one_install_total_bytes": 1784372,
+      "parallel_encode_wall_seconds": 112.23258251800144,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 129.98043277900433,
+      "per_message_sha256": "1d48687c977bffebcfb7764322548bb7d2b8debcc3d3982aa56bbea7aabc3899",
+      "receiver_bytes": 910092,
+      "receiver_members_sha256": {
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f",
+        "seed": "1120e29d83f88c9a40e53b0ed4cb7b605d000fa62ec74d493cbb06fca7861025",
+        "warm_ppmd": "6584a7c61dd8249990030d56d7297f99351d25c311f42ac6568557104fc84f9a"
+      },
+      "receiver_sha256": "538953c8bcb2b6251e0198285a7bd7ca25ac8fb8ef71be6248f3b2fa06de707e",
+      "revision_frame_bytes": 714887,
+      "revision_modes": {
+        "P": 950
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 874280,
+      "wire_sha256": "46d6ec2546b35e481cc27259740dadc57cc33e13c9d51704f5bec8dea47307e5"
+    },
+    "ppm-static-4m": {
+      "arm": "ppm-static-4m",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 7,
+      "one_install_total_bytes": 2133726,
+      "parallel_encode_wall_seconds": 115.28737134199764,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 138.31343398900935,
+      "per_message_sha256": "0cccc3658a3e42d5dbc27306024837f799c623cdeb388a507aa36c3e19cd565b",
+      "receiver_bytes": 910092,
+      "receiver_members_sha256": {
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f",
+        "seed": "1120e29d83f88c9a40e53b0ed4cb7b605d000fa62ec74d493cbb06fca7861025",
+        "warm_ppmd": "6584a7c61dd8249990030d56d7297f99351d25c311f42ac6568557104fc84f9a"
+      },
+      "receiver_sha256": "538953c8bcb2b6251e0198285a7bd7ca25ac8fb8ef71be6248f3b2fa06de707e",
+      "revision_frame_bytes": 1064241,
+      "revision_modes": {
+        "F": 950
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 1223634,
+      "wire_sha256": "efda4d30f958fb3dbaa8b099b00918256eb407a615d16d6b72d3224e6324706d"
+    },
+    "xdelta3-lzma": {
+      "arm": "xdelta3-lzma",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 7,
+      "one_install_total_bytes": 1404603,
+      "parallel_encode_wall_seconds": 5.966551021003397,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 0.3162871980021009,
+      "per_message_sha256": "9247274af9ba38babd3b07ab69d3d7bd0ce1b3bd70638515420b2084e6882343",
+      "receiver_bytes": 155532,
+      "receiver_members_sha256": {
+        "liblzma.so.5": "26b37d25f7ca2a2d348de8ecabacda12e921cd933b21fa069a179760db77219d",
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f",
+        "xdelta3": "dc6bdc6ee86b2b3e389c937610c0b2508e31ca53c197de6f9c176909c546a846"
+      },
+      "receiver_sha256": "e64436ff5b8bacd8f8353e1f935226763f1c583119f5f4ef83ab55f62cacf8e2",
+      "revision_frame_bytes": 1089678,
+      "revision_modes": {
+        "X": 950
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 1249071,
+      "wire_sha256": "e7ffc226efd562e65c70b44518b1dd7f6926215fa362ee118c5a99169214279d"
+    },
+    "xdelta3-vcdiff": {
+      "arm": "xdelta3-vcdiff",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 7,
+      "one_install_total_bytes": 1423324,
+      "parallel_encode_wall_seconds": 5.945239665990812,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 0.30728344700764865,
+      "per_message_sha256": "a7ae310166910fbbbe3663f52a1170d6d20d114b705a7f084e22092ec8935a2c",
+      "receiver_bytes": 155532,
+      "receiver_members_sha256": {
+        "liblzma.so.5": "26b37d25f7ca2a2d348de8ecabacda12e921cd933b21fa069a179760db77219d",
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f",
+        "xdelta3": "dc6bdc6ee86b2b3e389c937610c0b2508e31ca53c197de6f9c176909c546a846"
+      },
+      "receiver_sha256": "e64436ff5b8bacd8f8353e1f935226763f1c583119f5f4ef83ab55f62cacf8e2",
+      "revision_frame_bytes": 1108399,
+      "revision_modes": {
+        "X": 950
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 1267792,
+      "wire_sha256": "f192c00c0db71a825c4fe350c167287f0ae28ca0e9f7ccf9a8a288dd650838ba"
+    },
+    "zlib-only": {
+      "arm": "zlib-only",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 7,
+      "one_install_total_bytes": 2746911,
+      "parallel_encode_wall_seconds": 0.06035597600566689,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 0.18993788700026926,
+      "per_message_sha256": "ce2c473442e021944e532cce3806f6cd5eb706ea229b1569cf6bc7708b1a3a4d",
+      "receiver_bytes": 2292,
+      "receiver_members_sha256": {
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f"
+      },
+      "receiver_sha256": "7c1adb8ccd549e66338d608c10900f774f393c4c2def124982a88bd5f0bd7299",
+      "revision_frame_bytes": 2585226,
+      "revision_modes": {
+        "N": 950
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 2744619,
+      "wire_sha256": "cfda07c8bfff1cbe2317bce6c7401f23f791c8464cc0d7cf7fd4f4013596df8e"
+    },
+    "zstd-patch": {
+      "arm": "zstd-patch",
+      "cases": 1010,
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "maximum_parallel_offices": 7,
+      "one_install_total_bytes": 1023199,
+      "parallel_encode_wall_seconds": 0.22310723100963514,
+      "parallel_office_streams_unpack_and_decode_wall_seconds": 0.29352805600501597,
+      "per_message_sha256": "90aa4dcda27b51242586fa277d0a2475df25aa46ff28f5825a05868f392f09f6",
+      "receiver_bytes": 91788,
+      "receiver_members_sha256": {
+        "receiver.py": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f",
+        "zstd_decode": "2b66ea21bda69c6d4e350a9bfb4cd8d4a20d9dbfb571794364d265ff88f255ee"
+      },
+      "receiver_sha256": "baefa5dbc6e21b70ff5a4923239cfeb191917a03bcccefa544ee4e80093b9c75",
+      "revision_frame_bytes": 772018,
+      "revision_modes": {
+        "D": 950
+      },
+      "revision_source_bytes": 5867889,
+      "revisions": 950,
+      "seeds": 60,
+      "source_bytes": 6225622,
+      "total_frames_bytes": 931411,
+      "wire_sha256": "64a8b19156a5529cd2a0c3cf257ed441fff2e4de8b08c688c75b321bf5a01da5"
+    }
+  },
+  "cases": 1010,
+  "frames_csv_sha256": "42fe5757df5c5ab59c93398bb3750736a7c2129569a8334b38ae5f94b756623f",
+  "lowest_conventional_cold": "ppm-last",
+  "lowest_conventional_updates": "pooled-plain4m-ppm",
+  "manifest_sha256": "1507c887799dc7ed05eb509909bbda751de0069539129465179c3f3f29f8ba14",
+  "offices": 60,
+  "protocol_sha256": "667a56ff182ab54b396c4f2ab083a59f03f5c172408affd7464d2aac8b2cdce8",
+  "registered_comparisons": [
+    {
+      "challenger": "pooled-trained-stack",
+      "forecast_negative": 0,
+      "forecast_positive": 918,
+      "forecast_ties": 32,
+      "mean_bytes_saved_per_revision": 39.69894736842105,
+      "office_cluster_ci_95_total_revision_bytes": [
+        34643.925,
+        40699.0
+      ],
+      "office_negative": 0,
+      "office_positive": 60,
+      "office_ties": 0,
+      "reference": "pooled-pretrained-stack",
+      "reference_minus_challenger_revision_bytes": 37714
+    },
+    {
+      "challenger": "pooled-trained-stack",
+      "forecast_negative": 0,
+      "forecast_positive": 918,
+      "forecast_ties": 32,
+      "mean_bytes_saved_per_revision": 39.69894736842105,
+      "office_cluster_ci_95_total_revision_bytes": [
+        34643.925,
+        40699.0
+      ],
+      "office_negative": 0,
+      "office_positive": 60,
+      "office_ties": 0,
+      "reference": "pooled-plain4m-ppm",
+      "reference_minus_challenger_revision_bytes": 37714
+    },
+    {
+      "challenger": "pooled-trained-q8",
+      "forecast_negative": 0,
+      "forecast_positive": 929,
+      "forecast_ties": 21,
+      "mean_bytes_saved_per_revision": 269.82,
+      "office_cluster_ci_95_total_revision_bytes": [
+        236133.625,
+        276514.4
+      ],
+      "office_negative": 0,
+      "office_positive": 60,
+      "office_ties": 0,
+      "reference": "pooled-pretrained-q8",
+      "reference_minus_challenger_revision_bytes": 256329
+    },
+    {
+      "challenger": "pooled-trained-q8",
+      "forecast_negative": 0,
+      "forecast_positive": 929,
+      "forecast_ties": 21,
+      "mean_bytes_saved_per_revision": 270.0568421052632,
+      "office_cluster_ci_95_total_revision_bytes": [
+        236380.525,
+        276759.2
+      ],
+      "office_negative": 0,
+      "office_positive": 60,
+      "office_ties": 0,
+      "reference": "pooled-no-model",
+      "reference_minus_challenger_revision_bytes": 256554
+    }
+  ],
+  "round_trips": 18180,
+  "source_bytes": 6225622,
+  "trained_stack_minus_lowest_conventional_cold_bytes": 2549832
+}

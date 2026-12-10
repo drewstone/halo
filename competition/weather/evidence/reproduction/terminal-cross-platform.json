@@ -1,0 +1,30 @@
+{
+  "model_sha256": "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92",
+  "model": "selected terminal CPU training",
+  "records_equal": 180,
+  "source_total_bytes": 1106038,
+  "frame_bytes": 203593,
+  "platforms": {
+    "linux_official_clean": {
+      "receiver_bytes": 1751428,
+      "receiver_sha256": "a205197dd5eaf436ef8b22704c79f761b2581d83ee7602a25313233c67a1a27d",
+      "first_delivery_bytes": 1955021
+    },
+    "macos_arm64_canonical": {
+      "receiver_bytes": 1751280,
+      "receiver_sha256": "27a1284acae676e48ee90d67db93a979571e8a6909c413b6f74b7e754cfc0c7f",
+      "first_delivery_bytes": 1954873
+    }
+  },
+  "canonical_archive": "003133ac6b9e6ba2a234bce5b75a3cf8fe902f389c5423a8380aca689d89c72d",
+  "clean_archive": "43697413207e54049d2ff1ee8df58f2ba5016dbf4922574179d872dbd6a509d3",
+  "equal_fields": [
+    "panel_sha256",
+    "files_sha256",
+    "records",
+    "frame_bytes",
+    "raw_bytes",
+    "roundtrips_verified"
+  ],
+  "receiver_difference": "The shipped package includes the native library for the platform. The competition first-delivery figure uses the official Linux receiver."
+}

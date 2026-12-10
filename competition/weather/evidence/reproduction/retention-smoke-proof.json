@@ -1,0 +1,15 @@
+{
+  "development_panel": "15 October complete weather discussions",
+  "frame_bytes": [
+    39138,
+    12242
+  ],
+  "exact_roundtrips_per_model": 15,
+  "story_device": "cpu",
+  "same_story_targets": 21121,
+  "stock_story_nats_per_token": 1.3990019351175191,
+  "trained_story_nats_per_token": 4.713821510663804,
+  "public_story_code_sha256": "7d6f434231465de5adf54fc9e5e9d86e8b8779e822cc7ef2f20f9bdc52166406",
+  "cuda_expected_failure_on_cpu_host": "RuntimeError: Story retention requires a visible CUDA device for this command",
+  "actual_cuda_validation": false
+}

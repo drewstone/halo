@@ -1,0 +1,26 @@
+{
+  "compact_files": {
+    "candidate-sizes.json": "e2843fa45dd29f3845da836c5003ce89aabb4cdcac8f4475a5b44c17f6d0605a",
+    "distribution-validation.json": "9a3df71ee277ec56d4538d194ac20dce6f96fd0c4be7fd174495db8850668c16",
+    "first-update.json": "b9ae98b991649564c23a961b4006655120f1dc777da56a3076c559807e31c677",
+    "installation-scenarios.json": "a2b4904a14198daca3be1d9eb857ec38c038fa170bf87cbf2dbf2750d7ba2065",
+    "model-provenance.json": "2add3765d0e81173fa2111494c0ca319ea6d5c8ffd21e28a3853a655c397d5bf",
+    "observed-installation-frontier.json": "931fbd1ed2e84ecca242c849b618f975efb387251c24926c0682b597cbb7c8b2",
+    "packages.json": "f3e7755732f8c6b37777be34d9450a67e9d0662db48d6f3836c4de13d4036c23",
+    "release-equivalence.json": "3c99dac418b19937594f11c84783c2a48957f756d4ad346a8808bb8eda8e98c4",
+    "results.json": "ad0cc983d8c2b5414992e98bbcfc40c9bee4b119d986dcd26b9c42785da097b6"
+  },
+  "full_api_records_sha256": {
+    "frames.csv.gz": "d5e22d985ba8035db5c7a0612919c617dd853d1afd6a7d95084bd7fd2dd15827",
+    "per-message.jsonl.gz": "c2a6b9da1459f99041305c1fcbd06a4ec94dd8ca94f65910f0b647d3f0ccd39d"
+  },
+  "full_hub_relative_paths": {
+    "all_eligible_mode_lengths": "revisions/evidence/per-message.jsonl.gz",
+    "complete_byte_table": "revisions/evidence/frames.csv.gz",
+    "physical_receivers_and_wires": "revisions/receivers/",
+    "receiver_component_and_frame_checks": "revisions/evidence/results.json",
+    "source": "revisions/source/"
+  },
+  "hub_subtree_checksums_sha256": "4393abeb11d92278359cc5806e26e1c05cadca41be274c5a488fc572cbd1b58a",
+  "model_selection": "Final terminal CPU checkpoint. The registered H100 supplier runs did not start."
+}

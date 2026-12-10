@@ -1,34 +1,51 @@
-# Lossless forecast updates
+# Lossless forecast subscriptions
 
-A subscriber keeps each office’s most recently reconstructed Area Forecast Discussion. Every new record contains its office, update mode, length and checksums of both the reference and the new bulletin. The first bulletin per office travels in full with DEFLATE compression. Later records may copy bytes from that office’s previous bulletin.
+A subscriber receives the first Area Forecast Discussion from each office in full. Later bulletins can copy any exact span from the same office’s most recently received bulletin. The decoder reconstructs every byte, including whitespace. The first four bytes of each record give its length. The following 16 identify the office, mode, reference CRC32, restored CRC32 and restored length.
 
-The neural receiver range-codes inserted text using TinyQwen. One mode conditions each insertion on up to 32 tokens from the preceding 96 reconstructed bytes. Both endpoints independently recover those tokens. The sender compares the physical frames available to its receiver and transmits the shortest, with a deterministic tie rule. The classical receiver gets the identical menu of conventional candidates. The matched stock neural receiver differs from the trained one only in its weights.
+For inserted text, TinyQwen supplies integer token probabilities to an arithmetic coder. Mode Q codes the joined insertions. Mode C restarts at each insertion, reconstructing up to 32 context tokens from its previous 96 output bytes. The sender encodes every eligible alternative and transmits the shortest. The matched stock and trained stacks share the conventional candidates, native model runtime, byte vocabulary and frame format.
 
-## Reproduction
+## Measure a feed
 
-Run the following on x86-64 Linux with CPython 3.12, the encoder’s Hugging Face `tokenizers` package, Zstandard, xdelta3, a C compiler, libzstd-dev and liblzma. The subscriber uses CPython’s standard library and the C runtime. Every additional decoder, model, prior and library used by the selected arm is included in the measured receiver archive.
+Run the sender on x86-64 Linux with CPython 3.12, the Hugging Face tokenizers sender library, a C compiler, libzstd-dev, zstd, xdelta3 and liblzma. The receiver assumes CPython's standard library and the system C runtime. Its measured archive contains the rest of its decoder, library, vocabulary, prior and weights according to the selected arm.
+
+Prepare the assets once. The stock and trained packet arguments refer to the corresponding fixed-point Q8 model receiver archives. The nine pinned 7-Zip source files are fetched and hash-checked unless a local source directory is provided with `--sdk`.
 
 ```sh
 python prepare_assets.py /tmp/revision-assets \
-  --stock-q8 /path/to/stock/decoder.tar.xz \
-  --trained-q8 /path/to/trained/decoder.tar.xz \
-  --tokenizer /path/to/stock/tokenizer.json \
+  --stock-q8 /data/stock/decoder.tar.xz \
+  --trained-q8 /data/trained/decoder.tar.xz \
+  --tokenizer /data/stock/tokenizer.json \
   --xdelta3 /usr/bin/xdelta3
-python evaluate.py /data/manifest.jsonl /tmp/revision-run --assets /tmp/revision-assets --jobs 6
-python adjudicate.py /data/manifest.jsonl /tmp/revision-run /tmp/revision-results
+python evaluate.py /data/panel/manifest.jsonl /tmp/revision-run \
+  --assets /tmp/revision-assets --jobs 6
+python adjudicate.py /data/panel/manifest.jsonl /tmp/revision-run /tmp/revision-results
 ```
 
-Each manifest line has `group` for the three-letter office code, `path` relative to the manifest, `sha256` and `bytes`. The file lists all bulletins in chronological order. A fresh subscriber process at each office can reconstruct its entire stream from the receiver archive and the transmitted frames. Its inputs contain no publisher files.
+Each JSONL manifest row provides the three-letter `group`, file `path` relative to the manifest, source length in `bytes` and `sha256`. Rows must be in chronological order. The sender verifies the original digest. Fresh receiver processes consume only the shipped receiver files and each office’s stream. Each arm retains its receiver archive, concatenated wire stream, per-message record and aggregate receipt. Adjudication checks every frame boundary, reference, source digest and exact result before publishing its office-cluster bootstrap.
 
-Each receiver directory contains `receiver.tar.xz`, `updates.bin`, `per-message.jsonl` and `receipt.json`. The per-message receipt records the original hash, restored hash, preceding message hash, wire hash, length and transmitted mode. `adjudicate.py` checks those records and their frame boundaries directly before producing the full table and office-cluster bootstrap comparisons.
+## Replay the first update
 
-## Conventional prior
-
-The included 4 MiB dictionary is the prefix of 822 verified public weather products from January–September 2026. The source manifest names the Iowa Environmental Mesonet product identifier, size and SHA-256 of every product. The 1 MiB version uses the first 1,048,576 bytes of this same bank. The public reconstruction checks every constituent product before concatenation and verifies the resulting dictionary digest.
+The subscriber can restore the earliest update from a chosen office directly from the physical wire. It requires the installed archive and the transmitted bytes. This example extracts the first two MTR records and returns the second original bulletin.
 
 ```sh
-python build_weather_prior.py /tmp/weather.prior
-sha256sum /tmp/weather.prior
+python replay_subscriber_example.py /tmp/revision-run/pooled-trained-stack/receiver.tar.xz \
+  /tmp/revision-run/pooled-trained-stack/updates.bin --office MTR --emit /tmp/forecast.txt
 ```
 
-The expected SHA-256 is `1120e29d83f88c9a40e53b0ed4cb7b605d000fa62ec74d493cbb06fca7861025`. The development results refer to the exploratory checkpoint used to design the wire format on June 1, 2025 weather. The frozen test protocol calls for a new weather-only checkpoint and its matched stock model.
+## Reproduce the registered installation
+
+The default `--receiver-source measured` packs the exact Python sources from the preregistered receiver. They are available for inspection and standalone use in `wire-v1/receiver-sources.tar.xz` and in the original research snapshot under `competition/weather/revisions`. Their individual hashes and source commit are in `wire-v1/provenance.json`. The release sender, analysis and receiver implementations here are maintained as readable source. The measured wire, candidate decisions and cold installation sizes can be reproduced while preserving the original compressed source lengths.
+
+To deploy the readable receiver, pass `--receiver-source readable` to the same evaluation command. This alternative charges the archive it actually sends. `verify_release.py` checks an independently encoded release run against the registered result, compares every candidate measurement except timing, and replays the complete original wire through a separately unpacked readable receiver. It records the two measured installation sizes and their hashes.
+
+```sh
+python verify_release.py /data/panel/manifest.jsonl /data/registered-run \
+  /tmp/revision-run /tmp/release-equivalence.json --assets /tmp/revision-assets \
+  --jobs 6 --arms pooled-no-model pooled-plain4m-ppm pooled-pretrained-q8 pooled-pretrained-stack
+```
+
+## Public materials
+
+The 4 MiB conventional prefix is the start of a verified concatenation of 822 public January–September 2026 weather products. Its SHA-256 is `1120e29d83f88c9a40e53b0ed4cb7b605d000fa62ec74d493cbb06fca7861025`. Each product identifier, byte length and SHA-256 is in `native/office-primer-sources.csv.gz`. Rebuild with `python build_weather_prior.py /tmp/weather.prior`. The smaller prefix is the first 1 MiB of those same bytes. [Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu/wx/afos/)
+
+The native conventional decoders use PPMd7 order 10 and Zstandard. The independent delta controls use xdelta3 VCDIFF, with and without its LZMA secondary compressor. The exact distribution versions, archive and binary hashes are in the study's dependency manifests. [PPMd7 source](https://github.com/ip7z/7zip/tree/d3296e39e1f1f92c7b41c0c3848e65640428d42d/C) · [Zstandard](https://github.com/facebook/zstd) · [xdelta](https://github.com/jmacd/xdelta)

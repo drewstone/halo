@@ -1,0 +1,22 @@
+{
+  "members": {
+    "context_model.py": {
+      "git_path": "competition/weather/revisions/context_model.py",
+      "readable_bytes": 4021,
+      "readable_sha256": "9fa4139c87f9349fefcaf996438f72c4e014e0c977b5efdb40177ce24f52db48",
+      "registered_bytes": 3221,
+      "registered_sha256": "49e0eb3778e3f537a4cdac2f139f9330a728ff540e7d3c3fb8b9e05b4d3354e7"
+    },
+    "receiver.py": {
+      "git_path": "competition/weather/revisions/receiver.py",
+      "readable_bytes": 7307,
+      "readable_sha256": "5eabc7c118a8623790cde01da36b11b39bd18a7e48806f40049efc25ddeeae43",
+      "registered_bytes": 6379,
+      "registered_sha256": "72e94db0c834188437cdf7fefa4c1aa440c27184e054b055fdeec79c6b7ad57f"
+    }
+  },
+  "prior_freeze_commit": "75dc51c192935b86b241abc7d0a0d022a337a33b",
+  "registered_source_commit": "cd07b4daff175d07b3fe0b6d8257e5c7a5990fbb",
+  "source_archive_bytes": 3176,
+  "source_archive_sha256": "980da15097844bee4c3a3f54ebdfc7b5a3927d34c5ee7d9be84672bd9fbc3f87"
+}

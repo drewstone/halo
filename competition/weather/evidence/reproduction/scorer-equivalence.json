@@ -15,5 +15,28 @@
   "excluded_from_equivalence": [
     "elapsed_seconds",
     "wall_seconds_including_fetch"
-  ]
+  ],
+  "standalone_conventional_controls": {
+    "ppmd7-order10-4m": {
+      "compared_per_bulletin": 180,
+      "frame_bytes": 198483,
+      "receiver_bytes": 909144,
+      "wire_sha256": "2ceea318db4774b50e96d8022b6abaf7f4672a3bfcdd20d51a06aee97c1290e7",
+      "receiver_sha256": "85fae1c31c4cfe9aac304176ec03845d6530c4423fa1ab6110291a52c482ee2f"
+    },
+    "zstd-19": {
+      "compared_per_bulletin": 180,
+      "frame_bytes": 478085,
+      "receiver_bytes": 89152,
+      "wire_sha256": "10eb4edc085db905e5443901b79bb0aa4543db8d25e7a7c45de8c90d3fa3d5ae",
+      "receiver_sha256": "56d0e7908fd6bfb68dfb26073cfaf2e2c667ba910d07519b72ed843494f6613e"
+    },
+    "deflate-9": {
+      "compared_per_bulletin": 180,
+      "frame_bytes": 483243,
+      "receiver_bytes": 452,
+      "wire_sha256": "f63e4d8aaed6e57ab92d727eddc13670dd1426871866bb367cc365349c719d25",
+      "receiver_sha256": "696ecddb2d7907bb21277e6ca469854dc8fa67feaf485dbeb45fac7193ef3f8d"
+    }
+  }
 }

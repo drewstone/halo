@@ -1,0 +1,57 @@
+{
+  "checks": {
+    "ruff 0.15.16": {
+      "check": {
+        "code": 0,
+        "stdout": "All checks passed!"
+      },
+      "format --check": {
+        "code": 0,
+        "stdout": "9 files already formatted"
+      }
+    },
+    "ruff 0.9.10": {
+      "check": {
+        "code": 0,
+        "stdout": "All checks passed!"
+      },
+      "format --check": {
+        "code": 0,
+        "stdout": "9 files already formatted"
+      }
+    }
+  },
+  "halo_lockfile_sha256": "250b814354a025f65081ccf38259458272e74e6eaac89881d9572f491b58f936",
+  "halo_pyproject_sha256": "4007468812cc432330a90c474d8545a13d115e30b9c48e406649ee2c6530ba0c",
+  "release_tree_sha256": "a19a3e5e24fcc77143bbecf5761ad11825d61728191d63585db7a6fe025b6d29",
+  "source_files_sha256": {
+    "README.md": "9e10fa3d97dc406fcf976a186af9e9456ac119f9f66f046943709649f70e7451",
+    "adjudicate.py": "a1fdf9b83fe4fa2c88b4ea4c58355bfae11fb29dc1cd0d624af5652158a177de",
+    "build_weather_prior.py": "38c8ad8e05a4dbe60c663234b3b0397a9185a8cc22e68b188797f93e57400604",
+    "context_model.py": "9fa4139c87f9349fefcaf996438f72c4e014e0c977b5efdb40177ce24f52db48",
+    "evaluate.py": "4b29ae23ae45b856c4017365fc54d0a48c7b198923a57bb666dac7ba35f544ca",
+    "native/office-primer-sources.csv.gz": "68c50e8c92dba99b9ebf91205ace68b58af59b07997436d5e37314b5561905f8",
+    "native/upstream-source-hashes.json": "fa2df83796150ae6c2dd0c8c95ef4e1c040ab4930514171f3fab8f960080f9f2",
+    "native/warm_ppmd.c": "957311643e433fc21443c04514c65521e9f7ef2e2e68eb01d9babd8c24e03ebc",
+    "native/weather-prior.raw.xz": "c986205cb8e2b728ce5ee825ef0db434da91ceec0c53e405aa76298e51806765",
+    "native/zstd_decode.c": "567c5967473421ff3f6b8372d2dc3358488fc781b043361676086a324af9711a",
+    "observed_amortization.py": "d3f69661c35465485f59c3e927d9f114f3a1755c0b8e2c5d269a265f06c462bf",
+    "prepare_assets.py": "f0dc36b20bf2a29f98a03ccbf2678d06f22d663402a7431277fde8428845673a",
+    "protocol.json": "667a56ff182ab54b396c4f2ab083a59f03f5c172408affd7464d2aac8b2cdce8",
+    "receiver.py": "5eabc7c118a8623790cde01da36b11b39bd18a7e48806f40049efc25ddeeae43",
+    "replay_subscriber_example.py": "8b7b5ebc9dba32ce63982f99063240737ada57b1f0003a66a4b691f1540e96e6",
+    "verify_release.py": "af64d43f93bd6b8ef85bf86187935a6f0b472daa5099ced84fb1c4ddb041ed02",
+    "wire-v1/provenance.json": "b83878df9233b806634280a21fb04315783eeedd1853d7126dd810f9d49eff8b",
+    "wire-v1/receiver-sources.tar.xz": "980da15097844bee4c3a3f54ebdfc7b5a3927d34c5ee7d9be84672bd9fbc3f87"
+  },
+  "ubuntu_x86_64_native_rebuild": {
+    "warm_ppmd": {
+      "rebuilt_binary_sha256": "6584a7c61dd8249990030d56d7297f99351d25c311f42ac6568557104fc84f9a",
+      "registered_binary_sha256": "6584a7c61dd8249990030d56d7297f99351d25c311f42ac6568557104fc84f9a"
+    },
+    "zstd_decode": {
+      "rebuilt_binary_sha256": "2b66ea21bda69c6d4e350a9bfb4cd8d4a20d9dbfb571794364d265ff88f255ee",
+      "registered_binary_sha256": "2b66ea21bda69c6d4e350a9bfb4cd8d4a20d9dbfb571794364d265ff88f255ee"
+    }
+  }
+}

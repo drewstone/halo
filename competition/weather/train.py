@@ -13,6 +13,7 @@ from pathlib import Path
 
 import torch
 import yaml
+from huggingface_hub import snapshot_download
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
@@ -51,10 +52,11 @@ def main():
     cfg = yaml.safe_load(CONFIG.read_bytes())
     model = args.model_dir
     if model is None:
-        from huggingface_hub import snapshot_download
-
-        model = Path(snapshot_download(cfg["model_name_or_path"], revision=cfg["model_revision"],
-                                       token=False, allow_patterns=list(STOCK)))
+        model = Path(
+            snapshot_download(
+                cfg["model_name_or_path"], revision=cfg["model_revision"], token=False, allow_patterns=list(STOCK)
+            )
+        )
     model = model.resolve()
     for name, expected in STOCK.items():
         if digest(model / name) != expected:
@@ -64,17 +66,29 @@ def main():
             raise ValueError("The registered CUDA run requires one visible H100")
         hardware = torch.cuda.get_device_name(0)
     else:
-        hardware = next((x.split(":", 1)[1].strip() for x in Path("/proc/cpuinfo").read_text().splitlines()
-                         if x.startswith("model name")), "x86_64 CPU")
+        hardware = next(
+            (
+                x.split(":", 1)[1].strip()
+                for x in Path("/proc/cpuinfo").read_text().splitlines()
+                if x.startswith("model name")
+            ),
+            "x86_64 CPU",
+        )
     output.mkdir(parents=True, exist_ok=True)
     receipt_file = output / "run.json"
     receipt = {
-        "started_utc": datetime.now(UTC).isoformat(), "complete": False,
-        "model": cfg["model_name_or_path"], "revision": cfg["model_revision"],
-        "device": args.device, "hardware": hardware, "torch": str(torch.__version__),
-        "config_sha256": digest(CONFIG), "training_driver_sha256": digest(Path(__file__)),
+        "started_utc": datetime.now(UTC).isoformat(),
+        "complete": False,
+        "model": cfg["model_name_or_path"],
+        "revision": cfg["model_revision"],
+        "device": args.device,
+        "hardware": hardware,
+        "torch": str(torch.__version__),
+        "config_sha256": digest(CONFIG),
+        "training_driver_sha256": digest(Path(__file__)),
         "native_sft_sha256": digest(REPO / "scripts/training/sft.py"),
-        "base_weights_sha256": STOCK["model.safetensors"], "corpus_sha256": TRAIN_SHA,
+        "base_weights_sha256": STOCK["model.safetensors"],
+        "corpus_sha256": TRAIN_SHA,
     }
     with receipt_file.open("x") as out:
         json.dump(receipt, out)
@@ -93,36 +107,74 @@ def main():
             raise ValueError("Published weather rows do not match the registered corpus")
         prepared = output / "prepared"
         checkpoints = output / "checkpoints"
-        bake = [sys.executable, "scripts/before_training/prepare_dataset.py", "--input", str(corpus),
-                "--output", str(prepared), "--model_name_or_path", str(model), "--mode", "text",
-                "--text_field", "text", "--append_eos", "true", "--max_length", str(cfg["max_length"]),
-                "--test_size", "0", "--num_proc", "2"]
-        train = [sys.executable, "scripts/training/sft.py", str(CONFIG), f"--model_name_or_path={model}",
-                 f"--dataset={prepared}", f"--output_dir={checkpoints}",
-                 f"--use_cpu={str(args.device == 'cpu').lower()}", "--report_to=none"]
-        env = os.environ | {"PYTHONPATH": os.pathsep.join([str(REPO), os.environ.get("PYTHONPATH", "")]),
-                            "HF_HUB_OFFLINE": "1", "HF_DATASETS_OFFLINE": "1", "HF_HUB_DISABLE_TELEMETRY": "1",
-                            "WANDB_MODE": "disabled", "TOKENIZERS_PARALLELISM": "false", "PYTHONUNBUFFERED": "1"}
+        bake = [
+            sys.executable,
+            "scripts/before_training/prepare_dataset.py",
+            "--input",
+            str(corpus),
+            "--output",
+            str(prepared),
+            "--model_name_or_path",
+            str(model),
+            "--mode",
+            "text",
+            "--text_field",
+            "text",
+            "--append_eos",
+            "true",
+            "--max_length",
+            str(cfg["max_length"]),
+            "--test_size",
+            "0",
+            "--num_proc",
+            "2",
+        ]
+        resolved = cfg | {
+            "model_name_or_path": str(model),
+            "dataset": str(prepared),
+            "output_dir": str(checkpoints),
+            "use_cpu": args.device == "cpu",
+        }
+        run_config = output / "resolved-sft.yaml"
+        run_config.write_text(yaml.safe_dump(resolved, sort_keys=False))
+        train = [sys.executable, "scripts/training/sft.py", str(run_config)]
+        env = os.environ | {
+            "PYTHONPATH": os.pathsep.join([str(REPO), os.environ.get("PYTHONPATH", "")]),
+            "HF_HUB_OFFLINE": "1",
+            "HF_DATASETS_OFFLINE": "1",
+            "HF_HUB_DISABLE_TELEMETRY": "1",
+            "WANDB_MODE": "disabled",
+            "TOKENIZERS_PARALLELISM": "false",
+            "PYTHONUNBUFFERED": "1",
+        }
         receipt.update(rows=rows, commands={"bake": bake, "train": train})
         for name, command in receipt["commands"].items():
             receipt["stage"] = name
             write_receipt(receipt_file, receipt)
-            print(f"Starting native Halo {name}", flush=True)
+            sys.stdout.write(f"Starting native Halo {name}\n")
+            sys.stdout.flush()
             since = time.monotonic()
             subprocess.run(command, env=env, cwd=REPO, check=True)
             receipt[f"{name}_seconds"] = time.monotonic() - since
-        states = sorted(checkpoints.glob("checkpoint-*/trainer_state.json"),
-                        key=lambda p: int(p.parent.name.removeprefix("checkpoint-")))
+        states = sorted(
+            checkpoints.glob("checkpoint-*/trainer_state.json"),
+            key=lambda p: int(p.parent.name.removeprefix("checkpoint-")),
+        )
         if not states:
             raise RuntimeError("Native SFT did not save a checkpoint")
         state = json.loads(states[-1].read_bytes())
         if state["global_step"] != state["max_steps"] or abs(state["epoch"] - cfg["num_train_epochs"]) > 0.001:
             raise RuntimeError("Native SFT did not complete the registered schedule")
         weights = states[-1].parent / "model.safetensors"
-        receipt.update(complete=True, steps=state["global_step"], epoch=state["epoch"],
-                       final_checkpoint=str(weights.parent.relative_to(output)), weights_sha256=digest(weights),
-                       weights_bytes=weights.stat().st_size)
-        print(json.dumps({k: receipt[k] for k in ("steps", "epoch", "weights_sha256")}), flush=True)
+        receipt.update(
+            complete=True,
+            steps=state["global_step"],
+            epoch=state["epoch"],
+            final_checkpoint=str(weights.parent.relative_to(output)),
+            weights_sha256=digest(weights),
+            weights_bytes=weights.stat().st_size,
+        )
+        sys.stdout.write(json.dumps({k: receipt[k] for k in ("steps", "epoch", "weights_sha256")}) + "\n")
     finally:
         receipt.update(ended_utc=datetime.now(UTC).isoformat(), elapsed_seconds=time.monotonic() - start)
         write_receipt(receipt_file, receipt)

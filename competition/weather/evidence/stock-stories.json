@@ -1,0 +1,10 @@
+{
+  "stories": 100,
+  "tokens_scored": 21121,
+  "sum_nll_nats": 29548.31987161712,
+  "nats_per_token": 1.3990019351175191,
+  "validation_sha256": "33406a6206554cfc279c29c11f4df51528af487aa1a602b075566fc83c49dcab",
+  "tokenizer_sha256": "b43c4972b337a7cb89449c0e3051625756a62d4fcf97a2683a2852da2755f6d9",
+  "weights_sha256": "7b2bc4d7350d9630d09aecd54c60cd4b079c8a54721acafea74f2c87268b712f",
+  "torch": "2.12.0"
+}

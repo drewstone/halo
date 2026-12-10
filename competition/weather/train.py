@@ -149,6 +149,9 @@ def main():
             "TOKENIZERS_PARALLELISM": "false",
             "PYTHONUNBUFFERED": "1",
         }
+        if args.device == "cpu":
+            env["HALO_TORCH_NUM_THREADS"] = "8"
+            receipt["halo_cpu_threads"] = 8
         receipt.update(rows=rows, commands={"bake": bake, "train": train})
         for name, command in receipt["commands"].items():
             receipt["stage"] = name

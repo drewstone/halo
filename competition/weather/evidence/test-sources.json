@@ -1,0 +1,378 @@
+{
+  "interval_utc": [
+    "2026-12-03T00:00Z",
+    "2026-12-06T00:00Z"
+  ],
+  "offices_registered": 60,
+  "offices_observed": 60,
+  "messages": 1010,
+  "total_bytes": 6225622,
+  "direct_messages": 180,
+  "direct_bytes": 1106038,
+  "exact_duplicate_issuances_skipped": 0,
+  "missing_office_days": [],
+  "manifest_sha256": "1507c887799dc7ed05eb509909bbda751de0069539129465179c3f3f29f8ba14",
+  "direct_gzip_sha256": "3bd8b0a5123bc333b57ad9a8fe891f45e9e83f08d19a14bcf67513f3ca72177d",
+  "sources": [
+    {
+      "office": "FFC",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDFFC&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "372f08d6fae407d29211ecb9d6c99bf1f7076e265b463957a18aeef102f56b84",
+      "eligible": 19
+    },
+    {
+      "office": "FGZ",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDFGZ&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "62b5b45e9d67cc01529746d24f06d3a8082ff09063f94fc2b9628eb5655ceff4",
+      "eligible": 20
+    },
+    {
+      "office": "FSD",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDFSD&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "c27d85b38af47d8a96bd4dd4bf5ffc0eba91f238fd57782daea20893b5ecd06b",
+      "eligible": 22
+    },
+    {
+      "office": "FWD",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDFWD&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "fe3c49cec43664c72a162209343ef03f1b57927e69e4b937cdd50b467daff7f3",
+      "eligible": 18
+    },
+    {
+      "office": "GID",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDGID&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "2faf0266aee9f9ccd730409f87147899dad794874dab08198a8f3f602bedf9d3",
+      "eligible": 19
+    },
+    {
+      "office": "GJT",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDGJT&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "544f1d0515581785abdb0d4d383665a44b3ba99be23871b0f823934f8ffb1eba",
+      "eligible": 14
+    },
+    {
+      "office": "GLD",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDGLD&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "1dceba0a71ce106a0b802fc74bc3556b5643e065a1b56968181f9b48c23df0a5",
+      "eligible": 24
+    },
+    {
+      "office": "GRB",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDGRB&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "50b92b3ad1d05f86f63c5363ddf7d6b7c391026d2739d21f94415cb5ec850e61",
+      "eligible": 17
+    },
+    {
+      "office": "GSP",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDGSP&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "e7700011d5c881cf258dafc8634e721a746f077dcce3a33daada2bb319140323",
+      "eligible": 13
+    },
+    {
+      "office": "GUM",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDGUM&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "28643501c2144ab7baf73084a0e6345505df64bd250d777ea06335297b50cbb4",
+      "eligible": 6
+    },
+    {
+      "office": "GYX",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDGYX&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "56a6913e8dca9d9532bd1c97cdd93631b1ccc9eab24c7e3bed1bd9a2d62d2621",
+      "eligible": 13
+    },
+    {
+      "office": "HFO",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDHFO&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "b3f1e5c5191cc339eb3c682fff917a6e3273b8b52cdf9dce93f0afc0e0882d2a",
+      "eligible": 12
+    },
+    {
+      "office": "HGX",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDHGX&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "8eca588c7df316e3f85068312a4afaaa4e283ae1b99fedb0fb11fbc3291c2698",
+      "eligible": 11
+    },
+    {
+      "office": "HUN",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDHUN&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "4c0f14e785c0d9527df168af79818e3a49ddcbd71cbd8f29261fcb4f351ad01b",
+      "eligible": 22
+    },
+    {
+      "office": "ICT",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDICT&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "73ae3bedc00744d43690b1296f574f4fe89fce4cd927967a2890fd385a4820a0",
+      "eligible": 19
+    },
+    {
+      "office": "ILM",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDILM&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "94cb5dfcdd5012d6566a28d3d62b4e4bceb466fb2616d71059b7651d049ce806",
+      "eligible": 12
+    },
+    {
+      "office": "IND",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDIND&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "4985c604058b62821ed0539d918356e249917fb0260ee35f64c18fd9b81a7bd9",
+      "eligible": 24
+    },
+    {
+      "office": "JAN",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDJAN&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "d0f998009497a2ccf1bc86b81599ac6cf28571af79604eef6182b11e7e844b34",
+      "eligible": 17
+    },
+    {
+      "office": "JKL",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDJKL&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "cdfce88e676411bb794c0677a28bde32e11ba39c17d9c7ab7e38066f8fe9c267",
+      "eligible": 27
+    },
+    {
+      "office": "KEY",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDKEY&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "af43080d4eba3102fe64e64b409cc5242b9103623fe3e79772c2c3db93fd4d52",
+      "eligible": 12
+    },
+    {
+      "office": "LBF",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDLBF&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "6dd675376fa9cdaa595ec8ea685fa7baaebe81948e4995ccfba3cb7b6d536ad2",
+      "eligible": 18
+    },
+    {
+      "office": "LCH",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDLCH&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "e3331cdaa00c5af87631e5a18e197f121bf85b23823b7b005f89aed4b930f65a",
+      "eligible": 13
+    },
+    {
+      "office": "LIX",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDLIX&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "cd86d2cc5ae676a9bc3d38c866a2079eb742e2aad3070070dc0cf22051d7503d",
+      "eligible": 12
+    },
+    {
+      "office": "LKN",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDLKN&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "1decf6eda45d2d16a425497b63997b933e46c400880560df8c1b4574a617a289",
+      "eligible": 6
+    },
+    {
+      "office": "LMK",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDLMK&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "ff4b123b4f9a4300938819c1889d9c705c10714e2f76b16ff0e55b63a97bb34e",
+      "eligible": 18
+    },
+    {
+      "office": "LOT",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDLOT&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "412917a4b6dd5c57c68264df7aac313b6ab12af08a47bbd568662c7baea2fbae",
+      "eligible": 18
+    },
+    {
+      "office": "LOX",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDLOX&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "bff30bafab196738fbcc0d8ac3aff0607b234232e34b8bc669b69e2e06021ae8",
+      "eligible": 20
+    },
+    {
+      "office": "LSX",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDLSX&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "9b79ef1b66f0da14f6421f4da84134dafd5e6fc5c1c02ebefa2d6d9cb1830f53",
+      "eligible": 18
+    },
+    {
+      "office": "LUB",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDLUB&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "f086bfa8ca5128825b5d29c53fd4c29403e448f23bc774811c1bab3b143c5c77",
+      "eligible": 16
+    },
+    {
+      "office": "LZK",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDLZK&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "cb16e59165783354ae1abff54154c1047f91212d93d0f399be7ca2f246963313",
+      "eligible": 15
+    },
+    {
+      "office": "MAF",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDMAF&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "3b91b8c190ba02b8ed9b5f9decb7c266658c32455b9bfa04a9808ca5451bd23b",
+      "eligible": 17
+    },
+    {
+      "office": "MEG",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDMEG&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "d198ce03baa130b4bab59ad3bf399d450ff6c54abeab87a9adee93dfa24e7222",
+      "eligible": 14
+    },
+    {
+      "office": "MFR",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDMFR&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "c6ca64e04e12b9647c371e54923761f0720feed8da01815bee3807dd0ead7053",
+      "eligible": 17
+    },
+    {
+      "office": "MHX",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDMHX&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "fe1ee6050fa237872186a7bf69a3493182ec2689c5ce3020288caf30a2269b2f",
+      "eligible": 10
+    },
+    {
+      "office": "MLB",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDMLB&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "dfb6a9a0f524b7a4b4299473cdc45fa839c2b6eeb0fd9343c0fbb6717485e1a4",
+      "eligible": 18
+    },
+    {
+      "office": "MOB",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDMOB&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "ced70ec24ae39ccb1e0b96dcab450b6750410bf18e27e1813f5f338d642c0a5d",
+      "eligible": 16
+    },
+    {
+      "office": "MPX",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDMPX&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "257a246289ed47f2c7cb986c1a99318d6e01978b2cce8c2c6c66c40eb52a620c",
+      "eligible": 18
+    },
+    {
+      "office": "MQT",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDMQT&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "d448a9ccd1b4b8b1f052edb834e1fac145450a51db31d5e20480182e84027505",
+      "eligible": 18
+    },
+    {
+      "office": "MRX",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDMRX&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "175c9dc60fea5d3b3a7bdec777f97317a66abedaded7927d0ef1ad7b803d35bd",
+      "eligible": 17
+    },
+    {
+      "office": "MTR",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDMTR&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "c403f10cd9f99e25b399575fa58e67d65862edf3ce3ab2b80b750fde1b138a50",
+      "eligible": 25
+    },
+    {
+      "office": "OHX",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDOHX&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "843322e5cdd695d27b948cab56d6bfbeea87b11a97801edc531690fe596f2e4a",
+      "eligible": 23
+    },
+    {
+      "office": "OTX",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDOTX&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "d3d33dab09715cc5db6fbfc88375c3a0d52948d1d65369151269259d49808ac8",
+      "eligible": 18
+    },
+    {
+      "office": "OUN",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDOUN&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "7f2994fcb52e9d9c70f5a923c8c5679d3b976a4a97abe5288018b8016eb280c4",
+      "eligible": 17
+    },
+    {
+      "office": "PAH",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDPAH&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "7816e4343fa96c30c6017aa9942f61a9211a0e3a8b0f4d0b2a516d78521a3170",
+      "eligible": 16
+    },
+    {
+      "office": "PBZ",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDPBZ&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "1462cea77eb4d55d2aa9604a864ce6f4246267db1a790da064570c183b3cb6db",
+      "eligible": 12
+    },
+    {
+      "office": "PDT",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDPDT&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "6aca931c91cda66cd9dd39dc8d0baa17604814f3ece8f7c15a8f7684d207782d",
+      "eligible": 16
+    },
+    {
+      "office": "PIH",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDPIH&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "4496d4ea469b048a4f3c1f8fb1a883429120d9b6e06ebb0c2d8db256dd2821ce",
+      "eligible": 20
+    },
+    {
+      "office": "PSR",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDPSR&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "460669f20aac935ce361d5a562c964bb090068fa0b0fda68f759e707fa34428e",
+      "eligible": 17
+    },
+    {
+      "office": "PUB",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDPUB&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "563411ce82cf33ea61c12dd354245a3ee914a1dc80200a55241e5111276a14a1",
+      "eligible": 19
+    },
+    {
+      "office": "RIW",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDRIW&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "2b7b48f6c4e62aafbd540aab030956f26ce814837a4c916b60854fbf59c8c8bf",
+      "eligible": 21
+    },
+    {
+      "office": "RNK",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDRNK&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "02fc934ecd13371eb388be82835333a9f1879232e94d42dec733302b4e4891c2",
+      "eligible": 16
+    },
+    {
+      "office": "SGF",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDSGF&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "07ae3741c305cbd3baef29c5402de14b18b4a60ea0a9fa9a70813ada80d2fa0c",
+      "eligible": 21
+    },
+    {
+      "office": "SGX",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDSGX&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "69ce4b7235132390047a7205350747ee27648b054d0f443b650a8e79f19cb03e",
+      "eligible": 18
+    },
+    {
+      "office": "SHV",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDSHV&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "a89f34fa4ab54349b50488b69be367fefec47d2476bab84855f2b76301201f87",
+      "eligible": 18
+    },
+    {
+      "office": "SJT",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDSJT&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "3b8827a556b77452c41318efe36575438808399bd5f9ef78ec418c7cdad5fe93",
+      "eligible": 21
+    },
+    {
+      "office": "SJU",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDSJU&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "7cdc3c5ac8168f2e4bc68b45aa7385625f6225342994f66f10b80a2311ade1d5",
+      "eligible": 6
+    },
+    {
+      "office": "TBW",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDTBW&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "ddd8c5a993c99eb190d40611e224c987de47565b8d368ece882ba0eb05225686",
+      "eligible": 11
+    },
+    {
+      "office": "TFX",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDTFX&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "f1f23c9334c5990e31ce7cb9ae8e4d215cc160bdbb457629a4f3397c1c4ecb0b",
+      "eligible": 20
+    },
+    {
+      "office": "TSA",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDTSA&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "55f28fc3210a717dedfd397047466fa40cca8977fc7a156fb5293158f7163b2c",
+      "eligible": 15
+    },
+    {
+      "office": "VEF",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDVEF&sdate=2026-12-03T00%3A00Z&edate=2026-12-06T00%3A00Z&fmt=zip&limit=9999",
+      "archive_sha256": "c79f0a73cd02621bfd5e9bb8215f5ae6c4ded8e11983c3a93ddc864a000455a8",
+      "eligible": 20
+    }
+  ]
+}

@@ -9,8 +9,6 @@ import pytest
 
 from competition.weather import holdout
 
-pytestmark = pytest.mark.cpu
-
 
 def test_same_minute_correction_and_repeat_use_registered_tie_break_and_exact_bytes(tmp_path):
     cache = tmp_path / "archives"
@@ -40,3 +38,7 @@ def test_same_minute_correction_and_repeat_use_registered_tie_break_and_exact_by
     receipt = json.loads((tmp_path / "sources.json").read_bytes())
     assert receipt["exact_duplicate_issuances_skipped"] == 1
     assert len(receipt["missing_office_days"]) == 178
+
+
+if __name__ == "__main__":
+    raise SystemExit(pytest.main([__file__, "-v"]))

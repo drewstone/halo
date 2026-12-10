@@ -1,0 +1,48 @@
+{
+  "literal_command_sha256": "6659b46bc0ed24a5f70a22cc03baa5d41f6a7c6f0f555484d7a8f89b58744703",
+  "scorer_sha256": "f79258424cbe845a4fec1b6a939151c86c940c66d786a828ebc8a1df5cd57884",
+  "ordinary_anonymous_loopback_http": true,
+  "torch_environment": "official Halo 1.3.0 amd64, CPython, CPU decoder execution",
+  "trained_weight_sha256": "7b2bc4d7350d9630d09aecd54c60cd4b079c8a54721acafea74f2c87268b712f",
+  "stock_weight_sha256": "7b2bc4d7350d9630d09aecd54c60cd4b079c8a54721acafea74f2c87268b712f",
+  "cpu_affinity": [
+    0,
+    1,
+    2
+  ],
+  "elapsed_seconds": 45.954682657000376,
+  "runs": [
+    {
+      "seed": 42,
+      "clean_checkout": "e4048dd7cbbfbc71dacf58281fa0f9063675af9f",
+      "variant": "clean-base",
+      "report": "literal-smoke-clean-base-42.json",
+      "report_sha256": "e6bd245a86ccff734bc2144705d51dbf8d23f65ffbc5daafac5a3be15bc9f2d9",
+      "frame_bytes": [
+        39138,
+        39138
+      ],
+      "first_delivery_bytes": [
+        1779130,
+        1779130
+      ],
+      "elapsed_seconds": 23.513787386997137
+    },
+    {
+      "seed": 42,
+      "clean_checkout": "2b21e1e6c8b0f01e47c746f1bac457935169a31d",
+      "variant": "clean-entry",
+      "report": "literal-smoke-clean-entry-42.json",
+      "report_sha256": "a039bcb861fb0a1ed9d0d7a9e667a800f2e097056bb58e9f92329c802682f575",
+      "frame_bytes": [
+        39138,
+        39138
+      ],
+      "first_delivery_bytes": [
+        1779130,
+        1779130
+      ],
+      "elapsed_seconds": 20.400558234003256
+    }
+  ]
+}

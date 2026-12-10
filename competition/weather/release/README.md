@@ -27,6 +27,13 @@ python3 pack_judge.py --panel "$PANEL" --output /tmp/forecast-scorer.tar.gz
 python3 run_command.py --url "$SCORER_URL" --sha256 "$SCORER_SHA" --workers 3
 ```
 
-The emitted command accepts `MODEL`, `SEED` and optionally `PYTHON` through the environment. The official image already provides its dependencies. The working directory may be read-only because the command uses a temporary directory. The separate `package_holdout.py` function projects a completed, registered AFOS source corpus into Hugging Face Parquet for each entire test stream and its daily-first subset.
+The single-model evaluation command reads `MODEL` unless a concrete checkpoint was supplied. To produce the competition comparison command, pass both immutable model IDs. The generated command names both checkpoints directly, downloads and verifies the scorer once, then returns complete JSON records for each checkpoint plus the measured frame and first-delivery savings. Both modes use seed 42 by default and accept an overriding `SEED` or `PYTHON`.
+
+```sh
+python3 run_command.py --url "$SCORER_URL" --sha256 "$SCORER_SHA" \
+  --model "$TRAINED_AT_COMMIT" --compare-with "$BASE_AT_COMMIT" --workers 3
+```
+
+The official image already provides its dependencies. The working directory may be read-only because the command uses a temporary directory. The separate `package_holdout.py` function projects a completed, registered AFOS source corpus into Hugging Face Parquet for each entire test stream and its daily-first subset.
 
 The NWS weather data and model licenses are described in their cards. The separable source in this directory is licensed under Apache 2.0. [Competition terms](https://whitecircle.com/halo/competition/terms.md) · [National Weather Service disclaimer](https://www.weather.gov/disclaimer)

@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -35,14 +36,10 @@ def main():
                 ]
             )
             if hashlib.sha256(b).hexdigest() != expected:
-                raise ValueError(
-                    f"Fetched 7-Zip source {name} differs from its registered digest"
-                )
+                raise ValueError(f"Fetched 7-Zip source {name} differs from its registered digest")
             f.write_bytes(b)
         if hashlib.sha256(f.read_bytes()).hexdigest() != expected:
-            raise ValueError(
-                f"Cached 7-Zip source {name} differs from its registered digest"
-            )
+            raise ValueError(f"Cached 7-Zip source {name} differs from its registered digest")
     args.output.parent.mkdir(exist_ok=True, parents=True)
     files = [args.sdk_cache / n for n in ("Ppmd7.c", "Ppmd7Enc.c", "Ppmd7Dec.c")]
     subprocess.run(
@@ -58,7 +55,7 @@ def main():
         ],
         check=True,
     )
-    print(hashlib.sha256(args.output.read_bytes()).hexdigest(), args.output)
+    sys.stdout.write(f"{hashlib.sha256(args.output.read_bytes()).hexdigest()} {args.output}\n")
 
 
 if __name__ == "__main__":

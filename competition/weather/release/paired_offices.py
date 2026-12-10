@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import sys
 from collections import defaultdict
 from pathlib import Path
 
@@ -26,12 +27,8 @@ def load_repetitions(paths):
     if len(documents) != 3 or len({doc["seed"] for doc in documents}) != 3:
         raise ValueError("Three independently seeded scorer invocations are required")
     for doc in documents:
-        if any(doc[key] != first[key] for key in fields) or doc[
-            "roundtrips_verified"
-        ] != len(doc["records"]):
-            raise ValueError(
-                "Physical encoder or decoder outputs changed across repeated invocations"
-            )
+        if any(doc[key] != first[key] for key in fields) or doc["roundtrips_verified"] != len(doc["records"]):
+            raise ValueError("Physical encoder or decoder outputs changed across repeated invocations")
     return first, [doc["elapsed_seconds"] for doc in documents]
 
 
@@ -42,10 +39,7 @@ def main():
     args = parser.parse_args()
     original, base_times = load_repetitions(args.base)
     trained, trained_times = load_repetitions(args.trained)
-    if (
-        original["panel_sha256"] != trained["panel_sha256"]
-        or original["raw_bytes"] != trained["raw_bytes"]
-    ):
+    if original["panel_sha256"] != trained["panel_sha256"] or original["raw_bytes"] != trained["raw_bytes"]:
         raise ValueError("Checkpoint scores are on different panels")
     by_office = defaultdict(lambda: np.zeros(2, dtype=np.int64))
     for a, b in zip(original["records"], trained["records"], strict=True):
@@ -82,7 +76,7 @@ def main():
         "trained_weights_sha256": trained["files_sha256"]["model.safetensors"],
         "panel_sha256": original["panel_sha256"],
     }
-    print(json.dumps(report, indent=2))
+    sys.stdout.write(json.dumps(report, indent=2) + "\n")
 
 
 if __name__ == "__main__":

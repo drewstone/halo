@@ -1,0 +1,82 @@
+{
+  "7zip": {
+    "license_sha256": "dac8389b6bc39339537bc351772106afe7951cb242cdf03e855b67c3a683deb1",
+    "license_url": "https://raw.githubusercontent.com/ip7z/7zip/d3296e39e1f1f92c7b41c0c3848e65640428d42d/DOC/License.txt",
+    "source_commit": "https://github.com/ip7z/7zip/tree/d3296e39e1f1f92c7b41c0c3848e65640428d42d/C",
+    "source_files": {
+      "7zTypes.h": "a5d03b8cb65cd3a2a56bde46dd68fb356d2ebacd9d70283e7d4d20b4e0a64713",
+      "Compiler.h": "d5e42be77d26beaa8c81d3e62ef99fc5685736cfc079779fdb9154d05fa8bc4a",
+      "CpuArch.h": "259145c6f4b085f44284014574f39f3f562fc78466746bfb388efe06b4dd59b4",
+      "Ppmd.h": "c67e58afd6cd0b0d598ae92338bc32fc96d951d65d041c086627f46287896e00",
+      "Ppmd7.c": "861cfd68c536ccc2040e1e68c4aeefe6c20982aa4d497a9a18516c35d5a62f3b",
+      "Ppmd7.h": "d228a585bc801743f08686c5073431b41b258b23bb2840f3318c68f720ab319d",
+      "Ppmd7Dec.c": "d6459b7ac7f5287cf7f2c2cb7978ca36840af8f243fda542219566e271018fb7",
+      "Ppmd7Enc.c": "83440732b0eba08376f51ddb144c1ee5ce2cbbf06cec414e0d7c396f607a4e99",
+      "Precomp.h": "c8903f2e36a771a272d8981e1e9ffed5ba16ca3d2f3dca6d1414d2340a6829d0"
+    }
+  },
+  "libzstd": {
+    "all_source_archives": [
+      {
+        "bytes": 1784164,
+        "sha256": "d7cf3c10d416fd999cb8fcf7685d9268ba7bec8eb78121fc2d0d916fa393d22b",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/libz/libzstd/libzstd_1.5.5+dfsg2.orig.tar.xz"
+      },
+      {
+        "bytes": 22568,
+        "sha256": "af93339313c470b4a582490af46dd83098c6529f80c65f86734ec8d104b8d14a",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/libz/libzstd/libzstd_1.5.5+dfsg2-2ubuntu0.1.debian.tar.xz"
+      }
+    ],
+    "dsc_sha256": "c01ae78b0467ea7153881ba297ca814e9df10852e97cd89778da6ace8557ebdf",
+    "dsc_url": "https://archive.ubuntu.com/ubuntu/pool/main/libz/libzstd/libzstd_1.5.5+dfsg2-2ubuntu0.1.dsc"
+  },
+  "xdelta3": {
+    "all_source_archives": [
+      {
+        "bytes": 435124,
+        "sha256": "c730bf7a526eea39c1a371632c1abc980e7281bf5d1fead79d663de303498f5f",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/universe/x/xdelta3/xdelta3_3.0.11-dfsg.orig.tar.xz"
+      },
+      {
+        "bytes": 8324,
+        "sha256": "85b536ff38fd5a4ef9be28e74c96e310e2f3a9a58bc55738f57efe119e6a4f5a",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/universe/x/xdelta3/xdelta3_3.0.11-dfsg-1.2.debian.tar.xz"
+      }
+    ],
+    "dsc_sha256": "5aae397299ef57052c4b305c2123468b65fcf37837a3e543c0048bb3eb99ce8c",
+    "dsc_url": "https://archive.ubuntu.com/ubuntu/pool/universe/x/xdelta3/xdelta3_3.0.11-dfsg-1.2.dsc"
+  },
+  "xz-utils": {
+    "all_source_archives": [
+      {
+        "bytes": 1680520,
+        "sha256": "da9dec6c12cf2ecf269c31ab65b5de18e8e52b96f35d5bcd08c12b43e6878803",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/x/xz-utils/xz-utils_5.6.1+really5.4.5.orig.tar.xz"
+      },
+      {
+        "bytes": 33844,
+        "sha256": "b11106c2e0e0898d87cf186d14073770c1ff8999e7c8c4cb02b55bfc0cc8b424",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/x/xz-utils/xz-utils_5.6.1+really5.4.5-1ubuntu0.4.debian.tar.xz"
+      }
+    ],
+    "dsc_sha256": "a9d6c2e7561c928d75594277a3b9f2ffe3b61293d272e282aab5110de18d0109",
+    "dsc_url": "https://archive.ubuntu.com/ubuntu/pool/main/x/xz-utils/xz-utils_5.6.1+really5.4.5-1ubuntu0.4.dsc"
+  },
+  "zlib": {
+    "all_source_archives": [
+      {
+        "bytes": 1128572,
+        "sha256": "5eea0322c1c21c75cad3b607ac1c43ff5c71e014b8ac4a34300b5e2b80d02e70",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/z/zlib/zlib_1.3.dfsg.orig.tar.xz"
+      },
+      {
+        "bytes": 61772,
+        "sha256": "ada8a0c4a1016eb8cd549f4689fd9f73b04d9c55163a318cabdfb0c3872cfe1c",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/z/zlib/zlib_1.3.dfsg-3.1ubuntu2.3.debian.tar.xz"
+      }
+    ],
+    "dsc_sha256": "01d8c26d0549eacbbd65bc4b51c076c407e9e429d081e4d472a13ec499ec2a3a",
+    "dsc_url": "https://archive.ubuntu.com/ubuntu/pool/main/z/zlib/zlib_1.3.dfsg-3.1ubuntu2.3.dsc"
+  }
+}

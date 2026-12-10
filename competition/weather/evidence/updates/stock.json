@@ -1,0 +1,45 @@
+{
+  "created_utc": "2026-12-10T22:26:09.894609+00:00",
+  "matched_results": {
+    "pooled-pretrained-q8": {
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "one_install_total_bytes": 2762846,
+      "receipt_sha256": "7d3c722af50e8315ae0b5937eb51f12a73e5c10d9d7826fb55331e1fb3b20675",
+      "receiver_bytes": 1831832,
+      "receiver_sha256": "3dabafc047a8f48e5dafb39ad5652e21d4b35a32c322b1c564f267f1b9007263",
+      "revision_frame_bytes": 771621,
+      "revision_modes": {
+        "C": 26,
+        "D": 892,
+        "E": 6,
+        "H": 25,
+        "Q": 1
+      },
+      "wire_sha256": "f780dfdff0393e0d2909dfe48c1092eeb4afc31932ebc0b92aad6fc919655d16"
+    },
+    "pooled-pretrained-stack": {
+      "exact_decodes": 1010,
+      "initial_seed_frame_bytes": 159393,
+      "one_install_total_bytes": 3450302,
+      "receipt_sha256": "7613b6dd7396bdbeec8dde719e746db30023cffd8f478289087999f090d49940",
+      "receiver_bytes": 2738028,
+      "receiver_sha256": "470ab22ce7f5885e74737aba0fa15b283b1a4034edf94604450f7c3e048fb0aa",
+      "revision_frame_bytes": 552881,
+      "revision_modes": {
+        "D": 38,
+        "M": 912
+      },
+      "wire_sha256": "5a2a105547c0bfa666706041dc20ce8e4f69645d5abd1fa085729eb0f2089169"
+    }
+  },
+  "panel_sha256": "1507c887799dc7ed05eb509909bbda751de0069539129465179c3f3f29f8ba14",
+  "source": "https://huggingface.co/MehTheHedgehog/TinyQwen3-1.8M-Base/tree/0cd1910958db7ddf90760a050001b92b6c5a0ffc",
+  "verified_source_files": {
+    "config.json": "c575affa5ec071851f67cc17781e3de6fa8937592cac47395032b18da3ef07e9",
+    "generation_config.json": "28add440a0726cb65a3b9f63d6b41ebdd6c253de4deb5b7337ed3716eb68b9b5",
+    "model.safetensors": "7b2bc4d7350d9630d09aecd54c60cd4b079c8a54721acafea74f2c87268b712f",
+    "tokenizer.json": "b43c4972b337a7cb89449c0e3051625756a62d4fcf97a2683a2852da2755f6d9",
+    "tokenizer_config.json": "4f08e6ceac2baf549cc8125fa18f6f7b41ff4f96b151f74e6ba6241e0ef6274b"
+  }
+}

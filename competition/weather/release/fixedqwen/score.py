@@ -13,9 +13,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from huggingface_hub import snapshot_download
-
 from build_decoder import build
+from huggingface_hub import snapshot_download
 
 BASE = "MehTheHedgehog/TinyQwen3-1.8M-Base@0cd1910958db7ddf90760a050001b92b6c5a0ffc"
 MODEL_FILES = ["config.json", "tokenizer.json", "model.safetensors"]
@@ -31,23 +30,11 @@ def model_directory(spec):
     local = Path(spec).expanduser()
     if not local.is_dir():
         repo, at, rev = spec.rpartition("@")
-        if (
-            not at
-            or not re.fullmatch(r"[\w.-]+/[\w.-]+", repo)
-            or not re.fullmatch(r"[a-f0-9]{40}", rev)
-        ):
-            raise ValueError(
-                "Pass a local model directory or owner/model@40-hex-Hub-revision"
-            )
-        local = Path(
-            snapshot_download(
-                repo, revision=rev, allow_patterns=MODEL_FILES, token=False
-            )
-        )
+        if not at or not re.fullmatch(r"[\w.-]+/[\w.-]+", repo) or not re.fullmatch(r"[a-f0-9]{40}", rev):
+            raise ValueError("Pass a local model directory or owner/model@40-hex-Hub-revision")
+        local = Path(snapshot_download(repo, revision=rev, allow_patterns=MODEL_FILES, token=False))
     if any(not (local / name).is_file() for name in MODEL_FILES):
-        raise ValueError(
-            "The selected model lacks a required config, tokenizer, or weights file"
-        )
+        raise ValueError("The selected model lacks a required config, tokenizer, or weights file")
     if sha((local / "tokenizer.json").read_bytes()) != TOKENIZER_SHA:
         raise ValueError("The fixed TinyQwen encoder requires the registered tokenizer")
     return local.resolve()
@@ -67,18 +54,11 @@ def read_panel(panel):
                 or not re.fullmatch(r"\d{12}", parts[0])
                 or not re.fullmatch(r"AFD[A-Z0-9]{3}", parts[3])
             ):
-                raise ValueError(
-                    f"Expected a timestamped NWS AFD identifier, got {identifier}"
-                )
+                raise ValueError(f"Expected a timestamped NWS AFD identifier, got {identifier}")
             office = parts[3][-3:]
             raw = item["text"].encode("utf-8")
             digest = sha(raw)
-            if (
-                not raw
-                or digest != item["sha256"]
-                or digest in seen_digests
-                or identifier in seen_ids
-            ):
+            if not raw or digest != item["sha256"] or digest in seen_digests or identifier in seen_ids:
                 raise ValueError(f"Duplicate, empty or corrupt bulletin {identifier}")
             seen_ids.add(identifier)
             seen_digests.add(digest)
@@ -100,9 +80,7 @@ def score(model, panel, scratch, workers, seed):
         identifier, office, raw, digest = entry
         with TemporaryDirectory(dir=scratch) as job:
             folder = Path(job)
-            original, frame, decoded = (
-                folder / name for name in ("source", "frame", "restored")
-            )
+            original, frame, decoded = (folder / name for name in ("source", "frame", "restored"))
             original.write_bytes(raw)
             subprocess.run(
                 [
@@ -154,17 +132,13 @@ def score(model, panel, scratch, workers, seed):
         "metric": "independent_fixed_q8_frame_bytes",
         "seed": seed,
         "workers": workers,
-        "files_sha256": {
-            name: sha((model / name).read_bytes()) for name in MODEL_FILES
-        },
+        "files_sha256": {name: sha((model / name).read_bytes()) for name in MODEL_FILES},
         "panel_sha256": sha(panel.read_bytes()),
         "bulletins": len(records),
         "offices": len({r["office"] for r in records}),
         "raw_bytes": sum(row["raw_bytes"] for row in records),
         "frame_bytes": wire_bytes,
-        "installed_gzip_frame_bytes": sum(
-            row["installed_gzip_frame_bytes"] for row in records
-        ),
+        "installed_gzip_frame_bytes": sum(row["installed_gzip_frame_bytes"] for row in records),
         "roundtrips_verified": len(records),
         **capsule,
         "first_delivery_bytes": capsule["decoder_bytes"] + wire_bytes,
@@ -198,7 +172,7 @@ def main():
             args.workers,
             args.seed,
         )
-    print(json.dumps(result, separators=(",", ":")))
+    sys.stdout.write(json.dumps(result, separators=(",", ":")) + "\n")
 
 
 if __name__ == "__main__":

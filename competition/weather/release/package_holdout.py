@@ -5,6 +5,7 @@ import gzip
 import hashlib
 import json
 import shutil
+import sys
 from pathlib import Path
 
 import pyarrow as pa
@@ -35,22 +36,11 @@ def main():
     summary = json.loads((src / "sources.json").read_bytes())
     records = (src / "manifest.jsonl").read_bytes()
     primary_gzip = (src / "direct.jsonl.gz").read_bytes()
-    if (
-        sha(records) != summary["manifest_sha256"]
-        or sha(primary_gzip) != summary["direct_gzip_sha256"]
-    ):
-        raise ValueError(
-            "The registered holdout source files differ from their signed-off digests"
-        )
+    if sha(records) != summary["manifest_sha256"] or sha(primary_gzip) != summary["direct_gzip_sha256"]:
+        raise ValueError("The registered holdout source files differ from their signed-off digests")
     sources = {row["office"]: row["url"] for row in summary["sources"]}
-    direct = {
-        row["id"]: row
-        for row in map(json.loads, gzip.decompress(primary_gzip).splitlines())
-    }
-    if (
-        len(sources) != summary["offices_registered"]
-        or len(direct) != summary["direct_messages"]
-    ):
+    direct = {row["id"]: row for row in map(json.loads, gzip.decompress(primary_gzip).splitlines())}
+    if len(sources) != summary["offices_registered"] or len(direct) != summary["direct_messages"]:
         raise ValueError("Holdout source inventory does not reconcile")
     ordered, daily, unique, groups = [], [], set(), set()
     allowed = {"20261203", "20261204", "20261205"}
@@ -58,23 +48,12 @@ def main():
         row = json.loads(line)
         ident, office, digest = row["id"], row["group"], row["sha256"]
         raw = (src / row["path"]).read_bytes()
-        if (
-            not bytes(raw).strip()
-            or sha(raw) != digest
-            or len(raw) != row["bytes"]
-            or digest in unique
-        ):
+        if not bytes(raw).strip() or sha(raw) != digest or len(raw) != row["bytes"] or digest in unique:
             raise ValueError(f"Unexpected bytes or duplicate {ident}")
-        if (
-            ident[:8] not in allowed
-            or office not in sources
-            or "-AFD" + office + "-" not in ident
-        ):
+        if ident[:8] not in allowed or office not in sources or "-AFD" + office + "-" not in ident:
             raise ValueError(f"Invalid office/date {ident}")
         if b"copyright" in raw.lower() or b"all rights reserved" in raw.lower():
-            raise ValueError(
-                f"Review the source rights marking on {ident} before packaging it"
-            )
+            raise ValueError(f"Review the source rights marking on {ident} before packaging it")
         unique.add(digest)
         item = {
             "id": ident,
@@ -89,22 +68,15 @@ def main():
         if key not in groups:
             groups.add(key)
             if ident not in direct or raw != direct[ident]["text"].encode("utf-8"):
-                raise ValueError(
-                    f"Primary selection differs from earliest eligible bulletin for {key}"
-                )
+                raise ValueError(f"Primary selection differs from earliest eligible bulletin for {key}")
             daily.append(item)
     if (
         len(ordered) != summary["messages"]
         or len(daily) != len(direct)
         or sum(x["bytes"] for x in ordered) != summary["total_bytes"]
     ):
-        raise ValueError(
-            "Recovered rows disagree with the registered dataset inventory"
-        )
-    paths = {
-        kind: dest / "data" / f"december_{kind}.parquet"
-        for kind in ("primary", "revisions")
-    }
+        raise ValueError("Recovered rows disagree with the registered dataset inventory")
+    paths = {kind: dest / "data" / f"december_{kind}.parquet" for kind in ("primary", "revisions")}
     for kind, rows in [("primary", daily), ("revisions", ordered)]:
         target = paths[kind]
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -127,10 +99,8 @@ def main():
     (dest / "judge/december-primary.jsonl.gz").write_bytes(primary_gzip)
     stats = {k: v for k, v in summary.items() if k != "sources"}
     stats["tables"] = {k: sha(v.read_bytes()) for k, v in paths.items()}
-    (dest / "sources/december-packaging.json").write_text(
-        json.dumps(stats, indent=2) + "\n"
-    )
-    print(json.dumps(stats, indent=2))
+    (dest / "sources/december-packaging.json").write_text(json.dumps(stats, indent=2) + "\n")
+    sys.stdout.write(json.dumps(stats, indent=2) + "\n")
 
 
 if __name__ == "__main__":

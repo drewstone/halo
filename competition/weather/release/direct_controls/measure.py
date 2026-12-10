@@ -80,9 +80,7 @@ def check_results(method, samples, frames, decoded, pkg, output, elapsed):
     # The retained wire file stores each native frame consecutively. The accompanying
     # per-message receipt gives explicit cut points for independently delivered files.
     (output / f"{method}.frames").write_bytes(b"".join(frames))
-    (output / f"{method}.jsonl").write_text(
-        "".join(json.dumps(r, separators=(",", ":")) + "\n" for r in rows)
-    )
+    (output / f"{method}.jsonl").write_text("".join(json.dumps(r, separators=(",", ":")) + "\n" for r in rows))
     nbytes = sum(r["frame_bytes"] for r in rows)
     return {
         "method": method,
@@ -114,9 +112,7 @@ def main():
         type=Path,
         help="The frozen uncompressed or .xz-compressed 4 MiB public weather prefix",
     )
-    parser.add_argument(
-        "--zstd-static", type=Path, default=Path("/usr/lib/x86_64-linux-gnu/libzstd.a")
-    )
+    parser.add_argument("--zstd-static", type=Path, default=Path("/usr/lib/x86_64-linux-gnu/libzstd.a"))
     parser.add_argument("--zstd", default="zstd")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
@@ -125,19 +121,10 @@ def main():
     panel_data = args.panel.read_bytes()
     records = [
         json.loads(row)
-        for row in (
-            gzip.decompress(panel_data) if args.panel.suffix == ".gz" else panel_data
-        ).splitlines()
+        for row in (gzip.decompress(panel_data) if args.panel.suffix == ".gz" else panel_data).splitlines()
     ]
-    samples = [
-        (r["id"], r["id"].split("-")[3][-3:], r["text"].encode("utf-8"), r["sha256"])
-        for r in records
-    ]
-    if (
-        not samples
-        or len({r[3] for r in samples}) != len(samples)
-        or any(sha(r[2]) != r[3] for r in samples)
-    ):
+    samples = [(r["id"], r["id"].split("-")[3][-3:], r["text"].encode("utf-8"), r["sha256"]) for r in records]
+    if not samples or len({r[3] for r in samples}) != len(samples) or any(sha(r[2]) != r[3] for r in samples):
         raise ValueError("Duplicate, corrupt or empty forecast panel")
     prior = args.prior.read_bytes()
     if args.prior.suffix == ".xz":
@@ -196,12 +183,7 @@ def main():
         )
         with tarfile.open(ppack) as tar:
             tar.extractall(ppmd_dir, filter="data")
-        restored = [
-            body[4:]
-            for body in packets(
-                run([str(ppmd_dir / "decode")], input=b"".join(wires), cwd=ppmd_dir)
-            )
-        ]
+        restored = [body[4:] for body in packets(run([str(ppmd_dir / "decode")], input=b"".join(wires), cwd=ppmd_dir))]
         report["ppmd7-order10-4m"] = check_results(
             "ppmd7-order10-4m",
             samples,
@@ -255,9 +237,7 @@ def main():
                     )
                 frames.append(payload)
                 decoded.append(out.read_bytes())
-            report[method] = check_results(
-                method, samples, frames, decoded, pkg, output, time.monotonic() - start
-            )
+            report[method] = check_results(method, samples, frames, decoded, pkg, output, time.monotonic() - start)
     result = {
         "panel_sha256": sha(panel_data),
         "runtime": runtime,
@@ -265,7 +245,7 @@ def main():
         "receiver_policy": "One independently delivered packet per bulletin. No previous forecast is available. PPMd includes its 4-byte transport length, original length, and CRC; zstd emits a full stock single frame with checksum and content size. DEFLATE uses a standalone zlib wrapper with Adler-32. For first delivery every receiver capsule is delivered once. Linux libc, /bin/sh and Python with its standard zlib are preinstalled; zstd and the weather dictionary are charged where used.",
     }
     (output / "results.json").write_text(json.dumps(result, indent=2) + "\n")
-    print(
+    sys.stdout.write(
         json.dumps(
             {
                 k: {
@@ -281,6 +261,7 @@ def main():
             },
             indent=2,
         )
+        + "\n"
     )
 
 

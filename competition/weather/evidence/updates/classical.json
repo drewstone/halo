@@ -1,0 +1,128 @@
+{
+  "deflate-last": {
+    "exact_decodes": 1010,
+    "initial_seed_frame_bytes": 159393,
+    "one_install_total_bytes": 967540,
+    "receiver_bytes": 2292,
+    "receiver_sha256": "7c1adb8ccd549e66338d608c10900f774f393c4c2def124982a88bd5f0bd7299",
+    "revision_frame_bytes": 805855,
+    "wire_sha256": "20f38e52542425dcf119d111a6287cef02cca38b1092295742bf26afd89ad9f9"
+  },
+  "edits-deflate": {
+    "exact_decodes": 1010,
+    "initial_seed_frame_bytes": 159393,
+    "one_install_total_bytes": 1000822,
+    "receiver_bytes": 2292,
+    "receiver_sha256": "7c1adb8ccd549e66338d608c10900f774f393c4c2def124982a88bd5f0bd7299",
+    "revision_frame_bytes": 839137,
+    "wire_sha256": "4febe0a5ec89fdd4eacb307d0df70a318d978a772c7f742e043017c99844ad0b"
+  },
+  "pooled-empty-ppm": {
+    "exact_decodes": 1010,
+    "initial_seed_frame_bytes": 159393,
+    "one_install_total_bytes": 975211,
+    "receiver_bytes": 101988,
+    "receiver_sha256": "50da981f4a4ff0b8c4a53597f847e70c8e3ff0e294df2c1be075cd921fba6502",
+    "revision_frame_bytes": 713830,
+    "wire_sha256": "e1c15265fd587a003480edd9664ab4df8074b54ae7522c18df72c8fa0950d3a6"
+  },
+  "pooled-no-model": {
+    "exact_decodes": 1010,
+    "initial_seed_frame_bytes": 159393,
+    "one_install_total_bytes": 1023027,
+    "receiver_bytes": 91788,
+    "receiver_sha256": "baefa5dbc6e21b70ff5a4923239cfeb191917a03bcccefa544ee4e80093b9c75",
+    "revision_frame_bytes": 771846,
+    "wire_sha256": "e397626238eced0a63321b3d548b1729db618d8eab6ff5ace552b0c88638c927"
+  },
+  "pooled-plain1m-ppm": {
+    "exact_decodes": 1010,
+    "initial_seed_frame_bytes": 159393,
+    "one_install_total_bytes": 1076121,
+    "receiver_bytes": 351040,
+    "receiver_sha256": "4d40ebcc02067f6d78cdc76a05f52e357f1ad1cf4f117f0145f2156845418ba3",
+    "revision_frame_bytes": 565688,
+    "wire_sha256": "8c6ca1d0977d181c69a85bd56636bd7bf6c1ff65ff6150ef10d8472c31c0a57a"
+  },
+  "pooled-plain4m-ppm": {
+    "exact_decodes": 1010,
+    "initial_seed_frame_bytes": 159393,
+    "one_install_total_bytes": 1710410,
+    "receiver_bytes": 998136,
+    "receiver_sha256": "1e33af9ac7b4b114cf7e98d74e24941b221d7e2175c9b724adc19a6946ddc323",
+    "revision_frame_bytes": 552881,
+    "wire_sha256": "5a2a105547c0bfa666706041dc20ce8e4f69645d5abd1fa085729eb0f2089169"
+  },
+  "ppm-last": {
+    "exact_decodes": 1010,
+    "initial_seed_frame_bytes": 159393,
+    "one_install_total_bytes": 874396,
+    "receiver_bytes": 13872,
+    "receiver_sha256": "3b241a6c4832ee4c9d8b80c7f9dd903a8317e942b458f95b4c66ab20d678ad94",
+    "revision_frame_bytes": 701131,
+    "wire_sha256": "246a2b62cfc75dfd724b8f20b27a8727c0a5d088779d7c56ab6fd11e399c657c"
+  },
+  "ppm-last-plus-1m": {
+    "exact_decodes": 1010,
+    "initial_seed_frame_bytes": 159393,
+    "one_install_total_bytes": 1109121,
+    "receiver_bytes": 263004,
+    "receiver_sha256": "6dc1b6e864bfb2bd3a9d0fe1dce2339a478cf9aa05b43ff64b2cc26d311a95bd",
+    "revision_frame_bytes": 686724,
+    "wire_sha256": "ed0f72fb1052a3b09ba9852f55a5c68330a3b6e0df957ace0b4019895c78d4d0"
+  },
+  "ppm-last-plus-4m": {
+    "exact_decodes": 1010,
+    "initial_seed_frame_bytes": 159393,
+    "one_install_total_bytes": 1784372,
+    "receiver_bytes": 910092,
+    "receiver_sha256": "538953c8bcb2b6251e0198285a7bd7ca25ac8fb8ef71be6248f3b2fa06de707e",
+    "revision_frame_bytes": 714887,
+    "wire_sha256": "46d6ec2546b35e481cc27259740dadc57cc33e13c9d51704f5bec8dea47307e5"
+  },
+  "ppm-static-4m": {
+    "exact_decodes": 1010,
+    "initial_seed_frame_bytes": 159393,
+    "one_install_total_bytes": 2133726,
+    "receiver_bytes": 910092,
+    "receiver_sha256": "538953c8bcb2b6251e0198285a7bd7ca25ac8fb8ef71be6248f3b2fa06de707e",
+    "revision_frame_bytes": 1064241,
+    "wire_sha256": "efda4d30f958fb3dbaa8b099b00918256eb407a615d16d6b72d3224e6324706d"
+  },
+  "xdelta3-lzma": {
+    "exact_decodes": 1010,
+    "initial_seed_frame_bytes": 159393,
+    "one_install_total_bytes": 1404603,
+    "receiver_bytes": 155532,
+    "receiver_sha256": "e64436ff5b8bacd8f8353e1f935226763f1c583119f5f4ef83ab55f62cacf8e2",
+    "revision_frame_bytes": 1089678,
+    "wire_sha256": "e7ffc226efd562e65c70b44518b1dd7f6926215fa362ee118c5a99169214279d"
+  },
+  "xdelta3-vcdiff": {
+    "exact_decodes": 1010,
+    "initial_seed_frame_bytes": 159393,
+    "one_install_total_bytes": 1423324,
+    "receiver_bytes": 155532,
+    "receiver_sha256": "e64436ff5b8bacd8f8353e1f935226763f1c583119f5f4ef83ab55f62cacf8e2",
+    "revision_frame_bytes": 1108399,
+    "wire_sha256": "f192c00c0db71a825c4fe350c167287f0ae28ca0e9f7ccf9a8a288dd650838ba"
+  },
+  "zlib-only": {
+    "exact_decodes": 1010,
+    "initial_seed_frame_bytes": 159393,
+    "one_install_total_bytes": 2746911,
+    "receiver_bytes": 2292,
+    "receiver_sha256": "7c1adb8ccd549e66338d608c10900f774f393c4c2def124982a88bd5f0bd7299",
+    "revision_frame_bytes": 2585226,
+    "wire_sha256": "cfda07c8bfff1cbe2317bce6c7401f23f791c8464cc0d7cf7fd4f4013596df8e"
+  },
+  "zstd-patch": {
+    "exact_decodes": 1010,
+    "initial_seed_frame_bytes": 159393,
+    "one_install_total_bytes": 1023199,
+    "receiver_bytes": 91788,
+    "receiver_sha256": "baefa5dbc6e21b70ff5a4923239cfeb191917a03bcccefa544ee4e80093b9c75",
+    "revision_frame_bytes": 772018,
+    "wire_sha256": "64a8b19156a5529cd2a0c3cf257ed441fff2e4de8b08c688c75b321bf5a01da5"
+  }
+}

@@ -5,6 +5,7 @@ import gzip
 import hashlib
 import io
 import json
+import sys
 import tarfile
 from pathlib import Path
 
@@ -25,19 +26,11 @@ def main():
     args = parser.parse_args()
     root = Path(__file__).resolve().parent
     raw = args.panel.read_bytes()
-    records = [
-        json.loads(line)
-        for line in (
-            gzip.decompress(raw) if args.panel.suffix == ".gz" else raw
-        ).splitlines()
-    ]
+    records = [json.loads(line) for line in (gzip.decompress(raw) if args.panel.suffix == ".gz" else raw).splitlines()]
     if not records:
         raise ValueError("Empty panel")
     for row in records:
-        if (
-            hashlib.sha256(row["text"].encode("utf-8")).hexdigest() != row["sha256"]
-            or "-AFD" not in row["id"]
-        ):
+        if hashlib.sha256(row["text"].encode("utf-8")).hexdigest() != row["sha256"] or "-AFD" not in row["id"]:
             raise ValueError("The NWS forecast and its recorded source digest differ")
     if args.panel.suffix != ".gz":
         raw = gzip.compress(raw, compresslevel=9, mtime=0)
@@ -47,15 +40,13 @@ def main():
     with (
         args.output.open("wb") as file,
         gzip.GzipFile(filename="", mode="wb", fileobj=file, mtime=0) as compressed,
+        tarfile.open(mode="w", fileobj=compressed, format=tarfile.USTAR_FORMAT) as archive,
     ):
-        with tarfile.open(
-            mode="w", fileobj=compressed, format=tarfile.USTAR_FORMAT
-        ) as archive:
-            for name, blob in sorted(files.items()):
-                item = tarfile.TarInfo(name)
-                item.size, item.mtime, item.mode = len(blob), 0, 0o644
-                archive.addfile(item, io.BytesIO(blob))
-    print(f"{hashlib.sha256(args.output.read_bytes()).hexdigest()}  {args.output}")
+        for name, blob in sorted(files.items()):
+            item = tarfile.TarInfo(name)
+            item.size, item.mtime, item.mode = len(blob), 0, 0o644
+            archive.addfile(item, io.BytesIO(blob))
+    sys.stdout.write(f"{hashlib.sha256(args.output.read_bytes()).hexdigest()}  {args.output}" + "\n")
 
 
 if __name__ == "__main__":

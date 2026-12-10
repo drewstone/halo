@@ -1,0 +1,19 @@
+{
+  "platforms": [
+    "Linux x86_64, official Halo 1.3.0",
+    "macOS arm64"
+  ],
+  "checkpoint_weights_sha256": "7b2bc4d7350d9630d09aecd54c60cd4b079c8a54721acafea74f2c87268b712f",
+  "identical_frame_hashes": 180,
+  "total_frame_bytes": 590780,
+  "raw_bytes": 1106038,
+  "fields_compared": [
+    "id",
+    "sha256",
+    "frame_sha256",
+    "raw_bytes",
+    "frame_bytes"
+  ],
+  "linux_receiver_bytes": 1739992,
+  "macos_receiver_bytes": 1738832
+}

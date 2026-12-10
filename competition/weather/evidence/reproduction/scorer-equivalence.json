@@ -1,0 +1,19 @@
+{
+  "model": "pinned pretrained stock",
+  "seed": 42,
+  "records_equal": 180,
+  "frames_and_receivers_identical": true,
+  "frame_bytes": 590780,
+  "decoder_bytes": 1739992,
+  "decoder_sha256": "8fdf0e362955c78c05d6e7354a18d724e08e98c9d2261a817b0436a367451dcf",
+  "first_delivery_bytes": 2330772,
+  "original_scorer_sha256": "003133ac6b9e6ba2a234bce5b75a3cf8fe902f389c5423a8380aca689d89c72d",
+  "clean_scorer_sha256": "43697413207e54049d2ff1ee8df58f2ba5016dbf4922574179d872dbd6a509d3",
+  "original_wall_seconds": 96.00966097100172,
+  "clean_wall_seconds": 95.9430056239944,
+  "environment": "Owned x86-64 CPU worker, official Halo 1.3.0 image, three process-affined CPU cores.",
+  "excluded_from_equivalence": [
+    "elapsed_seconds",
+    "wall_seconds_including_fetch"
+  ]
+}

@@ -8,6 +8,7 @@ import json
 import re
 import struct
 import subprocess
+import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -66,11 +67,7 @@ def canonical_month(row, cache, offline):
         office = row["office"].encode("ascii")
         boundary = rb"(?m)^(?=FXUS\d\d [A-Z]{4}(?:\s+\d{6})?\r?\nAFD" + office + rb")"
         header = rb"(?s)^FXUS\d\d ([A-Z]{4})\s*(\d{6})?\s*\r?\nAFD" + office
-        return b"\n".join(
-            part.rstrip() + b"\n"
-            for part in re.split(boundary, body)
-            if re.match(header, part)
-        )
+        return b"\n".join(part.rstrip() + b"\n" for part in re.split(boundary, body) if re.match(header, part))
 
     raw = accept_cached(cache / row["file"], row["sha256"], pull, offline)
     if len(raw) != row["bytes"]:
@@ -92,9 +89,7 @@ def chunks(text, tokenizer):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "--sources", type=Path, default=Path(__file__).resolve().parent / "sources"
-    )
+    parser.add_argument("--sources", type=Path, default=Path(__file__).resolve().parent / "sources")
     parser.add_argument("--cache", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--tokenizer", type=Path)
@@ -112,31 +107,14 @@ def main():
         )
     )
     tokenizer = Tokenizer.from_str(tokenizer_bytes.decode("utf-8"))
-    source_rows = [
-        json.loads(line)
-        for line in check(
-            (args.sources / SOURCES).read_bytes(), SOURCES_SHA
-        ).splitlines()
-    ]
+    source_rows = [json.loads(line) for line in check((args.sources / SOURCES).read_bytes(), SOURCES_SHA).splitlines()]
     source_rows.sort(key=lambda row: row["file"])
-    index_bytes = gzip.decompress(
-        check((args.sources / INDICES).read_bytes(), INDICES_SHA)
-    )
+    index_bytes = gzip.decompress(check((args.sources / INDICES).read_bytes(), INDICES_SHA))
     indices = [i for (i,) in struct.iter_unpack("<I", index_bytes)]
-    if (
-        len(source_rows) != 225
-        or len(indices) != 71462
-        or len(set(indices)) != len(indices)
-    ):
-        raise ValueError(
-            "Office-month inventory or selected weather chunks differ from the release"
-        )
+    if len(source_rows) != 225 or len(indices) != 71462 or len(set(indices)) != len(indices):
+        raise ValueError("Office-month inventory or selected weather chunks differ from the release")
     with ThreadPoolExecutor(max_workers=4) as pool:
-        text = "\n".join(
-            pool.map(
-                lambda row: canonical_month(row, args.cache, args.offline), source_rows
-            )
-        )
+        text = "\n".join(pool.map(lambda row: canonical_month(row, args.cache, args.offline), source_rows))
     order = {source_index: position for position, source_index in enumerate(indices)}
     selected = [None] * len(indices)
     count = 0
@@ -144,18 +122,14 @@ def main():
         if (position := order.get(count - 1)) is not None:
             selected[position] = chunk
     if count != 494253 or any(row is None for row in selected):
-        raise ValueError(
-            "Forecast candidate enumeration differs from the registered sources"
-        )
+        raise ValueError("Forecast candidate enumeration differs from the registered sources")
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(dir=args.output.parent, delete=False) as output:
         temporary = Path(output.name)
         try:
             digest = hashlib.sha256()
             for row in selected:
-                line = (json.dumps({"text": row}, ensure_ascii=True) + "\n").encode(
-                    "ascii"
-                )
+                line = (json.dumps({"text": row}, ensure_ascii=True) + "\n").encode("ascii")
                 output.write(line)
                 digest.update(line)
             if output.tell() != 28532686 or digest.hexdigest() != TRAIN_SHA:
@@ -164,7 +138,7 @@ def main():
             temporary.unlink(missing_ok=True)
             raise
     temporary.replace(args.output)
-    print(f"{TRAIN_SHA}  {args.output}")
+    sys.stdout.write(f"{TRAIN_SHA}  {args.output}" + "\n")
 
 
 if __name__ == "__main__":

@@ -3,6 +3,7 @@
 import argparse
 import re
 import shlex
+import sys
 from urllib.parse import urlsplit
 
 # Inline bootstrap deliberately uses only the Python standard library present
@@ -53,7 +54,7 @@ def main():
         if args.model
         else '"${MODEL:?set MODEL to a checkpoint directory or owner/name@commit}"'
     )
-    print(
+    sys.stdout.write(
         " ".join(
             [
                 '"${PYTHON:-python3}"',
@@ -67,6 +68,7 @@ def main():
                 '"${SEED:-42}"',
             ]
         )
+        + "\n"
     )
 
 

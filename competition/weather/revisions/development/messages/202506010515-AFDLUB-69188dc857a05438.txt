@@ -1,0 +1,123 @@
+933 
+FXUS64 KLUB 010515
+AFDLUB
+
+Area Forecast Discussion
+National Weather Service Lubbock TX
+1215 AM CDT Sun Jun 1 2025
+
+...New AVIATION, KEY MESSAGES...
+
+.KEY MESSAGES... 
+
+ - Warm weather continues Sunday with additional isolated storms possible
+   during the afternoon, mainly on the Caprock.
+
+ - Thunderstorm chances persist across the entire region each day
+   Monday through Friday, with Monday currently featuring the 
+   best chance for severe weather.
+
+&&
+
+.SHORT TERM...
+(This evening through Sunday)
+Issued at 333 PM CDT Sat May 31 2025
+
+Northwest flow aloft continues over West Texas today as the region 
+remains positioned between a near stationary upper cutoff low off 
+the Baja coast and an expansive stretch of mid/upper level cyclonic 
+flow over the eastern half of the CONUS. Water vapor imagery also 
+depicts an impressive looking vort max / shortwave trough within the 
+NW flow aloft over SD/NE at 18z, but this feature and its associated 
+forcing is still progged to remain well to our northeast this 
+evening through tonight. An area of enhanced low level confluence 
+associated with weak surface troughing was evident on radar and 
+surface obs at 18z stretching roughly from Clovis to Plainview, with 
+a narrow field of cumulus observed in the same location. Despite a 
+general lack of large scale forcing for ascent, isolated 
+thunderstorms are expected to develop over portions of the Caprock 
+by mid-afternoon as convective temperatures are reached. These 
+storms should initially focus near the aforementioned surface 
+trough, but an isolated storm will still remain possible essentially 
+anywhere on the Caprock through the rest of the day. Separately, 
+storms will likely develop over eastern New Mexico along the 
+aforementioned surface trough through the afternoon, and this 
+activity will likely expand in coverage and move into the SW TX 
+Panhandle and western portions of the South Plains within the 
+northwest flow aloft this evening before diminishing after sunset. 
+Severe weather appears unlikely overall through this evening given 
+weak shear and modest instability, but given the well-mixed boundary 
+layer and relatively large surface T/Td spreads, an instance or two 
+of severe wind gusts or marginally severe hail will still be 
+possible.
+
+Evening storm activity will diminish after sunset with the loss of 
+daytime heating, with a generally quiet and mild night expected 
+weather-wise. The exception may be over the SE TX Panhandle during 
+the early morning hours, as some upstream elevated convection may 
+clip the Childress area before sunrise with some isolated large hail 
+possible. On Sunday, models remain in good agreement bringing a 
+convectively reinforced cold front / outflow boundary into the 
+Rolling Plains in the morning before the boundary stalls near the 
+edge of the Caprock during the afternoon. As such, warm highs in the 
+mid 90s are expected on the Caprock with slightly cooler highs in 
+the low 90s off the Caprock. Strong heating to the west of the 
+boundary is expected to result in another round of isolated 
+afternoon thunderstorms with SChc PoPs again favored over the dry 
+NBM initialization. Once again, the severe weather threat on Sunday 
+appears low, but similar to today, a threat for localized strong 
+wind gusts will likely materialize with any high-based storms that 
+develop on the Caprock.
+
+&&
+
+.LONG TERM...
+(Sunday night through next Friday)
+Issued at 333 PM CDT Sat May 31 2025
+
+A generally active pattern will be in store for the upcoming week 
+with some days looking more favorable than others. Monday still 
+appears to be the most favorable as a broad upper trough tracks 
+west to east across the area. SSE flow especially earlier in the day 
+will lead to rather impressive moisture parameters with PWATs near 
+1.5" off the Caprock and widespread dewpoints in the mid 60s. The 
+aforementioned trough along with a low-level jet will provide 
+sufficient forcing. Instability will be plentiful as well with highs 
+in the 90s expected despite partial cloud cover. While timing 
+remains uncertain, given the above, severe thunderstorms should be 
+in order for a large portion of the area. Specific timing and 
+impacts will gradually be determined with future forecasts. A cold 
+front will move through the area Tuesday into Wednesday. Storms may 
+develop along the front, however most of the QPF looks to occur 
+through the day on Wednesday as the trough axis passes through and 
+winds switch to the east behind the front. The potential exists for 
+higher rainfall totals. Confidence diminishes thereafter, however a 
+series of upper waves will keep the active weather going through the 
+end of the week.
+
+&&
+
+.AVIATION...
+(06Z TAFS)
+Issued at 1215 AM CDT Sun Jun 1 2025
+
+VFR prevails for the TAF period. Breezy, westerly winds from a 
+remnant outflow boundary passing through KLBB will diminish within
+the next hour. Winds will remain light otherwise. Isolated TSTMs
+are forecast to develop this afternoon, potentially affecting 
+KLBB and KPVW. TSTMs have been withheld from inclusion in this TAF
+cycle, but will be evaluated for the 12Z cycle.
+
+Sincavage
+
+&&
+
+.LUB WATCHES/WARNINGS/ADVISORIES...
+None.
+&&
+
+$$
+
+SHORT TERM...30
+LONG TERM....19
+AVIATION...09

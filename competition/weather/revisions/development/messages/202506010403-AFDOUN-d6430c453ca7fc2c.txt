@@ -1,0 +1,134 @@
+673 
+FXUS64 KOUN 010403
+AFDOUN
+
+Area Forecast Discussion
+National Weather Service Norman OK
+1103 PM CDT Sat May 31 2025
+
+...New AVIATION...
+
+.KEY MESSAGES...
+Updated at 1058 PM CDT Sat May 31 2025
+
+- Slight risk for severe thunderstorms this evening and overnight 
+with large hail and damaging winds the main hazards. 
+
+- Shower and storm chances continue much of next week, with heavy
+  rainfall and severe weather possible.
+
+- Near average temperatures expected over the next week. 
+
+&&
+
+.NEAR TERM...
+(Rest of today and tonight)
+Issued at 144 PM CDT Sat May 31 2025
+
+Compact upper shortwave continues to drop south through the Plains 
+toward Oklahoma and north Texas this afternoon, perhaps a bit slower 
+than what the models would have suggested yesterday. This slight 
+adjustment in timing along with rather limited moisture looks to 
+limit afternoon convection out ahead of the upper wave across 
+northern into central Oklahoma that was again depicted in the models 
+yesterday. 
+
+However, as this wave approaches this evening, along with associated 
+surface front scattered convection is expected to develop across 
+southern Kansas into northern Oklahoma. Initially shear will be 
+sufficient along with modest instability for a mixed mode of few 
+supercells and multicell clusters, which will pose mainly a hail and 
+strong wind risk. As we go through the evening wind fields will 
+improve, however instability will become rather meager, so an 
+overall weakening trend is anticipated, especially after midnight. 
+Perhaps a few low end severe remain possible as the activity moves 
+through southern Oklahoma into north Texas Sunday morning.
+
+&&
+
+.SHORT TERM...
+(Sunday through Monday night)
+Issued at 144 PM CDT Sat May 31 2025
+
+After some lingering convection across southern Oklahoma into north 
+Texas Sunday morning, a pleasant day is expected with light winds, 
+warm temps and clearing skies. 
+
+Winds will shift to the east late in the day and then back to the 
+south overnight as surface pressure falls across the High Plains 
+ahead of shortwave trough across the southwest. South winds will 
+continue to strengthen Monday, bringing increasing gulf moisture 
+northward into the area, in advance of approaching shortwave. By 
+Monday afternoon convection is expected to develop along a rather 
+diffuse dryline located across the panhandles southward through west 
+Texas. This activity will then move eastward into western Oklahoma 
+and western north Texas late Monday afternoon and evening. Weak deep 
+layer shear and main forcing from shortwave lifting quickly north 
+Monday evening, anticipate convection to weaken or even dissipate as 
+it approaches the I-35 corridor by late evening. This will start the 
+beginning of what looks to be a very wet week. A Flood Watch will 
+likely be needed at some point.
+
+&&
+
+.LONG TERM...
+(Tuesday through Friday)
+Issued at 244 AM CDT Sat May 31 2025
+
+Greater storm coverage and severe risk may materialize on Tuesday as 
+the shortwave tracks overhead and the dryline and a cold front move 
+into our area. Shortwave timing favors eastern parts of the area as 
+the wave axis is forecast to be near I-35 by late afternoon, 
+though a slightly slower wave would expand the risk to include 
+areas further west. Veered low-level flow and a low-level jet 
+centered to our east would suggest a limited tornado risk, but 
+this could change as we get closer. 
+
+Additional storm chances are expected through much of next week into 
+next weekend as the cold front stalls nearby and additional waves of 
+energy move across the region. Severe weather is possible but wave 
+timing and mesoscale details will determine specific days of 
+greater risk. Given multiple potential rounds of storms, heavy 
+rainfall and flooding is looking increasingly likely, with 
+rainfall totals > 6" a possibility in localized areas by next 
+weekend. 
+
+Ware
+
+&&
+
+.AVIATION...
+(06Z TAFS)
+Issued at 1058 PM CDT Sat May 31 2025
+
+Thunderstorms will continue to develop tonight in north central
+Oklahoma, moving south through central Oklahoma and eventually
+reaching the Red River region by daybreak tomorrow. Gusty winds
+and heavy rainfall are the primary aviation concerns. Afterward,
+gradually clearing/VFR conditions will prevail.
+
+Meister
+
+&&
+
+.PRELIMINARY POINT TEMPS/POPS...
+Oklahoma City OK  86  64  84  65 /  10  60  20   0 
+Hobart OK         89  64  88  66 /  20  30  10  10 
+Wichita Falls TX  87  66  88  68 /  20  30  20  10 
+Gage OK           89  60  87  63 /   0  20   0  10 
+Ponca City OK     87  61  85  62 /  20  50   0   0 
+Durant OK         84  65  84  66 /   0  40  50  10 
+
+&&
+
+.OUN WATCHES/WARNINGS/ADVISORIES...
+OK...None.
+TX...None.
+&&
+
+$$
+
+NEAR TERM...30
+SHORT TERM...30
+LONG TERM....08
+AVIATION...04

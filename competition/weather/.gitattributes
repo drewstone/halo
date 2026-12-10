@@ -1,0 +1,4 @@
+# The codec consumes original NWS bytes, including CRLF and meaningful trailing spaces.
+revisions/development/messages/*.txt binary
+# Preserve the upstream license as distributed.
+release/direct_controls/7zip-source-license.txt -text -whitespace

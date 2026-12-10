@@ -1,0 +1,127 @@
+965 
+FXUS62 KFFC 010558 AAA
+AFDFFC
+
+Area Forecast Discussion...UPDATED
+National Weather Service Peachtree City GA
+158 AM EDT Sun Jun 1 2025
+
+...New 06Z Aviation Discussion...
+
+.SHORT TERM...
+(This afternoon through Sunday)
+Issued at 241 PM EDT Sat May 31 2025
+
+- Dry and hazy/smoky sky through the evening due to wildfire smoke
+  from Canada.
+
+- Isolated to widely scattered showers and storms portions of 
+  North GA on Sunday. Partly to mostly cloudy elsewhere.
+
+If you've walked outdoors this afternoon you may have noticed 
+it's quite hazy. No that's not cirrus clouds you're seeing but 
+actually wildfire smoke from Canada. Northwesterly winds have 
+advected a good bit of smoke from Canada across much of the 
+southeast. This has inhibited more widespread Cu development this 
+afternoon. Isolated Cu will still be possible but largely 
+suppressed due to smoke. At this time there are no visibility 
+restrictions (per surface observations) from smoke and latest HRRR
+guidance indicates visibilities should remain up through the 
+evening. Did note the HRRR trying to bring in some slightly lower 
+visibilities shortly before sunrise so that will be something to 
+monitor. 
+
+As we head into Sunday, a disturbance aloft is forecast to swing 
+through the MS Valley Region bringing the return of some clouds 
+and perhaps isolated showers and/or thunderstorms to portions of 
+North GA. Not much change with this compared to the previous 
+forecast -- the thunderstorms appear most likely for areas north 
+of I-20. While widespread severe weather is not anticipated, we 
+are in Georgia and headed into June. So any storm that is able to 
+get going could certainly produce gusty winds and/or small hail. 
+Regardless, keep an eye to the sky as all storms are capable of 
+producing frequent cloud-to-ground lightning and heavy rainfall.
+
+07
+
+
+&&
+
+.LONG TERM...
+(Monday morning through next Friday)
+Issued at 241 PM EDT Sat May 31 2025
+
+Key Messages:
+
+ - Dry weather and a warming trend through Wednesday.
+
+ - Oppressive humidity and scattered thunderstorms return by the 
+   end of next week.
+
+The first half of next week will feature dry conditions and a 
+warming trend as a strong upper level ridge builds across the 
+Southeast U.S.. The ridge will move into an already dry airmass 
+left in place by this weekends mid-level NW flow, so the 
+subsidence will aid in squashing any chances for diurnal 
+convection across north and central Georgia. Temperatures will be 
+around normal on Monday, with highs in the 80s, before warming to 
+the upper 80s to low 90s for Tuesday and Wednesday.
+
+On Thursday and Friday, the ridge will gradually shift east, 
+centering over the western Atlantic. In response, low-level flow 
+will turn south-southeasterly over Georgia, bringing increasingly 
+humid air into the area. With high temperatures still in the upper
+80s to low 90s, the higher humidity will make it feel like a 
+typical oppressive mid-summer day in south. The lessening 
+influence of the ridge combined with increased moisture will allow
+for diurnal showers and thunderstorms to return each day, with 
+better chances on Friday.
+
+Culver
+
+
+&&
+
+.AVIATION...
+(06Z TAFS)
+Issued at 117 AM EDT Sun Jun 1 2025
+
+VFR conditions will prevail through the TAF period. Generally SKC
+overnight will give way to increasing mid-/upper-level clouds by 
+mid-morning to early afternoon, along with a Cu field ~5 kft 
+developing around 15z-16z. West winds will be 5-10 kts during the 
+day. Like yesterday, smoke well above the surface will make for a 
+hazy appearance to the sky, but reductions to surface visibility 
+are not expected.
+
+//ATL Confidence...06Z Update...
+High confidence on all elements.
+
+Martin
+
+
+&&
+
+.PRELIMINARY POINT TEMPS/POPS...
+Athens          59  83  61  84 /   0  10  10   0 
+Atlanta         62  81  63  86 /   0   0   0   0 
+Blairsville     53  76  54  79 /   0  30  20   0 
+Cartersville    58  82  59  85 /   0  10  10   0 
+Columbus        62  85  63  88 /   0   0   0   0 
+Gainesville     60  81  61  83 /   0  10  10   0 
+Macon           61  84  62  88 /   0   0   0   0 
+Rome            58  82  60  85 /   0  10  10   0 
+Peachtree City  59  82  60  86 /   0   0   0   0 
+Vidalia         64  87  66  89 /   0   0   0   0 
+
+&&
+
+.FFC WATCHES/WARNINGS/ADVISORIES...
+None.
+&&
+
+$$
+
+SHORT TERM...07
+LONG TERM....Culver
+AVIATION...Martin

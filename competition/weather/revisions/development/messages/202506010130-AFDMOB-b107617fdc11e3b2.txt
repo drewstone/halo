@@ -1,0 +1,115 @@
+369 
+FXUS64 KMOB 010130
+AFDMOB
+
+Area Forecast Discussion
+National Weather Service Mobile AL
+830 PM CDT Sat May 31 2025
+
+...New Aviation...
+
+.DISCUSSION...
+Issued at 351 PM CDT Sat May 31 2025
+
+Tonight through Sunday Night...
+
+An upper closed low pressure area over eastern Nebraska will dive 
+south-southeastward to become centered over southeast Mississippi 
+and southwest Alabama by midnight Sunday night. This low will bring 
+a cool pool of mid-level air (3C @ 700mb) along with it, as well as 
+it's own moisture (PWATs 1.4-1.7 inches). By mid afternoon Sunday, 
+due to the combination of surface heating and the cool pool aloft, 
+925-700mb lapse rates should approach 8.2C/km. Although not resolved 
+by the NBM, all of these environmental factors should allow isolated 
+light showers to develop from mid-afternoon through the evening 
+hours across southeast Mississippi and southwest Alabama, so went 
+ahead and added these to the forecast. It could also be a bit hazy 
+tomorrow afternoon as mid/high level smoke from the wildfires in 
+Canada has been wrapping around this system, and it is expected to 
+spread over our entire area.
+
+Low temperatures interior areas tonight will be 1 to 4 degrees below 
+normal, and range from 60 to 65 degrees. Temps along the coast will 
+be closer to normal, and range from 65 to 70 degrees. The beaches 
+and barrier islands should hold in the 70 to 75 degree range. High 
+temperatures Sunday will be right around normal, ranging from 84 to 
+89 degrees. Low temperatures Sunday night should be 2 to 4 degrees 
+warmer across the board. /22
+
+Monday through Saturday...
+
+As we open up the first week of June, the 31.12Z global models show 
+an upper trof over the East Coast states into the eastern Gulf on 
+Monday. The upper trof translates east to off into the western 
+Atlantic through Tuesday, with an upper ridge meanwhile 
+expanding/building from the eastern states to the Gulf. Another 
+upper trof over the western CONUS expands to encompass the western 
+and central states, then spreads into the eastern states through 
+Friday. At same time, the upper ridge begins to break down. Dry 
+conditions and large scale subsidence are expected over the forecast 
+area Monday into Tuesday with the upper ridge over the region, then 
+slight chance to chance pops return by Wednesday as the upper ridge 
+weakens. There are indications that a low-level inverted trof in the 
+easterlies translates west over the Gulf and along with improved 
+deep layer moisture over the central Gulf coast would favor chance 
+pops on Thursday, trending to chance to likely pops by Friday and 
+Saturday. 
+
+Highs on Monday not too far off normal for early June generally 85 
+to 90, closer to mid 80's closer to the coast with light flow coming 
+in off the Gulf. Tuesday through Saturday trending hotter with 
+lower 90's north of I-10 and above normal while the coast in the 
+mid to upper 80's remain near normal. Overnight lows starting off 
+64 to 68 interior Tuesday night will be close to normal but 
+moderate to well above normal levels the remainder of the period 
+into the lower 70's. The immediate coast sees lows warming to a 
+range from 74 to 79.
+
+A low risk of rip currents is expected through mid week then 
+becomes moderate to potentially high by Thursday and Friday. /10 /29
+
+&&
+
+.AVIATION...
+(00Z TAFS) 
+Issued at 825 PM CDT Sat May 31 2025
+
+VFR conditions will prevail through the period. /13
+
+&&
+
+.MARINE...
+Issued at 351 PM CDT Sat May 31 2025
+
+No significant impacts to small craft are expected over the 
+remainder of the weekend through all of next week. Light westerly 
+winds shift to northerly late tonight, then to southwesterly by 
+early Sunday afternoon, then back to northerly by late Sunday night. 
+Variable winds less than 10 knots from Monday through noon Tuesday 
+will become southeasterly Tuesday afternoon and increase slightly 
+through midweek. /22
+
+&&
+
+.PRELIMINARY POINT TEMPS/POPS...
+Mobile      64  87  67  88  68  89  72  89 /   0  10  20  10   0  10   0  20 
+Pensacola   69  86  71  88  72  87  75  88 /   0   0  10   0   0   0   0  20 
+Destin      71  87  73  89  75  89  76  88 /   0   0  10   0   0   0   0  10 
+Evergreen   59  88  63  91  65  92  67  93 /   0  10  10   0   0   0   0  20 
+Waynesboro  60  86  63  89  65  91  68  90 /   0  20  20   0   0   0   0  20 
+Camden      59  84  63  88  65  91  68  91 /   0  10  10   0   0   0   0  10 
+Crestview   60  89  64  92  65  93  68  92 /   0  10  10   0   0  10   0  20 
+
+&&
+
+.MOB WATCHES/WARNINGS/ADVISORIES...
+AL...None.
+FL...None.
+MS...None.
+GM...None.
+&&
+
+$$
+
+This product is also available on the web at:
+www.weather.gov/mob

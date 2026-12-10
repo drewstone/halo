@@ -1,0 +1,170 @@
+040 
+FXUS64 KLUB 011051
+AFDLUB
+
+Area Forecast Discussion
+National Weather Service Lubbock TX
+551 AM CDT Sun Jun 1 2025
+
+...New AVIATION...
+
+.KEY MESSAGES... 
+
+-  Isolated thunderstorms, some severe, are forecast to develop  
+   across portions of the Caprock and western Rolling Plains this 
+   afternoon.
+
+ - Thunderstorm chances persist across the entire region each day
+   Monday through next weekend, with Monday currently featuring 
+   the best chance for severe weather.
+
+&&
+
+.SHORT TERM...
+(Today and tonight)
+Issued at 249 AM CDT Sun Jun 1 2025
+
+Upper air analysis this early morning depicts an Omega Block that is 
+beginning to decay, owing to a positively-tilted trough pivoting 
+into Alberta while a highly amplified, negatively-tilting trough 
+over the northeastern U.S. begins its exit into the Canadian 
+Maritimes. Multiple vorticity lobes were detected on water-vapor 
+imagery, with one rotating along the southern tranche of the trough 
+over western Canada, which will continue to attenuate the waveguide 
+of the northern-stream ridge arcing over the northern Rocky 
+Mountains. Another vorticity lobe was rotating southeastward over 
+the Osage Plains, and remains too far to the east of the CWA to 
+generate convection. (PoPs have been cleared for the remainder of 
+the morning hours.) Farther west, a well-defined, barotropic/cutoff 
+low was rotating offshore Baja California, with a band of intense 
+convection accompanying the cyclone; and this low is forecast to 
+lose its barotropy by tonight and propagate east-northeastward as 
+the northern-stream vorticity lobe rotates southward and away from 
+the positively-tilted trough digging into central Canada. Split-flow 
+will be maintained across the Lower 48 throughout the short-term 
+period, with the CWA remaining beneath the broadly anticyclonic 
+ridge at 250 mb, which is accompanied by a jet streak near 50 kt 
+that was objectively analyzed on the 01/00Z UA charts. Mid-level 
+flow remains dampened, at around 20-25 kt observed by the 00Z RAOBs 
+from WFOs AMA and MAF, and is expected to weaken further as the apex 
+of the ridge shifts over the region heading into tonight.
+
+At the surface, the synoptic cold front was located in the OK PH, 
+and was gradually sagging southward into the TX PH. It will arrive 
+in the far southern TX PH after sunrise, as its progression will 
+continue to be slow as it moves beneath the ridging aloft while 
+stalling across the Caprock and Rolling Plains this afternoon. The 
+lee cyclone currently in southeastern CO will also rotate southward 
+over the next 12 hours, and anchor in the vicinity of CVN as the 
+cold front stalls, resulting in a weak isallobaric response that 
+will cause winds to shift towards the southeast. The baroclinity of 
+this front will potentially be enhanced by a modifying convective 
+outflow boundary associated with a MCS event ongoing in central OK, 
+and winds were raised a few kt to align with the 00Z MOS guidance, 
+as the latter would reinforce the magnitude of confluence along the 
+quasi-stationary front. Intense, diabatic heating will occur today, 
+with temperatures soaring into the middle 90s to the southwest of 
+the front, while temperatures in the rise into the upper 80s to its 
+northeast. The airmass will once again become uncapped by 20-21Z, 
+with the front serving as a focus for low-level convergence and the 
+development of thunderstorms. 
+
+The NBM initialization was dry, but low PoPs (20 percent) were 
+introduced across the entire Caprock and the western Rolling Plains 
+for this afternoon and evening, as isolated-to-widely-scattered, 
+high-based storms are forecast to develop as convective temperatures 
+are reached. Storm motions will be similar to yesterday, with a mean 
+convective movement towards the southeast and governed by advection 
+from the northwesterly flow aloft. A multi-cellular storm mode is 
+expected, and additional storm development from outflow(s) may 
+result in some component of propagation, but the significantly weak 
+flow throughout the low- and mid-levels will temper the formation of 
+mesocyclones. Strong-to-severe-caliber gusts up to 60 mph will be 
+possible, in addition to hail around nickel to quarter size, with 
+storms diminishing in coverage after dark. The southeasterly breeze 
+will remain intact throughout the night, and low temperatures were 
+warmed by a few degrees as positive theta-e advection persists 
+across the region. The aforementioned barotropic low will also be 
+opening up and phasing with the base of the northern-stream trough 
+as it ejects towards the Four Corners tonight, which will set the 
+stage for severe storms heading into Monday. Details are below.
+
+Sincavage
+
+&&
+
+.LONG TERM...
+(Monday through Saturday)
+Issued at 249 AM CDT Sun Jun 1 2025
+
+Periodic thunder chances will dominate the forecast for this week 
+with mostly weak disturbances moving through west to southwest flow 
+aloft. A closed off low off the coast of California will open up and 
+move across the southwestern US on Monday. Mid and upper level flow 
+will quickly back to the southwest following the departure of short 
+wave ridging on Monday. This flow will become increasingly 
+meridional by late Monday afternoon as the short wave moves across 
+New Mexico. Large scale ascent will start to spread overhead early 
+in the morning as increasingly diffluent flow moves overhead. A belt 
+of stronger southwesterly winds at 500 and 250mb will edge into the 
+area during the afternoon hours increasing lift. Southerly low level 
+flow will advect moisture into the region but warm temperatures will 
+mix out some of this moisture in the afternoon. Much deeper low 
+level moisture will exist east of the region from North Texas into 
+Oklahoma. Any capping will be quickly eroded by early to mid 
+afternoon underneath the deep boundary layer mixing. This will also 
+lead to relatively high cloud bases. A weak surface trough looks to 
+develop in eastern New Mexico on Monday afternoon but low level 
+convergence will be lacking along this feature or anywhere in the 
+FA. CAM solutions of scattered convection beginning early afternoon 
+look to be reasonable with an unstable atmosphere underneath large 
+scale ascent but no low level focus. Interestingly, analog guidance 
+favors western Kansas for a higher probability for severe potential 
+but also indicates a higher quantity of severe reports farther south 
+in the warm sector across West Texas. The primary threat will be 
+strong winds given the high cloud bases expected.
+
+On Tuesday, we will see short wave ridging move overhead and 
+subsidence on the back side of the departing short wave trough. At 
+the same time, a strong cold front will be moving southward through 
+the High Plains. Tuesday may be a relative down day before the 
+approach of another short wave trough on Wednesday. There is more 
+uncertainty on the severe potential for Wednesday as this short wave 
+approaches the area. The cold front on Tuesday will keep quality 
+moisture from quickly returning on Wednesday and will also lead to 
+much cooler temperatures. This could lead to a relative minimum in 
+instability and a capped atmosphere. Afterwards, multiple weak 
+disturbances moving through the flow aloft will allow for daily 
+thunderstorm chances through next weekend.
+
+&&
+
+.AVIATION...
+(12Z TAFS)
+Issued at 551 AM CDT Sun Jun 1 2025
+
+VFR prevails for the TAF period at KCDS, KLBB, and KPVW. A cold
+front is approaching KCDS, and winds will shift to the north while
+temporarily becoming breezy through 14Z, with winds diminishing
+thereafter. The front is forecast to stall between KLBB and KPVW
+by this afternoon, with winds transitioning to the southeast at
+all terminals. Isolated TSTMs are expected to form this afternoon,
+and VCTS was included in the TAF for KLBB due to an increase in
+the confidence in timing and coverage of storms. Locally strong
+wind gusts will be possible. Storm chances will diminish after
+dark at all terminals, with greater coverage of storms forecast to
+return across the region Monday.
+
+Sincavage
+
+&&
+
+.LUB WATCHES/WARNINGS/ADVISORIES...
+None.
+&&
+
+$$
+
+SHORT TERM...09
+LONG TERM....01
+AVIATION...09

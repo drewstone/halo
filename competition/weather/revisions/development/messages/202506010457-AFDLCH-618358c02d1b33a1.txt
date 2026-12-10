@@ -1,0 +1,148 @@
+354 
+FXUS64 KLCH 010457
+AFDLCH
+
+Area Forecast Discussion
+National Weather Service Lake Charles LA
+1157 PM CDT Sat May 31 2025
+
+...New AVIATION...
+
+.KEY MESSAGES...
+
+- Another comfortable night with dry and less humid conditions for
+  tonight.
+
+- Potential for showers and thunderstorms on Sunday afternoon with
+  an upper level disturbance and return flow moisture. There is a
+  Marginal Risk (Level 1 out of 5) for severe storms for southeast
+  Texas, with large hail the main concern, although damaging winds
+  also have a low probability.
+  
+- A return to a more typical summer time pattern of daytime
+  heating showers and warm/humid conditions is expected during 
+  next week
+
+&&
+
+.SHORT TERM...
+(Tonight through Monday night)
+Issued at 309 PM CDT Sat May 31 2025
+
+Northerly flow has brought some drier air into the forecast area
+today as seen on the 31/18z upper air sounding from KLCH. This is
+providing less humid conditions for this afternoon and these
+conditions should continue into tonight. 
+
+A bit of a tricky forecast for Sunday. A northern stream short
+wave is noted over the northern Plains. Guidance is consistent
+with dropping these feature down across the region tomorrow
+afternoon and evening. Question is how much moist and unstable air
+can return to the forecast area to allow this system to kick off
+showers or thunderstorms. At this time, there does seem to be
+enough moisture and enough of a signal on the HREF to have some
+small pops over southeast Texas that will bleed over into the
+Louisiana forecast zones, starting in the afternoon and ending in
+the evening. 
+
+Although overall pops are on the low side, parameters, especially
+over southeast Texas could be conducive for severe weather. High
+instability, to go along with favorable mid lapse rates are in
+play from late afternoon until sundown. Meanwhile, speed max in
+the northwesterlies aloft will provide upper level divergence and
+mid level shear at or above 40 knots. Therefore, if storms can
+develop that will have a low conditional probability of becoming
+severe with large hail the main concern, to go along with damaging
+microburst winds where cell cores collapse. At this point, with
+pops being low, The Risk of Severe Storms for southeast Texas in
+Marginal or level 1 out of 5 on the risk scale. At this time, the
+severe parameters do not really extend into Louisiana. 
+
+On Monday, the hot and humid conditions are expected to return for
+the entire forecast area. Some upper level ridging will limit any
+pops to isolated in nature during the afternoon and mainly with
+any seabreeze that may form. 
+
+Rua
+
+&&
+
+.LONG TERM...
+(Tuesday through next Friday)
+Issued at 255 PM CDT Sat May 31 2025
+
+Looking like a fairly typical summer pattern for Tuesday through
+Friday. Surface high pressure over the southeastern US will ridge
+across the northern Gulf and into the region. The southerly flow
+from around this high into the forecast area will provide plenty
+of low level moisture, and thus hot and humid conditions.
+
+At the beginning of the period, upper level ridging will be in
+play that will limit convection to isolated afternoon and early
+evening sea breeze and diurnal activity. 
+
+After Wednesday, guidance shows the upper level ridge breaking
+down with a general weakness developing aloft. This will allow
+more diurnal and sea breeze activity starting in the late morning
+continuing into the afternoon and ending early in the evening.
+
+Rua
+
+&&
+
+.AVIATION...
+(06Z TAFS)
+Issued at 1128 PM CDT Sat May 31 2025
+
+Light, variable winds early this morning will turn southerly by 
+Sunday afternoon as high pressure slides east of the region and a
+quickly advancing shortwave aloft digs through the region. This 
+disturbance will have the potential to develop a few showers or 
+thunderstorms during the afternoon potentially impacting BPT, but 
+probs are 20% at best.
+
+Jones 
+
+&&
+
+.MARINE...
+Issued at 258 PM CDT Sat May 31 2025
+
+Light offshore flow continues over the coastal waters with weak
+high pressure ridging down behind an old frontal boundary and
+these conditions will continue into tonight. 
+
+On Sunday, the old frontal boundary will wash out with surface
+high pressure beginning to ridge across the northern Gulf and this
+will allow light onshore flow to return by afternoon. 
+
+This surface high will become established across the southeastern
+US and ridge into the coastal waters for the up-coming week.
+Therefore, light to occasionally onshore flow is expected. 
+
+Typical isolated to scattered showers and thunderstorms are
+expected each day. 
+
+Rua
+
+&&
+
+.PRELIMINARY POINT TEMPS/POPS...
+AEX  86  64  88  66 /   0   0  20  10 
+LCH  86  70  88  72 /   0   0  20  10 
+LFT  85  68  87  71 /   0   0  20  10 
+BPT  87  70  89  73 /   0   0  20  20 
+
+&&
+
+.LCH WATCHES/WARNINGS/ADVISORIES...
+LA...None.
+TX...None.
+GM...None.
+&&
+
+$$
+
+SHORT TERM...07
+LONG TERM....07
+AVIATION...66

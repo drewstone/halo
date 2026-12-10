@@ -1,0 +1,108 @@
+240 
+FXUS63 KGRB 011131
+AFDGRB
+
+Area Forecast Discussion
+National Weather Service Green Bay WI
+631 AM CDT Sun Jun 1 2025
+
+Updated aviation portion for 12Z TAF issuance
+
+.KEY MESSAGES...
+
+- Elevated wildfire smoke returns today into Monday. The main 
+  impact will be hazy skies. 
+
+- Elevated fire weather conditions continue across mainly northern
+  WI today into Monday. Very low relative humidity is expected 
+  today, and very warm and breezy conditions arrive on Monday.
+
+- Increasing south winds and building waves will result in
+  hazardous conditions for small craft on Lake Michigan from late
+  Monday afternoon through Tuesday night. Dangerous swimming 
+  conditions will also develop on Lake Michigan beaches late 
+  Monday afternoon into Tuesday.
+
+- Showers/thunderstorms expected Tuesday into Tuesday night. There
+  is a marginal risk of excessive rainfall (urban flooding) and 
+  severe thunderstorms.
+
+&&
+
+.DISCUSSION...
+Issued at 520 AM CDT Sun Jun 1 2025
+
+Clear skies and light winds allowed temperatures to drop into the
+upper 20s to middle 30s across northern WI, with upper 30s to
+middle 40s elsewhere. Temperatures were cold enough for widespread
+frost and localized freezing conditions over the Northwoods.
+
+Smoke Trends: Elevated smoke from Canadian wildfires is expected 
+to return to the area this morning and linger through at least
+Monday. Little surface impacts are expected, but hazy skies will
+prevail. To account for the elevated smoke layer, will keep a
+minimum of 40% sky cover in the forecast through Monday.
+
+Elevated Fire Weather Conditions in Northern WI through Monday:
+Dry conditions and very low relative humidity in the 15 to 25
+percent range can be expected this afternoon. Though relative
+humidity will not be as low (25 to 35 percent) on Monday, 
+temperatures are expected to soar into the 80s and southwest winds
+will gust to 25 to 30 mph. This will lead to another couple days 
+of elevated fire weather conditions over northern WI. 
+
+Marginal Risk of Severe Storms and Excessive Rainfall Tuesday 
+into Tuesday Night: A cold front will bring widespread showers and
+embedded storms Tuesday into Tuesday night. Heavy rainfall and a
+threat of minor urban flooding will occur, as PWATs surge into the
+1.5 to 2 inch range ahead of the front. The severe storm threat
+is tougher to decipher, as abundant cloud cover and shower
+activity may make it difficult for individual storms to strengthen
+to severe levels. That being said, MUCAPE values of 600-1200 j/kg
+and deep layer shear increasing to 35 to 45 kts support a 
+Marginal Risk of severe, as depicted by the Day 3 Convective 
+Outlook from SPC.
+
+Low-end precipitation chances linger through the rest of the 
+week, though significant dry periods are expected, and rainfall
+amounts should be on the light side.
+
+Temperature Trends: Have lowered high temperatures a few degrees
+today and Monday, due to the presence of a thick smoke layer
+aloft. Even so, temperatures will still rise well into the 80s on
+Monday. Clouds/showers will hold back temperatures a bit on
+Tuesday, followed by temperatures returning to near normal for 
+the rest of the work week.
+
+Marine/Beach Hazards: Increasing/persistent south winds and 
+building waves will result in hazardous conditions for small craft
+on Lake Michigan from late Monday afternoon through Tuesday 
+night. Dangerous swimming conditions will also develop on Lake 
+Michigan beaches late Monday afternoon into Tuesday.
+
+&&
+
+.AVIATION...for 12Z TAF Issuance
+Issued at 625 AM CDT Sun Jun 1 2025
+
+VFR conditions expected through the TAF period. Elevated wildfire
+smoke will continue to spread across the region today through
+at least Monday. The smoke today looks to be quite thick, making 
+for a very hazy sky, but no reductions to surface visibility are 
+expected.
+
+Light NW-W winds are expected today, turning SW tonight. Along the
+lakeshore, onshore winds from the SE should develop with a lake 
+breeze during the afternoon/early evening.
+
+&&
+
+.GRB WATCHES/WARNINGS/ADVISORIES...
+Frost Advisory until 8 AM CDT this morning for WIZ005-010>013-
+018-019-021-073.
+&&
+
+$$
+
+DISCUSSION.....Kieckbusch
+AVIATION.......Kieckbusch

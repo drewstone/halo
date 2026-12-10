@@ -1,0 +1,27 @@
+{
+  "panel_sha256": "3bd8b0a5123bc333b57ad9a8fe891f45e9e83f08d19a14bcf67513f3ca72177d",
+  "files_sha256": {
+    "config.json": "c575affa5ec071851f67cc17781e3de6fa8937592cac47395032b18da3ef07e9",
+    "tokenizer.json": "b43c4972b337a7cb89449c0e3051625756a62d4fcf97a2683a2852da2755f6d9",
+    "model.safetensors": "7b2bc4d7350d9630d09aecd54c60cd4b079c8a54721acafea74f2c87268b712f"
+  },
+  "raw_bytes": 1106038,
+  "frame_bytes": 590780,
+  "decoder_bytes": 1739992,
+  "first_delivery_bytes": 2330772,
+  "installed_gzip_frame_bytes": 485403,
+  "roundtrips_verified": 180,
+  "bulletins": 180,
+  "offices": 60,
+  "seconds": [
+    94.64023587398697,
+    94.19646306701179,
+    92.6748106360028
+  ],
+  "seeds": [
+    17,
+    42,
+    83
+  ],
+  "all_per_message_frame_hashes_agree": true
+}

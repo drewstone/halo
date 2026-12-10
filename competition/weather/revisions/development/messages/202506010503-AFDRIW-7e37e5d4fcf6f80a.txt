@@ -1,0 +1,157 @@
+326 
+FXUS65 KRIW 010503
+AFDRIW
+
+Area Forecast Discussion
+National Weather Service Riverton WY
+1103 PM MDT Sat May 31 2025
+
+.KEY MESSAGES...
+
+- Warm through the weekend with some areas peaking around 90 degrees 
+  on Sunday.
+
+- Showers and thunderstorms return Sunday afternoon, especially across
+  northwestern Wyoming. Strong wind gusts and hail will be a 
+  concern with the strongest storms.
+
+- River and stream flooding potential will continue to increase
+  through the weekend as snowmelt is exacerbated by warm 
+  temperatures.
+
+- Cooler and wetter conditions expected Monday through the
+  middle of next week, though precipitation amounts remain
+  uncertain.
+
+&&
+
+.UPDATE...
+Issued at 150 PM MDT Sat May 31 2025
+
+With high pressure now over the area, skies are mostly clear today 
+save for some shallow cumulus over the mountains and southern 
+Wyoming. A rogue shower is possible over the southern Wind River 
+Range this afternoon, but even here chances are less than 10 
+percent. As noted below, temperatures will continue to rise through 
+Sunday, with some locations seeing their first 90 degree day. 
+Isolated showers and thunderstorms will return Sunday afternoon as 
+the next system approaches, most widespread across northwestern 
+Wyoming. Cooler and wetter conditions are then expected through 
+early next week.
+
+&&
+
+.DISCUSSION...
+Issued at 211 AM MDT Sat May 31 2025
+
+It is now the last day of meteorological spring (it runs from March 
+through May) and we will be transitioning into summer and it 
+will certainly feel like it this weekend. Ridging will build 
+over the Cowboy State and bring the warmest weather so far this 
+year. Temperatures were a bit warmer than forecast yesterday. 
+So, with similar conditions we raised them a few degrees, 
+especially east of the Divide. This could be the day we see our
+first 90 degree reading at our major climate stations, most 
+likely Greybull and/or Worland. As for precipitation, I can't 
+completely rule out a stray shower over the Wind River Range. 
+However, with the chance less than 1 of 10, we have elected to 
+leave the forecast dry. 
+
+The heat will peak on Sunday, as southwest flow increases ahead
+of the next weather makers, a trough and cold front moving in 
+from the Pacific Northwest and an upper level low to the 
+southwest. Chances are increasing a good coverage of 90 degree 
+highs across the lower elevations east of the Divide on this 
+day. And with the few days of warm temperatures, concerns about 
+rising creeks and rivers are increasing. There are a few 
+concerns right now, but we will have to keep watching it. And 
+there is another concern. With the cold front approaching, 
+thunderstorms will become more likely, especially in 
+northwestern portions where the effects will arrive during the 
+time of peak heating. Models are showing CAPE values climbing 
+over 1000 J/kg and lifted indices as low as minus 4. The result
+could be some strong to possibly severe thunderstorms, with 
+high wind and marginally severe hail the main threats. The 
+chance of showers and storms will extend across generally the 
+northwestern half of the area, with the highest chances of 
+showers across the northwest with a 3 out of 5 chance, tapering 
+to 1 in 5 chance further south and west.
+
+Things have trended a bit drier for later Sunday night with the main 
+players and areas of energy remaining split, keeping the best chance 
+across Montana and to the southwest. The best chance for meaningful 
+precipitation still looks to be Monday night into Tuesday. There are 
+still some differences, although there is at least some better 
+agreement in the deterministic guidance in having the most impacts 
+to the south and east of the area with the most precipitation in 
+southern Wyoming. As for the ensemble guidance, the chance of a half 
+inch of precipitation from Monday through Tuesday night has 
+dropped, especially across northern Wyoming. Yesterday, it was 
+anywhere from 1 in 2 to 3 out of 4; now it is 1 out of 4 to 2 
+out of 5. Central Wyoming has decreased from a 3 out of 5 chance
+to a 2 out of 5 chance. However, still have low confidence in 
+this solution because of the large amount of players with this 
+system. A lot of the precipitation across northern Wyoming may 
+come on Tuesday with another trailing shortwave moving into the 
+area. 
+
+In addition, even though it will be June, we have to mention 
+the dreaded "s" word, snow. It will turn much cooler behind the 
+front, with high temperatures averaging 20 degrees below normal 
+for many on Tuesday. The 700 millibar temperatures will lower 
+Monday night, possibly as low as minus 2C, which would drop 
+snow levels as low as 7500 feet. Probabilistic guidance is 
+showing a greater than 1 in 2 chance of 3 inches or more across 
+the higher elevations of the Bighorns, Wind Rivers and 
+Absarokas. The highest elevations of the Bighorn Range have a 
+greater than 1 in 2 chance of 6 inches or more of snow from 
+Monday through Tuesday night. Impacts to passes would likely be
+minimal given the very warm temperatures this weekend, but 
+could impact outdoor recreation early in the week.
+
+Cyclonic curvature remains over Wyoming on Wednesday keeping a 
+cool and unsettled pattern, especially east of the Divide, but 
+showers should be less numerous. Flow then becomes more zonal 
+for the rest of the week. There will be a few chances for 
+convection through the latter portion of next week, but timing 
+and placement of the showers is highly uncertain this far out.
+
+&&
+
+.AVIATION /06Z TAFS THROUGH 06Z MONDAY/...
+Issued at 1103 PM MDT Sat May 31 2025
+
+VFR conditions along with mostly SKC skies will prevail across all 
+terminals through much of the TAF period. Winds are expected to 
+remain light through the period as well with only a few slight wind 
+direction shifts. A cold front will begin to near the area by the 
+late Sunday morning. The nearing front will begin to produce 
+scattered showers and thunderstorms. Nearly all terminals will have 
+chances to see showers and thunderstorms with the best likelihood 
+being east of the Divide over northern and central WY. The main 
+concern with any showers or thunderstorms that develop nearby 
+terminals will be strong gusty outflow winds possibly of 40 or more 
+knots. This is especially the case for terminals such as KCOD, KWRL, 
+KLND, KRIW, and KCPR. If any showers to track over terminals there 
+could be a brief period of moderate to heavy rainfall with 
+conditions dropping to MVFR. The timeframe for these showers and 
+thunderstorms looks to be from 20Z Sunday through 06Z Monday. The 
+front will also bring in midlevel SCT to BKN cloud decks through the 
+end of the TAF period.
+
+Please see the Aviation Weather Center and/or CWSU ZDV and ZLC for 
+the latest information on smoke, icing, and turbulence
+forecasts.
+
+&&
+
+.RIW WATCHES/WARNINGS/ADVISORIES...
+None.
+
+&&
+
+$$
+
+UPDATE...Myers
+DISCUSSION...Hattings
+AVIATION...Dziewaltowski

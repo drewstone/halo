@@ -1,0 +1,32 @@
+# Weather corpus and checkpoint scoring
+
+The training corpus holds 71,462 NWS discussion fragments. This directory and its `sources/` folder reconstruct the canonical JSONL directly from the 225 office-month files. No account or token is required. The NWS source checks, tokenizer digests and output digests are fixed in the program.
+
+```sh
+python3 rebuild_weather.py --cache /tmp/nws-months --output /tmp/weather-training.jsonl
+```
+
+The Q8 scorer accepts a local TinyQwen3-1.8M checkpoint or a publicly accessible model ID pinned with `@<revision>`. Each JSONL evaluation record provides `id`, `text` and the SHA-256 of its original UTF-8 bytes in `sha256`. Give the scorer an NWS AFD panel, plain or gzipped. It rebuilds the integer receiver, produces each frame, and recovers the exact input from each frame with only the delivered receiver plus the platform C runtime and Python standard library. Linux x86-64 and macOS arm64 are supported. Installation costs depend on the target platform.
+
+```sh
+python3 fixedqwen/score.py "$MODEL" --panel "$PANEL" --workers 3 --seed 42 > /tmp/weather-score.json
+```
+
+On one machine, run both models at seeds 17, 42 and 83. The codec itself is deterministic. Each call builds and executes the complete path. `paired_offices.py` verifies that all repetitions of each arm produced the same actual frame hashes and receiver bytes, then computes the ratio of totals and 95% percentile interval over 10,000 office-cluster bootstrap resamples with NumPy seed 42.
+
+```sh
+python3 paired_offices.py --base /tmp/base-17.json /tmp/base-42.json /tmp/base-83.json --trained /tmp/trained-17.json /tmp/trained-42.json /tmp/trained-83.json
+```
+
+## Portable judge
+
+The following package holds its exact panel, code and code license. `run_command.py` emits one command that works on the unmodified Halo checkout. It needs the immutable archive address, the archive SHA and the selected model. Public addresses must identify an immutable revision of a Hugging Face dataset. It supports file URLs and loopback HTTP for independent local tests.
+
+```sh
+python3 pack_judge.py --panel "$PANEL" --output /tmp/forecast-scorer.tar.gz
+python3 run_command.py --url "$SCORER_URL" --sha256 "$SCORER_SHA" --workers 3
+```
+
+The emitted command accepts `MODEL`, `SEED` and optionally `PYTHON` through the environment. The official image already provides its dependencies. The working directory may be read-only because the command uses a temporary directory. The separate `package_holdout.py` function projects a completed, registered AFOS source corpus into Hugging Face Parquet for each entire test stream and its daily-first subset.
+
+The NWS weather data and model licenses are described in their cards. The separable source in this directory is licensed under Apache 2.0. [Competition terms](https://whitecircle.com/halo/competition/terms.md) · [National Weather Service disclaimer](https://www.weather.gov/disclaimer)

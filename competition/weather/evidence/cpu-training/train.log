@@ -1,0 +1,354 @@
+Starting native Halo bake
+/usr/local/lib/python3.12/dist-packages/fla/utils/hardware.py:62: UserWarning: Triton is not supported on current platform, roll back to CPU.
+  _cpu_device_warning()
+2026-12-10 22:23:27,655 INFO ============================================================
+2026-12-10 22:23:27,655 INFO Dataset Preprocessing (Text SFT)
+2026-12-10 22:23:27,655 INFO ============================================================
+2026-12-10 22:23:27,655 INFO Input: /tmp/results/weather-eight/weather.jsonl
+2026-12-10 22:23:27,655 INFO Output: /tmp/results/weather-eight/prepared (type: local)
+2026-12-10 22:23:27,655 INFO Model: /tmp/assets/stock
+2026-12-10 22:23:27,655 INFO Max length: 256
+2026-12-10 22:23:27,655 INFO Pack sequences: False
+2026-12-10 22:23:27,655 INFO Num shards: 1
+2026-12-10 22:23:27,655 INFO ============================================================
+2026-12-10 22:23:27,656 INFO Loading tokenizer from /tmp/assets/stock
+[INFO|hub.py:454] 2026-12-10 22:23:27,656 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:1035] 2026-12-10 22:23:27,656 >> loading configuration file /tmp/assets/stock/config.json
+[INFO|configuration_utils.py:1109] 2026-12-10 22:23:27,662 >> Model config Qwen3Config {
+  "architectures": [
+    "Qwen3ForCausalLM"
+  ],
+  "attention_bias": false,
+  "attention_dropout": 0.0,
+  "bos_token_id": 2,
+  "dtype": "float16",
+  "eos_token_id": 3,
+  "head_dim": 64,
+  "hidden_act": "silu",
+  "hidden_size": 256,
+  "initializer_range": 0.02,
+  "intermediate_size": 768,
+  "layer_types": [
+    "full_attention",
+    "full_attention"
+  ],
+  "max_position_embeddings": 256,
+  "max_window_layers": 28,
+  "model_type": "qwen3",
+  "num_attention_heads": 4,
+  "num_hidden_layers": 2,
+  "num_key_value_heads": 2,
+  "pad_token_id": 0,
+  "rms_norm_eps": 1e-06,
+  "rope_parameters": {
+    "rope_theta": 1000000.0,
+    "rope_type": "default"
+  },
+  "sliding_window": null,
+  "tie_word_embeddings": true,
+  "transformers_version": "5.24.1",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 1024
+}
+
+[INFO|hub.py:454] 2026-12-10 22:23:27,663 >> Offline mode: forcing local_files_only=True
+[INFO|tokenization_utils_base.py:1624] 2026-12-10 22:23:27,665 >> Offline mode: forcing local_files_only=True
+2026-12-10 22:23:27,674 INFO Tokenizer vocab size: 1024
+2026-12-10 22:23:27,674 INFO Pad token: <pad>
+2026-12-10 22:23:27,674 INFO EOS token: <eos>
+2026-12-10 22:23:27,674 INFO Loading dataset from /tmp/results/weather-eight/weather.jsonl
+2026-12-10 22:23:27,674 INFO Loading dataset from local file: /tmp/results/weather-eight/weather.jsonl
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 71462 examples [00:00, 858480.61 examples/s]
+2026-12-10 22:23:27,888 INFO   train: 71462 examples
+2026-12-10 22:23:27,889 INFO     columns: ['text']
+2026-12-10 22:23:27,889 INFO Processing dataset into /tmp/results/weather-eight/prepared.halo-staging
+2026-12-10 22:23:27,889 INFO Tokenizing train split (71462 examples)...
+2026-12-10 22:23:27,892 INFO [map operation (tokenizing train)] Main (rank 0)...
+tokenizing train (num_proc=2):   0%|          | 0/71462 [00:00<?, ? examples/s]tokenizing train (num_proc=2):   0%|          | 223/71462 [00:00<00:57, 1229.42 examples/s]tokenizing train (num_proc=2):   3%|▎         | 1800/71462 [00:00<00:11, 6264.71 examples/s]tokenizing train (num_proc=2):   4%|▎         | 2552/71462 [00:00<00:11, 6230.76 examples/s]tokenizing train (num_proc=2):   5%|▌         | 3762/71462 [00:00<00:08, 8054.67 examples/s]tokenizing train (num_proc=2):   7%|▋         | 4723/71462 [00:00<00:07, 8529.04 examples/s]tokenizing train (num_proc=2):   8%|▊         | 5856/71462 [00:00<00:07, 9371.87 examples/s]tokenizing train (num_proc=2):  10%|█         | 7204/71462 [00:00<00:06, 9350.07 examples/s]tokenizing train (num_proc=2):  12%|█▏        | 8244/71462 [00:00<00:06, 9632.48 examples/s]tokenizing train (num_proc=2):  13%|█▎        | 9565/71462 [00:01<00:05, 10330.82 examples/s]tokenizing train (num_proc=2):  15%|█▌        | 10802/71462 [00:01<00:06, 9797.37 examples/s]tokenizing train (num_proc=2):  17%|█▋        | 12101/71462 [00:01<00:05, 10365.08 examples/s]tokenizing train (num_proc=2):  18%|█▊        | 13170/71462 [00:01<00:05, 10449.07 examples/s]tokenizing train (num_proc=2):  20%|██        | 14484/71462 [00:01<00:05, 10072.86 examples/s]tokenizing train (num_proc=2):  22%|██▏       | 15727/71462 [00:01<00:05, 10679.81 examples/s]tokenizing train (num_proc=2):  24%|██▍       | 17151/71462 [00:01<00:04, 11349.09 examples/s]tokenizing train (num_proc=2):  26%|██▌       | 18433/71462 [00:01<00:05, 10574.89 examples/s]tokenizing train (num_proc=2):  27%|██▋       | 19614/71462 [00:02<00:04, 10893.24 examples/s]tokenizing train (num_proc=2):  29%|██▉       | 21030/71462 [00:02<00:04, 11169.04 examples/s]tokenizing train (num_proc=2):  31%|███       | 22230/71462 [00:02<00:04, 11385.53 examples/s]tokenizing train (num_proc=2):  33%|███▎      | 23650/71462 [00:02<00:04, 10999.69 examples/s]tokenizing train (num_proc=2):  35%|███▌      | 25150/71462 [00:02<00:03, 11688.52 examples/s]tokenizing train (num_proc=2):  37%|███▋      | 26671/71462 [00:02<00:04, 11136.59 examples/s]tokenizing train (num_proc=2):  39%|███▉      | 28015/71462 [00:02<00:03, 11620.88 examples/s]tokenizing train (num_proc=2):  41%|████      | 29212/71462 [00:02<00:03, 11712.03 examples/s]tokenizing train (num_proc=2):  43%|████▎     | 30707/71462 [00:02<00:03, 12593.88 examples/s]tokenizing train (num_proc=2):  45%|████▍     | 32126/71462 [00:03<00:03, 11483.27 examples/s]tokenizing train (num_proc=2):  47%|████▋     | 33410/71462 [00:03<00:03, 11325.88 examples/s]tokenizing train (num_proc=2):  49%|████▊     | 34698/71462 [00:03<00:03, 11397.86 examples/s]tokenizing train (num_proc=2):  50%|█████     | 35888/71462 [00:03<00:03, 11526.99 examples/s]tokenizing train (num_proc=2):  52%|█████▏    | 37094/71462 [00:03<00:02, 11670.20 examples/s]tokenizing train (num_proc=2):  54%|█████▍    | 38454/71462 [00:03<00:02, 11532.36 examples/s]tokenizing train (num_proc=2):  55%|█████▌    | 39617/71462 [00:03<00:02, 11551.78 examples/s]tokenizing train (num_proc=2):  57%|█████▋    | 41043/71462 [00:03<00:02, 11369.62 examples/s]tokenizing train (num_proc=2):  59%|█████▉    | 42481/71462 [00:04<00:02, 11474.12 examples/s]tokenizing train (num_proc=2):  61%|██████▏   | 43892/71462 [00:04<00:02, 11259.03 examples/s]tokenizing train (num_proc=2):  63%|██████▎   | 45334/71462 [00:04<00:02, 10899.59 examples/s]tokenizing train (num_proc=2):  65%|██████▌   | 46552/71462 [00:04<00:02, 11215.23 examples/s]tokenizing train (num_proc=2):  67%|██████▋   | 48050/71462 [00:04<00:01, 11861.38 examples/s]tokenizing train (num_proc=2):  69%|██████▉   | 49398/71462 [00:04<00:02, 10815.47 examples/s]tokenizing train (num_proc=2):  71%|███████   | 50512/71462 [00:04<00:01, 10891.24 examples/s]tokenizing train (num_proc=2):  73%|███████▎  | 51828/71462 [00:04<00:01, 10151.27 examples/s]tokenizing train (num_proc=2):  74%|███████▍  | 53000/71462 [00:05<00:01, 10326.47 examples/s]tokenizing train (num_proc=2):  76%|███████▌  | 54189/71462 [00:05<00:01, 9589.11 examples/s] tokenizing train (num_proc=2):  77%|███████▋  | 55369/71462 [00:05<00:01, 8910.87 examples/s]tokenizing train (num_proc=2):  79%|███████▉  | 56346/71462 [00:05<00:01, 9109.22 examples/s]tokenizing train (num_proc=2):  80%|████████  | 57426/71462 [00:05<00:01, 8473.86 examples/s]tokenizing train (num_proc=2):  82%|████████▏ | 58452/71462 [00:05<00:01, 8883.47 examples/s]tokenizing train (num_proc=2):  83%|████████▎ | 59571/71462 [00:05<00:01, 9088.85 examples/s]tokenizing train (num_proc=2):  85%|████████▍ | 60504/71462 [00:05<00:01, 9113.27 examples/s]tokenizing train (num_proc=2):  86%|████████▌ | 61608/71462 [00:06<00:01, 8845.38 examples/s]tokenizing train (num_proc=2):  88%|████████▊ | 62622/71462 [00:06<00:01, 8143.09 examples/s]tokenizing train (num_proc=2):  89%|████████▉ | 63808/71462 [00:06<00:00, 8924.63 examples/s]tokenizing train (num_proc=2):  91%|█████████ | 64924/71462 [00:06<00:00, 8453.49 examples/s]tokenizing train (num_proc=2):  92%|█████████▏| 66035/71462 [00:06<00:00, 8962.25 examples/s]tokenizing train (num_proc=2):  94%|█████████▍| 67221/71462 [00:06<00:00, 8719.33 examples/s]tokenizing train (num_proc=2):  95%|█████████▌| 68206/71462 [00:06<00:00, 8977.70 examples/s]tokenizing train (num_proc=2):  97%|█████████▋| 69330/71462 [00:06<00:00, 9114.31 examples/s]tokenizing train (num_proc=2):  98%|█████████▊| 70320/71462 [00:06<00:00, 9293.57 examples/s]tokenizing train (num_proc=2): 100%|██████████| 71462/71462 [00:07<00:00, 7879.58 examples/s]tokenizing train (num_proc=2): 100%|██████████| 71462/71462 [00:07<00:00, 9772.42 examples/s]
+2026-12-10 22:23:35,214 INFO [map operation (tokenizing train)] Main (rank 0) completed
+2026-12-10 22:23:35,215 INFO [filter operation (filtering train)] Main (rank 0)...
+filtering train (num_proc=2):   0%|          | 0/71462 [00:00<?, ? examples/s]filtering train (num_proc=2):   1%|▏         | 1000/71462 [00:00<00:15, 4653.71 examples/s]filtering train (num_proc=2):   6%|▌         | 4000/71462 [00:00<00:04, 14241.63 examples/s]filtering train (num_proc=2):   8%|▊         | 6000/71462 [00:00<00:04, 16227.57 examples/s]filtering train (num_proc=2):  11%|█         | 8000/71462 [00:00<00:03, 17322.58 examples/s]filtering train (num_proc=2):  14%|█▍        | 10000/71462 [00:00<00:03, 18106.88 examples/s]filtering train (num_proc=2):  20%|█▉        | 14000/71462 [00:00<00:02, 21369.89 examples/s]filtering train (num_proc=2):  24%|██▍       | 17000/71462 [00:00<00:02, 21036.11 examples/s]filtering train (num_proc=2):  29%|██▉       | 21000/71462 [00:01<00:02, 21739.03 examples/s]filtering train (num_proc=2):  35%|███▍      | 25000/71462 [00:01<00:02, 22033.07 examples/s]filtering train (num_proc=2):  39%|███▉      | 28000/71462 [00:01<00:01, 22475.51 examples/s]filtering train (num_proc=2):  43%|████▎     | 31000/71462 [00:01<00:01, 23461.49 examples/s]filtering train (num_proc=2):  48%|████▊     | 34000/71462 [00:01<00:01, 20941.43 examples/s]filtering train (num_proc=2):  52%|█████▏    | 37000/71462 [00:01<00:01, 22345.37 examples/s]filtering train (num_proc=2):  56%|█████▌    | 40000/71462 [00:02<00:01, 19494.23 examples/s]filtering train (num_proc=2):  60%|██████    | 43000/71462 [00:02<00:01, 21010.91 examples/s]filtering train (num_proc=2):  64%|██████▍   | 46000/71462 [00:02<00:01, 19099.17 examples/s]filtering train (num_proc=2):  69%|██████▊   | 49000/71462 [00:02<00:01, 19884.85 examples/s]filtering train (num_proc=2):  73%|███████▎  | 52000/71462 [00:02<00:01, 18256.99 examples/s]filtering train (num_proc=2):  76%|███████▌  | 54000/71462 [00:02<00:00, 17986.54 examples/s]filtering train (num_proc=2):  78%|███████▊  | 56000/71462 [00:02<00:00, 17995.31 examples/s]filtering train (num_proc=2):  81%|████████  | 58000/71462 [00:03<00:00, 17565.23 examples/s]filtering train (num_proc=2):  84%|████████▍ | 60000/71462 [00:03<00:00, 17562.00 examples/s]filtering train (num_proc=2):  87%|████████▋ | 62000/71462 [00:03<00:00, 17300.46 examples/s]filtering train (num_proc=2):  90%|████████▉ | 64000/71462 [00:03<00:00, 17342.10 examples/s]filtering train (num_proc=2):  92%|█████████▏| 66000/71462 [00:03<00:00, 17207.12 examples/s]filtering train (num_proc=2):  95%|█████████▌| 68000/71462 [00:03<00:00, 17535.52 examples/s]filtering train (num_proc=2):  99%|█████████▉| 70731/71462 [00:03<00:00, 18715.77 examples/s]filtering train (num_proc=2): 100%|██████████| 71462/71462 [00:04<00:00, 17654.23 examples/s]
+2026-12-10 22:23:39,276 INFO [filter operation (filtering train)] Main (rank 0) completed
+2026-12-10 22:23:39,277 INFO Filtered out 0/71462 examples (0.0%) rejected during tokenization of 'train' (rows over max_length=256)
+Saving the dataset (0/1 shards):   0%|          | 0/71462 [00:00<?, ? examples/s]Saving the dataset (0/1 shards):  31%|███       | 22000/71462 [00:00<00:00, 209948.53 examples/s]Saving the dataset (0/1 shards):  81%|████████  | 58000/71462 [00:00<00:00, 288996.85 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 71462/71462 [00:00<00:00, 288996.85 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 71462/71462 [00:00<00:00, 301586.91 examples/s]
+2026-12-10 22:23:39,517 INFO Saved metadata to /tmp/results/weather-eight/prepared.halo-staging/metadata.json
+2026-12-10 22:23:39,526 INFO ============================================================
+2026-12-10 22:23:39,526 INFO Preprocessing Complete
+2026-12-10 22:23:39,526 INFO ============================================================
+2026-12-10 22:23:39,526 INFO Train examples: 71462
+2026-12-10 22:23:39,526 INFO Test examples: 0
+2026-12-10 22:23:39,526 INFO Num shards: 1
+2026-12-10 22:23:39,526 INFO Packed: False
+2026-12-10 22:23:39,526 INFO ============================================================
+2026-12-10 22:23:39,526 INFO Saved to /tmp/results/weather-eight/prepared
+2026-12-10 22:23:39,526 INFO Done!
+Starting native Halo train
+/usr/local/lib/python3.12/dist-packages/fla/utils/hardware.py:62: UserWarning: Triton is not supported on current platform, roll back to CPU.
+  _cpu_device_warning()
+12/10/2026 22:24:02 - WARNING - bitsandbytes.backends.cpu.ops - Failed to load CPU gemm_4bit_forward from kernels-community: No module named 'kernels'. Please make sure you already `pip install kernels` and the kernels >= 0.11.1
+/usr/local/lib/python3.12/dist-packages/transformers/training_args.py:1541: FutureWarning: `gradient_checkpointing` is deprecated and will be removed in v6. Use `activation_checkpointing` instead.
+  warnings.warn(f"`{old}` is deprecated and will be removed in v6. Use `{new}` instead.", FutureWarning)
+[INFO|training_args.py:1845] 2026-12-10 22:24:12,571 >> PyTorch: setting up devices
+12/10/2026 22:24:12 - INFO - halo.distributed.parallelism_config - ============================================================
+PARALLELISM: DATA PARALLEL
+  World: 1 (1 nodes × 1 GPUs)
+  Data parallel: 1 distinct batches
+  Gradient sync: 1 ranks
+============================================================
+12/10/2026 22:24:12 - INFO - halo.data.sources.loading - Detected pre-processed dataset at /tmp/results/weather-eight/prepared
+12/10/2026 22:24:12 - INFO - halo.data.pipeline.coordinated_map - [loading dataset /tmp/results/weather-eight/prepared] Main (rank 0)...
+12/10/2026 22:24:12 - INFO - halo.data.sources.loading - Loading dataset from local path: /tmp/results/weather-eight/prepared
+12/10/2026 22:24:12 - WARNING - halo.data.sources.corpus - Dataset /tmp/results/weather-eight/prepared has no test split, using first 100 samples as test
+12/10/2026 22:24:12 - INFO - halo.data.pipeline.coordinated_map - [loading dataset /tmp/results/weather-eight/prepared] Main (rank 0) completed
+[INFO|configuration_utils.py:1035] 2026-12-10 22:24:12,636 >> loading configuration file /tmp/assets/stock/config.json
+[INFO|configuration_utils.py:1109] 2026-12-10 22:24:12,637 >> Model config Qwen3Config {
+  "architectures": [
+    "Qwen3ForCausalLM"
+  ],
+  "attention_bias": false,
+  "attention_dropout": 0.0,
+  "bos_token_id": 2,
+  "dtype": "float16",
+  "eos_token_id": 3,
+  "head_dim": 64,
+  "hidden_act": "silu",
+  "hidden_size": 256,
+  "initializer_range": 0.02,
+  "intermediate_size": 768,
+  "layer_types": [
+    "full_attention",
+    "full_attention"
+  ],
+  "max_position_embeddings": 256,
+  "max_window_layers": 28,
+  "model_type": "qwen3",
+  "num_attention_heads": 4,
+  "num_hidden_layers": 2,
+  "num_key_value_heads": 2,
+  "pad_token_id": 0,
+  "rms_norm_eps": 1e-06,
+  "rope_parameters": {
+    "rope_theta": 1000000.0,
+    "rope_type": "default"
+  },
+  "sliding_window": null,
+  "tie_word_embeddings": true,
+  "transformers_version": "5.24.1",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 1024
+}
+
+[INFO|modeling_utils.py:761] 2026-12-10 22:24:12,638 >> loading weights file /tmp/assets/stock/model.safetensors
+[INFO|configuration_utils.py:1154] 2026-12-10 22:24:12,640 >> Generate config GenerationConfig {
+  "bos_token_id": 2,
+  "eos_token_id": 3,
+  "output_attentions": false,
+  "output_hidden_states": false,
+  "pad_token_id": 0,
+  "use_cache": true
+}
+
+Loading weights:   0%|          | 0/24 [00:00<?, ?it/s]Loading weights: 100%|██████████| 24/24 [00:00<00:00, 551.38it/s]
+[INFO|configuration_utils.py:1108] 2026-12-10 22:24:12,770 >> loading configuration file /tmp/assets/stock/generation_config.json
+[INFO|configuration_utils.py:1154] 2026-12-10 22:24:12,770 >> Generate config GenerationConfig {
+  "bos_token_id": 2,
+  "eos_token_id": 3,
+  "output_attentions": false,
+  "output_hidden_states": false,
+  "pad_token_id": 0,
+  "use_cache": true
+}
+
+12/10/2026 22:24:12 - INFO - halo.model_loading.buffer_repair - Fixed 1 rotary embedding inv_freq buffer(s) to float32
+[INFO|configuration_utils.py:1035] 2026-12-10 22:24:12,773 >> loading configuration file /tmp/assets/stock/config.json
+[INFO|configuration_utils.py:1109] 2026-12-10 22:24:12,774 >> Model config Qwen3Config {
+  "architectures": [
+    "Qwen3ForCausalLM"
+  ],
+  "attention_bias": false,
+  "attention_dropout": 0.0,
+  "bos_token_id": 2,
+  "dtype": "float16",
+  "eos_token_id": 3,
+  "head_dim": 64,
+  "hidden_act": "silu",
+  "hidden_size": 256,
+  "initializer_range": 0.02,
+  "intermediate_size": 768,
+  "layer_types": [
+    "full_attention",
+    "full_attention"
+  ],
+  "max_position_embeddings": 256,
+  "max_window_layers": 28,
+  "model_type": "qwen3",
+  "num_attention_heads": 4,
+  "num_hidden_layers": 2,
+  "num_key_value_heads": 2,
+  "pad_token_id": 0,
+  "rms_norm_eps": 1e-06,
+  "rope_parameters": {
+    "rope_theta": 1000000.0,
+    "rope_type": "default"
+  },
+  "sliding_window": null,
+  "tie_word_embeddings": true,
+  "transformers_version": "5.24.1",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 1024
+}
+
+12/10/2026 22:24:12 - INFO - halo.data.collators.factory - ℹ️ Using None (default TRL behavior)
+12/10/2026 22:24:12 - WARNING - halo.trainers.sft - Setting loss_type to 'nll': TRL's 'chunked_nll' replaces the model's forward with its own lm_head projection, which skips the family's head transform and the router aux loss.
+12/10/2026 22:24:12 - INFO - halo.trainers.construction.accelerator - Created Accelerator with distributed_type: DistributedType.NO
+12/10/2026 22:24:12 - INFO - halo.trainers.construction.accelerator - Disabled native_amp to prevent fp32 output conversion (avoids OOM for long sequences)
+12/10/2026 22:24:12 - INFO - halo.trainers.distributed_trainer -   Optimizer: AdamWBF16 (stochastic rounding, 6B/param)
+[INFO|configuration_utils.py:1154] 2026-12-10 22:24:12,811 >> Generate config GenerationConfig {
+  "bos_token_id": 2,
+  "eos_token_id": 3,
+  "output_attentions": false,
+  "output_hidden_states": false,
+  "pad_token_id": 0,
+  "use_cache": false
+}
+
+12/10/2026 22:24:12 - INFO - halo.entrypoints.script - Starting SFT training (mode: gmm)...
+12/10/2026 22:24:12 - INFO - halo.entrypoints.script -   DP size: 1
+12/10/2026 22:24:12 - INFO - halo.entrypoints.script -   Attention: sdpa
+12/10/2026 22:24:12 - INFO - halo.entrypoints.script -   TinyQwen full SFT on CPU
+[INFO|trainer.py:1207] 2026-12-10 22:24:13,433 >> The following columns in the Training set don't have a corresponding argument in `Qwen3ForCausalLM.forward` and have been ignored: attention_mask. If attention_mask are not expected by `Qwen3ForCausalLM.forward`,  you can safely ignore this message.
+12/10/2026 22:24:13 - INFO - halo.optimizers.adamw_bf16 - ✓ AdamWBF16 optimizer: 1.8M bf16 params (SR, eager step), 0.0M fp32 params (standard)
+[INFO|trainer.py:1618] 2026-12-10 22:24:13,470 >> ***** Running training *****
+[INFO|trainer.py:1619] 2026-12-10 22:24:13,470 >>   Num examples = 71,462
+[INFO|trainer.py:1620] 2026-12-10 22:24:13,470 >>   Num Epochs = 2
+[INFO|trainer.py:1621] 2026-12-10 22:24:13,470 >>   Num update steps per epoch = 559
+[INFO|trainer.py:1622] 2026-12-10 22:24:13,470 >>   Instantaneous batch size per device = 128
+[INFO|trainer.py:1625] 2026-12-10 22:24:13,470 >>   Total train batch size (w. parallel, distributed & accumulation) = 128
+[INFO|trainer.py:1626] 2026-12-10 22:24:13,470 >>   Gradient Accumulation steps = 1
+[INFO|trainer.py:1627] 2026-12-10 22:24:13,470 >>   Total optimization steps = 1,118
+[INFO|trainer.py:1628] 2026-12-10 22:24:13,471 >>   Number of trainable parameters = 1,836,544
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats - 
+===== Model view inside Trainer =====
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats - Qwen3ForCausalLM(
+  (model): Qwen3Model(
+    (embed_tokens): Embedding(1024, 256, padding_idx=0)
+    (layers): ModuleList(
+      (0-1): 2 x Qwen3DecoderLayer(
+        (self_attn): Qwen3Attention(
+          (q_proj): Linear(in_features=256, out_features=256, bias=False)
+          (k_proj): Linear(in_features=256, out_features=128, bias=False)
+          (v_proj): Linear(in_features=256, out_features=128, bias=False)
+          (o_proj): Linear(in_features=256, out_features=256, bias=False)
+          (q_norm): Qwen3RMSNorm((64,), eps=1e-06)
+          (k_norm): Qwen3RMSNorm((64,), eps=1e-06)
+        )
+        (mlp): Qwen3MLP(
+          (gate_proj): Linear(in_features=256, out_features=768, bias=False)
+          (up_proj): Linear(in_features=256, out_features=768, bias=False)
+          (down_proj): Linear(in_features=768, out_features=256, bias=False)
+          (act_fn): SiLUActivation()
+        )
+        (input_layernorm): Qwen3RMSNorm((256,), eps=1e-06)
+        (post_attention_layernorm): Qwen3RMSNorm((256,), eps=1e-06)
+      )
+    )
+    (norm): Qwen3RMSNorm((256,), eps=1e-06)
+    (rotary_emb): Qwen3RotaryEmbedding()
+  )
+  (lm_head): Linear(in_features=256, out_features=1024, bias=False)
+)
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats - Total number of parameters (this rank): 1,836,544
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats - Number of trainable parameters (this rank): 1,836,544
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats - Percentage of trainable parameters: 100.00%
+
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats - 
+===== Model parameter statistics (per rank) =====
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats - List of module groups with normalized names:
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats -   model.embed_tokens.weight      - trainable: 262,144 / 262,144 (100.00%)
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats -   model.layers.X.self_attn.q_proj.weight - trainable: 131,072 / 131,072 (100.00%)
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats -   model.layers.X.self_attn.k_proj.weight - trainable: 65,536 / 65,536 (100.00%)
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats -   model.layers.X.self_attn.v_proj.weight - trainable: 65,536 / 65,536 (100.00%)
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats -   model.layers.X.self_attn.o_proj.weight - trainable: 131,072 / 131,072 (100.00%)
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats -   model.layers.X.self_attn.q_norm.weight - trainable: 128 / 128 (100.00%)
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats -   model.layers.X.self_attn.k_norm.weight - trainable: 128 / 128 (100.00%)
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats -   model.layers.X.mlp.gate_proj.weight - trainable: 393,216 / 393,216 (100.00%)
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats -   model.layers.X.mlp.up_proj.weight - trainable: 393,216 / 393,216 (100.00%)
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats -   model.layers.X.mlp.down_proj.weight - trainable: 393,216 / 393,216 (100.00%)
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats -   model.layers.X.input_layernorm.weight - trainable: 512 / 512 (100.00%)
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats -   model.layers.X.post_attention_layernorm.weight - trainable: 512 / 512 (100.00%)
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats -   model.norm.weight              - trainable: 256 / 256 (100.00%)
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats - 
+===== Model parameter dtypes =====
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats - Parameter dtypes breakdown:
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats -   torch.bfloat16  - total: 1,836,544 params, trainable: 1,836,544 (100.00%), memory: 3.50 MB
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats - Total parameter memory: 3.50 MB
+12/10/2026 22:24:13 - INFO - halo.callbacks.parameter_stats - ========================================
+
+{'loss': '5.859', 'grad_norm': '4.125', 'learning_rate': '0', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 25664, 'num_attended_tokens_seen': '2.566e+04', 'entropy': '2.566', 'mean_token_accuracy': '0.1613', 'epoch': '0.001789'}
+{'loss': '4.912', 'grad_norm': '1.406', 'learning_rate': '0.00018', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 632308, 'num_attended_tokens_seen': '6.323e+05', 'entropy': '2.887', 'mean_token_accuracy': '0.2104', 'epoch': '0.04472'}
+{'loss': '3.078', 'grad_norm': '0.6094', 'learning_rate': '0.0002999', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 1263775, 'num_attended_tokens_seen': '1.264e+06', 'entropy': '2.948', 'mean_token_accuracy': '0.3746', 'epoch': '0.08945'}
+{'loss': '2.474', 'grad_norm': '0.582', 'learning_rate': '0.0002993', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 1897324, 'num_attended_tokens_seen': '1.897e+06', 'entropy': '2.522', 'mean_token_accuracy': '0.4607', 'epoch': '0.1342'}
+{'loss': '2.241', 'grad_norm': '0.5273', 'learning_rate': '0.0002978', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 2531501, 'num_attended_tokens_seen': '2.532e+06', 'entropy': '2.309', 'mean_token_accuracy': '0.5003', 'epoch': '0.1789'}
+{'loss': '2.098', 'grad_norm': '0.543', 'learning_rate': '0.0002955', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 3166850, 'num_attended_tokens_seen': '3.167e+06', 'entropy': '2.177', 'mean_token_accuracy': '0.525', 'epoch': '0.2236'}
+{'loss': '2.013', 'grad_norm': '0.5859', 'learning_rate': '0.0002925', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 3799488, 'num_attended_tokens_seen': '3.799e+06', 'entropy': '2.083', 'mean_token_accuracy': '0.5394', 'epoch': '0.2683'}
+{'loss': '1.933', 'grad_norm': '0.5117', 'learning_rate': '0.0002887', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 4433895, 'num_attended_tokens_seen': '4.434e+06', 'entropy': '2.002', 'mean_token_accuracy': '0.5534', 'epoch': '0.3131'}
+{'loss': '1.878', 'grad_norm': '0.5469', 'learning_rate': '0.0002842', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 5064949, 'num_attended_tokens_seen': '5.065e+06', 'entropy': '1.945', 'mean_token_accuracy': '0.5641', 'epoch': '0.3578'}
+{'loss': '1.848', 'grad_norm': '0.5195', 'learning_rate': '0.0002789', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 5699443, 'num_attended_tokens_seen': '5.699e+06', 'entropy': '1.912', 'mean_token_accuracy': '0.5696', 'epoch': '0.4025'}
+{'loss': '1.796', 'grad_norm': '0.5195', 'learning_rate': '0.000273', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 6331295, 'num_attended_tokens_seen': '6.331e+06', 'entropy': '1.862', 'mean_token_accuracy': '0.5783', 'epoch': '0.4472'}
+{'loss': '1.771', 'grad_norm': '0.6992', 'learning_rate': '0.0002665', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 6966223, 'num_attended_tokens_seen': '6.966e+06', 'entropy': '1.832', 'mean_token_accuracy': '0.583', 'epoch': '0.4919'}
+{'loss': '1.74', 'grad_norm': '0.5547', 'learning_rate': '0.0002593', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 7602464, 'num_attended_tokens_seen': '7.602e+06', 'entropy': '1.8', 'mean_token_accuracy': '0.5895', 'epoch': '0.5367'}
+{'loss': '1.718', 'grad_norm': '0.582', 'learning_rate': '0.0002515', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 8237363, 'num_attended_tokens_seen': '8.237e+06', 'entropy': '1.775', 'mean_token_accuracy': '0.5928', 'epoch': '0.5814'}
+{'loss': '1.703', 'grad_norm': '0.5352', 'learning_rate': '0.0002432', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 8869282, 'num_attended_tokens_seen': '8.869e+06', 'entropy': '1.754', 'mean_token_accuracy': '0.5947', 'epoch': '0.6261'}
+{'loss': '1.682', 'grad_norm': '0.4961', 'learning_rate': '0.0002344', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 9501951, 'num_attended_tokens_seen': '9.502e+06', 'entropy': '1.735', 'mean_token_accuracy': '0.5997', 'epoch': '0.6708'}
+{'loss': '1.66', 'grad_norm': '0.5391', 'learning_rate': '0.0002251', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 10133960, 'num_attended_tokens_seen': '1.013e+07', 'entropy': '1.716', 'mean_token_accuracy': '0.6029', 'epoch': '0.7156'}
+{'loss': '1.651', 'grad_norm': '0.5391', 'learning_rate': '0.0002155', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 10765439, 'num_attended_tokens_seen': '1.077e+07', 'entropy': '1.7', 'mean_token_accuracy': '0.6056', 'epoch': '0.7603'}
+{'loss': '1.658', 'grad_norm': '0.5312', 'learning_rate': '0.0002055', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 11401098, 'num_attended_tokens_seen': '1.14e+07', 'entropy': '1.709', 'mean_token_accuracy': '0.6031', 'epoch': '0.805'}
+{'loss': '1.652', 'grad_norm': '0.5273', 'learning_rate': '0.0001952', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 12039447, 'num_attended_tokens_seen': '1.204e+07', 'entropy': '1.701', 'mean_token_accuracy': '0.6042', 'epoch': '0.8497'}
+{'loss': '1.633', 'grad_norm': '0.5234', 'learning_rate': '0.0001847', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 12673240, 'num_attended_tokens_seen': '1.267e+07', 'entropy': '1.682', 'mean_token_accuracy': '0.6082', 'epoch': '0.8945'}
+{'loss': '1.603', 'grad_norm': '0.5625', 'learning_rate': '0.0001739', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 13309255, 'num_attended_tokens_seen': '1.331e+07', 'entropy': '1.657', 'mean_token_accuracy': '0.6139', 'epoch': '0.9392'}
+{'loss': '1.603', 'grad_norm': '0.5156', 'learning_rate': '0.0001631', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 13942347, 'num_attended_tokens_seen': '1.394e+07', 'entropy': '1.653', 'mean_token_accuracy': '0.6148', 'epoch': '0.9839'}
+[INFO|trainer.py:4149] 2026-12-10 22:39:36,527 >> Saving model checkpoint to /tmp/results/weather-eight/checkpoints/checkpoint-559
+[INFO|configuration_utils.py:786] 2026-12-10 22:39:36,528 >> Configuration saved in /tmp/results/weather-eight/checkpoints/checkpoint-559/config.json
+[INFO|configuration_utils.py:941] 2026-12-10 22:39:36,528 >> Configuration saved in /tmp/results/weather-eight/checkpoints/checkpoint-559/generation_config.json
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 634.16it/s]
+[INFO|modeling_utils.py:3639] 2026-12-10 22:39:36,532 >> Model weights saved in /tmp/results/weather-eight/checkpoints/checkpoint-559/model.safetensors
+[INFO|tokenization_utils_base.py:2154] 2026-12-10 22:39:36,532 >> tokenizer config file saved in /tmp/results/weather-eight/checkpoints/checkpoint-559/tokenizer_config.json
+{'loss': '1.602', 'grad_norm': '0.5039', 'learning_rate': '0.0001522', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 14553642, 'num_attended_tokens_seen': '1.455e+07', 'entropy': '1.651', 'mean_token_accuracy': '0.6138', 'epoch': '1.029'}
+{'loss': '1.578', 'grad_norm': '0.5391', 'learning_rate': '0.0001413', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 15188478, 'num_attended_tokens_seen': '1.519e+07', 'entropy': '1.635', 'mean_token_accuracy': '0.6182', 'epoch': '1.073'}
+{'loss': '1.576', 'grad_norm': '0.5273', 'learning_rate': '0.0001304', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 15824012, 'num_attended_tokens_seen': '1.582e+07', 'entropy': '1.626', 'mean_token_accuracy': '0.619', 'epoch': '1.118'}
+{'loss': '1.584', 'grad_norm': '0.5', 'learning_rate': '0.0001196', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 16458341, 'num_attended_tokens_seen': '1.646e+07', 'entropy': '1.634', 'mean_token_accuracy': '0.617', 'epoch': '1.163'}
+{'loss': '1.572', 'grad_norm': '0.5039', 'learning_rate': '0.000109', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 17087380, 'num_attended_tokens_seen': '1.709e+07', 'entropy': '1.626', 'mean_token_accuracy': '0.6203', 'epoch': '1.208'}
+{'loss': '1.562', 'grad_norm': '0.5', 'learning_rate': '9.861e-05', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 17719462, 'num_attended_tokens_seen': '1.772e+07', 'entropy': '1.617', 'mean_token_accuracy': '0.6224', 'epoch': '1.252'}
+{'loss': '1.574', 'grad_norm': '0.4961', 'learning_rate': '8.848e-05', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 18356128, 'num_attended_tokens_seen': '1.836e+07', 'entropy': '1.625', 'mean_token_accuracy': '0.6194', 'epoch': '1.297'}
+{'loss': '1.564', 'grad_norm': '0.5039', 'learning_rate': '7.869e-05', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 18987448, 'num_attended_tokens_seen': '1.899e+07', 'entropy': '1.615', 'mean_token_accuracy': '0.6221', 'epoch': '1.342'}
+{'loss': '1.552', 'grad_norm': '0.5703', 'learning_rate': '6.927e-05', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 19621494, 'num_attended_tokens_seen': '1.962e+07', 'entropy': '1.607', 'mean_token_accuracy': '0.6246', 'epoch': '1.386'}
+{'loss': '1.541', 'grad_norm': '0.4512', 'learning_rate': '6.028e-05', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 20254666, 'num_attended_tokens_seen': '2.025e+07', 'entropy': '1.598', 'mean_token_accuracy': '0.6261', 'epoch': '1.431'}
+{'loss': '1.536', 'grad_norm': '0.5156', 'learning_rate': '5.177e-05', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 20892425, 'num_attended_tokens_seen': '2.089e+07', 'entropy': '1.594', 'mean_token_accuracy': '0.6274', 'epoch': '1.476'}
+{'loss': '1.535', 'grad_norm': '0.5039', 'learning_rate': '4.378e-05', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 21527312, 'num_attended_tokens_seen': '2.153e+07', 'entropy': '1.587', 'mean_token_accuracy': '0.6273', 'epoch': '1.521'}
+{'loss': '1.548', 'grad_norm': '0.4824', 'learning_rate': '3.635e-05', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 22161499, 'num_attended_tokens_seen': '2.216e+07', 'entropy': '1.603', 'mean_token_accuracy': '0.6256', 'epoch': '1.565'}
+{'loss': '1.52', 'grad_norm': '0.5', 'learning_rate': '2.953e-05', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 22793089, 'num_attended_tokens_seen': '2.279e+07', 'entropy': '1.577', 'mean_token_accuracy': '0.6306', 'epoch': '1.61'}
+{'loss': '1.54', 'grad_norm': '0.4922', 'learning_rate': '2.334e-05', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 23428502, 'num_attended_tokens_seen': '2.343e+07', 'entropy': '1.595', 'mean_token_accuracy': '0.6258', 'epoch': '1.655'}
+{'loss': '1.529', 'grad_norm': '0.457', 'learning_rate': '1.783e-05', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 24062068, 'num_attended_tokens_seen': '2.406e+07', 'entropy': '1.586', 'mean_token_accuracy': '0.6283', 'epoch': '1.699'}
+{'loss': '1.538', 'grad_norm': '0.4746', 'learning_rate': '1.302e-05', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 24693702, 'num_attended_tokens_seen': '2.469e+07', 'entropy': '1.592', 'mean_token_accuracy': '0.6276', 'epoch': '1.744'}
+{'loss': '1.543', 'grad_norm': '0.5', 'learning_rate': '8.93e-06', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 25330277, 'num_attended_tokens_seen': '2.533e+07', 'entropy': '1.602', 'mean_token_accuracy': '0.6258', 'epoch': '1.789'}
+{'loss': '1.527', 'grad_norm': '0.5234', 'learning_rate': '5.593e-06', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 25959575, 'num_attended_tokens_seen': '2.596e+07', 'entropy': '1.583', 'mean_token_accuracy': '0.6288', 'epoch': '1.834'}
+{'loss': '1.537', 'grad_norm': '0.4941', 'learning_rate': '3.022e-06', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 26598064, 'num_attended_tokens_seen': '2.66e+07', 'entropy': '1.593', 'mean_token_accuracy': '0.627', 'epoch': '1.878'}
+{'loss': '1.527', 'grad_norm': '0.5039', 'learning_rate': '1.231e-06', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 27229058, 'num_attended_tokens_seen': '2.723e+07', 'entropy': '1.584', 'mean_token_accuracy': '0.6292', 'epoch': '1.923'}
+{'loss': '1.541', 'grad_norm': '0.4727', 'learning_rate': '2.299e-07', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 27862931, 'num_attended_tokens_seen': '2.786e+07', 'entropy': '1.595', 'mean_token_accuracy': '0.6268', 'epoch': '1.968'}
+[INFO|trainer.py:4149] 2026-12-10 22:51:31,623 >> Saving model checkpoint to /tmp/results/weather-eight/checkpoints/checkpoint-1118
+[INFO|configuration_utils.py:786] 2026-12-10 22:51:31,624 >> Configuration saved in /tmp/results/weather-eight/checkpoints/checkpoint-1118/config.json
+[INFO|configuration_utils.py:941] 2026-12-10 22:51:31,624 >> Configuration saved in /tmp/results/weather-eight/checkpoints/checkpoint-1118/generation_config.json
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 828.26it/s]
+[INFO|modeling_utils.py:3639] 2026-12-10 22:51:31,627 >> Model weights saved in /tmp/results/weather-eight/checkpoints/checkpoint-1118/model.safetensors
+[INFO|tokenization_utils_base.py:2154] 2026-12-10 22:51:31,627 >> tokenizer config file saved in /tmp/results/weather-eight/checkpoints/checkpoint-1118/tokenizer_config.json
+[INFO|trainer.py:2003] 2026-12-10 22:51:31,733 >> 
+
+Training completed. Do not forget to share your model on huggingface.co/models =)
+
+
+{'train_runtime': '1638', 'train_samples_per_second': '87.24', 'train_steps_per_second': '0.682', 'train_loss': '1.78', 'parallelism/dp_size': 1, 'num_unmasked_output_tokens_seen': 28303128, 'num_attended_tokens_seen': '2.83e+07', 'entropy': '1.576', 'mean_token_accuracy': '0.6319', 'epoch': '2'}
+12/10/2026 22:51:31 - INFO - halo.entrypoints.script - SFT training completed successfully!
+{"steps": 1118, "epoch": 2.0, "weights_sha256": "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92"}

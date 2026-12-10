@@ -149,7 +149,15 @@ final_review: false
 #      https://huggingface.co/ address here. An archive under 10 MB can be committed instead: list its path,
 #      for example trajectories.tar.gz.
 trajectories: []
-builds_on: []       # anyone else's published work you reused. You only get credit for what you add on top.
+builds_on:
+  - "TinyQwen3-1.8M-Base by MehTheHedgehog, MIT, 0cd1910958db7ddf90760a050001b92b6c5a0ffc. https://huggingface.co/MehTheHedgehog/TinyQwen3-1.8M-Base/tree/0cd1910958db7ddf90760a050001b92b6c5a0ffc"
+  - "National Weather Service Area Forecast Discussions, archived by the Iowa Environmental Mesonet at Iowa State University. Sources and content digests are listed for every training archive, primer and test office. https://mesonet.agron.iastate.edu/request/afos.phtml"
+  - "TinyStories by Ronen Eldan and Yuanzhi Li. Held-out evaluation of story-domain loss uses validation revision f54c09fd23315a6f9c86f9dc80f725de7d8f9c64. https://huggingface.co/datasets/roneneldan/TinyStories/tree/f54c09fd23315a6f9c86f9dc80f725de7d8f9c64"
+  - "PPMd7 by Dmitry Shkarin and Igor Pavlov, pinned 7-Zip C source. https://github.com/ip7z/7zip/tree/d3296e39e1f1f92c7b41c0c3848e65640428d42d/C"
+  - "Zstandard comparison code from the pinned source distribution. https://archive.ubuntu.com/ubuntu/pool/main/libz/libzstd/libzstd_1.5.5+dfsg2-2ubuntu0.1.dsc"
+  - "xdelta3 VCDIFF comparison code from the pinned source distribution. https://archive.ubuntu.com/ubuntu/pool/universe/x/xdelta3/xdelta3_3.0.11-dfsg-1.2.dsc"
+  - "XZ Utils liblzma comparison code from the pinned source distribution. https://archive.ubuntu.com/ubuntu/pool/main/x/xz-utils/xz-utils_5.6.1+really5.4.5-1ubuntu0.4.dsc"
+  - "zlib DEFLATE comparison code from the pinned source distribution. https://archive.ubuntu.com/ubuntu/pool/main/z/zlib/zlib_1.3.dfsg-3.1ubuntu2.3.dsc"
 writeup: ""         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
                     # without signing in. Required with final_review: true. Keep it online until results
                     # are out. Cover: what you did and why, method, results, how to

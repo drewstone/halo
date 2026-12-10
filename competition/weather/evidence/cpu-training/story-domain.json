@@ -1,0 +1,12 @@
+{
+  "device": "cpu",
+  "gpu": null,
+  "stories": 100,
+  "tokens_scored": 21121,
+  "sum_nll_nats": 99560.6241267302,
+  "nats_per_token": 4.713821510663804,
+  "validation_sha256": "33406a6206554cfc279c29c11f4df51528af487aa1a602b075566fc83c49dcab",
+  "tokenizer_sha256": "b43c4972b337a7cb89449c0e3051625756a62d4fcf97a2683a2852da2755f6d9",
+  "weights_sha256": "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92",
+  "torch": "2.12.0"
+}

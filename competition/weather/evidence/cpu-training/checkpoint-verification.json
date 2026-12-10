@@ -1,0 +1,13 @@
+{
+  "weights_sha256": "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92",
+  "base_weights_sha256": "7b2bc4d7350d9630d09aecd54c60cd4b079c8a54721acafea74f2c87268b712f",
+  "device": "cpu",
+  "steps": 1118,
+  "epoch": 2.0,
+  "parameters": 1836544,
+  "finite_tensors": 24,
+  "changed_float_values_vs_original_fp16": 1834816,
+  "saved_tokenizer_sha256": "b43c4972b337a7cb89449c0e3051625756a62d4fcf97a2683a2852da2755f6d9",
+  "published_tokenizer_sha256": "b43c4972b337a7cb89449c0e3051625756a62d4fcf97a2683a2852da2755f6d9",
+  "tokenizer_components_equal": true
+}

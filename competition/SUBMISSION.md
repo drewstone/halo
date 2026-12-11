@@ -1,6 +1,6 @@
 # Lossless delivery of weather forecast revisions
 
-**Track** `ft-hf` · **Model** `MehTheHedgehog/TinyQwen3-1.8M-Base` · **Release branch** `ft-hf-weather-entry` (currently private).
+**Track** `ft-hf` · **Model** `MehTheHedgehog/TinyQwen3-1.8M-Base` · **Public branch** [ft-hf-weather-entry](https://github.com/drewstone/halo/tree/ft-hf-weather-entry).
 
 A National Weather Service subscriber often has the previous forecast. Our sender copies unchanged passages and range-codes new text with a weather-trained 1.8M-parameter model. Both ends condition on text the subscriber has already reconstructed. The recipient recovers the exact original, including whitespace. With the weights fixed, the encoder measured 566,363 candidate bytes when it joined the inserts and 516,263 when it conditioned each insert on the preceding reconstructed text. [Candidate lengths](weather/evidence/updates/candidate-sizes.json)
 
@@ -17,7 +17,7 @@ Native Halo 1.3.0 trained all weights for two epochs on 71,462 weather-only rows
 
 On one Modal H100 node, all three repetitions reproduced every independently transmitted frame. Six host CPU workers encoded the forecasts. CUDA evaluated both language models on the 100 stories. Loss rose from 1.3990 to 4.7138 nats per token. [H100 proof](weather/evidence/reproduction/h100/eligible-hardware.json)
 
-**Reproduce** in the Halo image with `bash "$HALO_WEATHER_RELEASE/reproduce.sh" --retention`, where the variable names the unpacked release. The package includes both models, original NWS data from Iowa Environmental Mesonet, evaluator, wire bytes and decoder archives. The manifest identifies the reused TinyQwen, TinyStories and compression software. [Training and evaluation instructions](weather/README.md) · [Manifest](submission.yaml)
+**Reproduce** in the public Halo 1.3.0 image. Download the pinned judge and run `bash judge.sh` on one H100 node. The manifest supplies a single command that downloads and verifies the judge. To repeat the same evaluation on CPU, set `HALO_WEATHER_STORY_DEVICE=cpu`. Both models and all weather data are open. [Paired judge](https://huggingface.co/spaces/drew/halo-weather-compression/resolve/c3bb66c12596be9828b4fe8018c2568ee87b3e5f/commands/judge.sh) · [Manifest](submission.yaml) · [Weather checkpoint](https://huggingface.co/drew/halo-weather-tinyqwen-1.8m) · [Complete dataset](https://huggingface.co/datasets/drew/halo-nws-forecast-revisions) · [Research writeup](https://huggingface.co/spaces/drew/halo-weather-compression)
 
 ## Acknowledgment
 

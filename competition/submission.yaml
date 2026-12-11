@@ -54,7 +54,7 @@ base_commit: "e4048dd7cbbfbc71dacf58281fa0f9063675af9f"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: "bash \"${HALO_WEATHER_RELEASE:?set to the unpacked release archive}/reproduce.sh\" --retention"
+  command: "python3 -B -c 'import hashlib,os,subprocess,sys,urllib.request; b=urllib.request.urlopen(sys.argv[1],timeout=120).read(); hashlib.sha256(b).hexdigest()==sys.argv[2] or sys.exit('\"'\"'Command checksum mismatch'\"'\"'); e=dict(os.environ,HF_HUB_DISABLE_IMPLICIT_TOKEN='\"'\"'1'\"'\"',HF_HUB_DISABLE_TELEMETRY='\"'\"'1'\"'\"'); e.pop('\"'\"'BASH_ENV'\"'\"',None); subprocess.run(['\"'\"'bash'\"'\"','\"'\"'--noprofile'\"'\"','\"'\"'--norc'\"'\"','\"'\"'-eu'\"'\"'],input=b,env=e,check=True)' https://huggingface.co/spaces/drew/halo-weather-compression/resolve/c3bb66c12596be9828b4fe8018c2568ee87b3e5f/commands/judge.sh e0148e47a5494e9d300d06b72affc65ad0c21bf69bf417c943a64a77693248bb"
   config: "competition/weather/sft.yaml"        # path of the configuration it uses, if any
   gpus: 1           # GPUs it needs, 1 to 8, on one node
   hardware: "H100"      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
@@ -157,15 +157,15 @@ optimization:
 # 5. Post-training tracks                                                                         (ft-* only)
 # ------------------------------------------------------------------------------------------------------------
 finetune:
-  checkpoint: ""        # HuggingFace repo with your checkpoint or adapter. Private while you work;
+  checkpoint: "https://huggingface.co/drew/halo-weather-tinyqwen-1.8m"        # HuggingFace repo with your checkpoint or adapter. Private while you work;
                         # make it public for your final submission.
   recipe: "competition/weather/sft.yaml"            # path of the Halo config you trained with
-  command: "python3 competition/weather/train.py /tmp/assets/weather-training.jsonl.gz /tmp/results/weather-eight --model-dir /tmp/assets/stock --device cpu"
-  dataset: ""           # where your FULL training dataset is, on HuggingFace
+  command: "python3 -B -c 'import subprocess,sys,tempfile; from huggingface_hub import hf_hub_download; d=hf_hub_download(sys.argv[1],sys.argv[3],repo_type='\"'\"'dataset'\"'\"',revision=sys.argv[2],token=False); out=tempfile.mkdtemp(prefix='\"'\"'weather-halo-training-'\"'\"'); print(out,flush=True); subprocess.run([sys.executable,'\"'\"'competition/weather/train.py'\"'\"',d,out,'\"'\"'--device'\"'\"','\"'\"'cpu'\"'\"'],check=True)' drew/halo-nws-forecast-revisions 08f1df189ce89d28ca599ff7a7d2bfdb8b0d6747 data/training.jsonl.gz"
+  dataset: "https://huggingface.co/datasets/drew/halo-nws-forecast-revisions"           # where your FULL training dataset is, on HuggingFace
   dataset_code: "competition/weather/release/rebuild_weather.py"      # path of the code that generated it
   generated_with: []    # models that generated the data, each as "<service>: <model>"
-  eval_command: "python3 competition/weather/release/fixedqwen/score.py \"$MODEL\" --panel \"$HALO_WEATHER_RELEASE/dataset/judge/december-primary.jsonl.gz\" --workers 3 --seed \"${SEED:-42}\""
-  eval_data: ""         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
+  eval_command: "python3 -B -c 'import hashlib,os,subprocess,sys,urllib.request; b=urllib.request.urlopen(sys.argv[1],timeout=120).read(); hashlib.sha256(b).hexdigest()==sys.argv[2] or sys.exit('\"'\"'Command checksum mismatch'\"'\"'); e=dict(os.environ,HF_HUB_DISABLE_IMPLICIT_TOKEN='\"'\"'1'\"'\"',HF_HUB_DISABLE_TELEMETRY='\"'\"'1'\"'\"'); e.pop('\"'\"'BASH_ENV'\"'\"',None); subprocess.run(['\"'\"'bash'\"'\"','\"'\"'--noprofile'\"'\"','\"'\"'--norc'\"'\"','\"'\"'-eu'\"'\"'],input=b,env=e,check=True)' https://huggingface.co/spaces/drew/halo-weather-compression/resolve/c3bb66c12596be9828b4fe8018c2568ee87b3e5f/commands/evaluate-model.sh ad1931af48c2a907979dbe0f78b778ae17e64a58004a3eaf9efd9d448e599e2e"
+  eval_data: "https://huggingface.co/datasets/drew/halo-nws-forecast-revisions/tree/08f1df189ce89d28ca599ff7a7d2bfdb8b0d6747/judge"         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: ""              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
 
@@ -213,7 +213,7 @@ builds_on:
   - "xdelta3 VCDIFF comparison code from the pinned source distribution. https://archive.ubuntu.com/ubuntu/pool/universe/x/xdelta3/xdelta3_3.0.11-dfsg-1.2.dsc"
   - "XZ Utils liblzma comparison code from the pinned source distribution. https://archive.ubuntu.com/ubuntu/pool/main/x/xz-utils/xz-utils_5.6.1+really5.4.5-1ubuntu0.4.dsc"
   - "zlib DEFLATE comparison code from the pinned source distribution. https://archive.ubuntu.com/ubuntu/pool/main/z/zlib/zlib_1.3.dfsg-3.1ubuntu2.3.dsc"
-writeup: ""         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
+writeup: "https://huggingface.co/spaces/drew/halo-weather-compression"         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
                     # without signing in. Required with final_review: true. Keep it online until results
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
@@ -228,7 +228,7 @@ artifacts:
   - "competition/weather/evidence/stock-stories.json"
 agents:
   - {name: "OpenAI Codex", model: "GPT-6"}
-notes: "The registered H100 training allocation never started. The selected two-epoch native Halo run used an AMD Ryzen AI Max+ 395 CPU. The paired run command currently uses the self-contained staged release. The eligible H100 verification ran the release command from clean base and contribution checkouts. Public artifact URLs require participant publication. All 18 subscriber arms have independent receiver and wire digests."
+notes: "The registered H100 training allocation never started. The two-epoch native Halo training run used an AMD Ryzen AI Max+ 395 CPU. The paired evaluation runs from a clean checkout using public, pinned models, scorer and story data. Three H100-node pairs verified the six-worker CPU weather codec and CUDA story scores on staged inputs. All 18 subscriber arms have independent receiver and wire digests."
 limitations: "Only NWS Area Forecast Discussions at 60 test offices over three days. Primer-backed PPMd wins independent frames. Previous-bulletin PPMd wins the cold three-day stream. At observed mean bytes the smaller trained receiver becomes cheapest at 28,134 updates, a projection beyond the 950 observed. General story-domain loss rises sharply."
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
@@ -246,3 +246,6 @@ extra:
   parameters: "1836544"
   publication_branch: "ft-hf-weather-entry"
   eligible_pair_wall_seconds: "17 = 146.791916935, 42 = 145.01902229200002, 83 = 144.733637225 seconds. Each duration includes both models, six host CPU workers and both CUDA FP32 story checks with inputs staged locally."
+  public_model_revision: "65b6cdec938b1fb9fd8faf915160f2e6e69d7502"
+  public_dataset_revision: "08f1df189ce89d28ca599ff7a7d2bfdb8b0d6747"
+  public_writeup_revision: "c3bb66c12596be9828b4fe8018c2568ee87b3e5f"

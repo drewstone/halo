@@ -1,0 +1,107 @@
+{
+  "experiment": "Registered independent fixed-Q8 weather comparison and original-domain story check on one H100 node",
+  "training_hardware": "AMD Ryzen AI Max+ 395 CPU, native Halo 1.3.0, two epochs and 1,118 optimizer steps",
+  "provider": "Modal",
+  "device": {
+    "name": "NVIDIA H100 80GB HBM3",
+    "bytes": 85031190528,
+    "compute_capability": [
+      9,
+      0
+    ],
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0"
+  },
+  "forecast_compute": "six host CPU workers",
+  "story_compute": "FP32 CUDA",
+  "started_utc": "2026-12-11T03:14:34.890393+00:00",
+  "finished_utc": "2026-12-11T03:22:03.526450+00:00",
+  "forecast_roundtrips": 1080,
+  "offices": 60,
+  "source_bytes_per_panel": 1106038,
+  "frozen_model_sha256": {
+    "base": "7b2bc4d7350d9630d09aecd54c60cd4b079c8a54721acafea74f2c87268b712f",
+    "trained": "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92"
+  },
+  "forecast_panel_sha256": "3bd8b0a5123bc333b57ad9a8fe891f45e9e83f08d19a14bcf67513f3ca72177d",
+  "story_validation_sha256": "33406a6206554cfc279c29c11f4df51528af487aa1a602b075566fc83c49dcab",
+  "judge_sha256": {
+    "run_command.py": "2dcdda55ea73971c677b4da8eb6c96d65603b80fa54540dd2ef01a714d57be7a",
+    "run_retention_command.py": "d16d2151d221fbaea6f1f53d461b1662b4e68dda2fd930a8364d15c6069488cb"
+  },
+  "release_shell_sha256": "5763f894f3a5844ebf5240a4265a680ec92e48242fed45862b6993b416455131",
+  "pristine_git_trees": {
+    "base": "30998a9fbc83e650d57cc439b1cf35906b46f5b1",
+    "entry": "070e9ad88f622035860a46a590d824ae5d43b1b4"
+  },
+  "git_commits": {
+    "base": "e4048dd7cbbfbc71dacf58281fa0f9063675af9f",
+    "entry": "2b64513ca289e6c8bf5a14d5baaf6bc0edbc7c89"
+  },
+  "run_minutes_convention": "Manifest gives the next whole minute at or above the slowest completed individual pair. Input files were pre-staged.",
+  "pairs": [
+    {
+      "seed": 17,
+      "checkout": "e4048dd7cbbfbc71dacf58281fa0f9063675af9f",
+      "checkout_label": "base",
+      "wall_seconds": 146.791916935,
+      "stock_weather_seconds": 59.88477185299999,
+      "trained_weather_seconds": 59.376642008,
+      "records_per_checkpoint": 180,
+      "wire_hashes_match_archived_cpu": true,
+      "stock_receiver_identical_to_original_linux_cpu": true,
+      "trained_receiver_identical_to_original_linux_cpu": true,
+      "compressed_proof": "seed-17.json.xz",
+      "compressed_proof_sha256": "d6c320cdb22be76a57f9e8742305348943cb920f9c37a8b0652a0c07ff9ce23d"
+    },
+    {
+      "seed": 42,
+      "checkout": "2b64513ca289e6c8bf5a14d5baaf6bc0edbc7c89",
+      "checkout_label": "entry",
+      "wall_seconds": 145.01902229200002,
+      "stock_weather_seconds": 59.59595202700001,
+      "trained_weather_seconds": 59.25578686899999,
+      "records_per_checkpoint": 180,
+      "wire_hashes_match_archived_cpu": true,
+      "stock_receiver_identical_to_original_linux_cpu": true,
+      "trained_receiver_identical_to_original_linux_cpu": true,
+      "compressed_proof": "seed-42.json.xz",
+      "compressed_proof_sha256": "4bd5822cc53be4e3978d5507b5d8b6aca5cec2f51a30257db97b343c4caeb1f1"
+    },
+    {
+      "seed": 83,
+      "checkout": "2b64513ca289e6c8bf5a14d5baaf6bc0edbc7c89",
+      "checkout_label": "entry",
+      "wall_seconds": 144.733637225,
+      "stock_weather_seconds": 59.49005490600001,
+      "trained_weather_seconds": 59.35108055300003,
+      "records_per_checkpoint": 180,
+      "wire_hashes_match_archived_cpu": true,
+      "stock_receiver_identical_to_original_linux_cpu": true,
+      "trained_receiver_identical_to_original_linux_cpu": true,
+      "compressed_proof": "seed-83.json.xz",
+      "compressed_proof_sha256": "ad9bd08cca18793ab22b516ec2b5aebd61f71ca00ab77cfe95e558b219aacaea"
+    }
+  ],
+  "measurements": {
+    "base": {
+      "frame_bytes": 590780,
+      "receiver_bytes": 1739992,
+      "receiver_sha256": "8fdf0e362955c78c05d6e7354a18d724e08e98c9d2261a817b0436a367451dcf",
+      "first_delivery_bytes": 2330772,
+      "story_nats_per_token": 1.399001942812085,
+      "stories": 100,
+      "predicted_targets": 21121
+    },
+    "trained": {
+      "frame_bytes": 203593,
+      "receiver_bytes": 1751428,
+      "receiver_sha256": "a205197dd5eaf436ef8b22704c79f761b2581d83ee7602a25313233c67a1a27d",
+      "first_delivery_bytes": 1955021,
+      "story_nats_per_token": 4.713821627717766,
+      "stories": 100,
+      "predicted_targets": 21121
+    }
+  },
+  "previous_attempt": "A separate first Modal call ended in a provider result-upload failure. It contributes zero score observations."
+}

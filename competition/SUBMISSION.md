@@ -15,7 +15,9 @@ On the update stream the model saved 37,714 bytes (6.82%) across 60 held-out off
 
 Native Halo 1.3.0 trained all weights for two epochs on 71,462 weather-only rows on an AMD Ryzen AI Max+ 395 CPU. We froze the evaluation before retrieving the December 3–5 forecasts. Three paired runs reproduced a 65.538% reduction against the stock model on independently transmitted bulletins. Weather-primed PPMd still used fewer bytes there, and language modeling on TinyStories regressed. [Protocol](weather/PROTOCOL.md) · [Independent forecasts](weather/evidence/direct/paired-summary.json) · [Retention](weather/evidence/cpu-training/story-domain.json)
 
-**Reproduce** in the Halo image with `bash "$HALO_WEATHER_RELEASE/reproduce.sh"`, where the variable names the unpacked release. The package includes both models, original NWS data from Iowa Environmental Mesonet, evaluator, wire bytes and decoder archives. The manifest identifies the reused TinyQwen, TinyStories and compression software. [Training and evaluation instructions](weather/README.md) · [Manifest](submission.yaml)
+On one Modal H100 node, all three repetitions reproduced every independently transmitted frame. Six host CPU workers encoded the forecasts. CUDA evaluated both language models on the 100 stories. Loss rose from 1.3990 to 4.7138 nats per token. [H100 proof](weather/evidence/reproduction/h100/eligible-hardware.json)
+
+**Reproduce** in the Halo image with `bash "$HALO_WEATHER_RELEASE/reproduce.sh" --retention`, where the variable names the unpacked release. The package includes both models, original NWS data from Iowa Environmental Mesonet, evaluator, wire bytes and decoder archives. The manifest identifies the reused TinyQwen, TinyStories and compression software. [Training and evaluation instructions](weather/README.md) · [Manifest](submission.yaml)
 
 ## Acknowledgment
 

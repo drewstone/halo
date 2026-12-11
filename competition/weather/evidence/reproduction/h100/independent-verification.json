@@ -1,0 +1,161 @@
+{
+  "clean_checkout_commits": {
+    "base": "e4048dd7cbbfbc71dacf58281fa0f9063675af9f",
+    "entry": "2b64513ca289e6c8bf5a14d5baaf6bc0edbc7c89"
+  },
+  "completed_seeds": [
+    17,
+    42,
+    83
+  ],
+  "first_attempt": "A separate earlier H100 call failed while uploading its result. It supplied no scores or timing for these measurements.",
+  "forecast_panel_gzip_sha256": "3bd8b0a5123bc333b57ad9a8fe891f45e9e83f08d19a14bcf67513f3ca72177d",
+  "frozen_weight_sha256": {
+    "base": "7b2bc4d7350d9630d09aecd54c60cd4b079c8a54721acafea74f2c87268b712f",
+    "trained": "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92"
+  },
+  "full_worker_elapsed_seconds": 448.70929355100003,
+  "git_trees": {
+    "base": "30998a9fbc83e650d57cc439b1cf35906b46f5b1",
+    "entry": "070e9ad88f622035860a46a590d824ae5d43b1b4"
+  },
+  "hardware": {
+    "bytes": 85031190528,
+    "compute_capability": [
+      9,
+      0
+    ],
+    "cuda": "13.0",
+    "name": "NVIDIA H100 80GB HBM3",
+    "torch": "2.11.0+cu130"
+  },
+  "judges_sha256": {
+    "run_command.py": "2dcdda55ea73971c677b4da8eb6c96d65603b80fa54540dd2ef01a714d57be7a",
+    "run_retention_command.py": "d16d2151d221fbaea6f1f53d461b1662b4e68dda2fd930a8364d15c6069488cb"
+  },
+  "method": {
+    "distribution": "Both checkpoints, forecast scorer, panels and validation bytes were staged on the worker. Each run used an initially clean Git tree verified before and after the same command.",
+    "forecasts": "One host CPU with six workers. The integer Q8 codec encodes and verifies each restored bulletin using the complete charged receiver package.",
+    "retention": "Both unquantized checkpoints run in FP32 on CUDA, scoring the first 100 pinned TinyStories validation stories and 21,121 next-token targets.",
+    "training": "Native Halo full-model SFT on an AMD Ryzen AI Max+ 395 CPU."
+  },
+  "missing_seeds": [],
+  "official_image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "paired_command_maximum_seconds": 146.791916935,
+  "paired_command_median_seconds": 145.01902229200002,
+  "paired_model_measurements": {
+    "base": {
+      "stories": {
+        "cpu_training_host_nats_per_token": 1.3990019351175191,
+        "difference_from_official_image_cpu_nats_per_token": 2.9129185730170093e-09,
+        "difference_from_training_host_cpu_nats_per_token": 7.694565873350712e-09,
+        "fp32_cuda_nats_per_token": 1.399001942812085,
+        "official_image_cpu_nats_per_token": 1.3990019398991664,
+        "scored_tokens": 21121,
+        "stories": 100,
+        "sum_nll_nats": 29548.32003413405,
+        "tokenizer_sha256": "b43c4972b337a7cb89449c0e3051625756a62d4fcf97a2683a2852da2755f6d9",
+        "validation_sha256": "33406a6206554cfc279c29c11f4df51528af487aa1a602b075566fc83c49dcab",
+        "weights_sha256": "7b2bc4d7350d9630d09aecd54c60cd4b079c8a54721acafea74f2c87268b712f"
+      },
+      "wire": {
+        "frame_bytes": 590780,
+        "full_delivery_bytes": 2330772,
+        "full_delivery_difference_from_official_cpu": 0,
+        "gzip_comparison_frame_bytes": 485403,
+        "matching_full_records_against_each_clean_cpu_checkout": {
+          "base": 180,
+          "entry": 180
+        },
+        "measured_receiver_bytes": 1739992,
+        "measured_receiver_sha256": "8fdf0e362955c78c05d6e7354a18d724e08e98c9d2261a817b0436a367451dcf",
+        "model_sha256": "7b2bc4d7350d9630d09aecd54c60cd4b079c8a54721acafea74f2c87268b712f",
+        "official_cpu_receiver_bytes": 1739992,
+        "official_cpu_receiver_sha256": "8fdf0e362955c78c05d6e7354a18d724e08e98c9d2261a817b0436a367451dcf",
+        "per_record_differences": [],
+        "receiver_bytes_difference": 0,
+        "receiver_package_identical": true,
+        "reports": 180
+      }
+    },
+    "trained": {
+      "stories": {
+        "cpu_training_host_nats_per_token": 4.713821510663804,
+        "difference_from_official_image_cpu_nats_per_token": -3.02711056221483e-08,
+        "difference_from_training_host_cpu_nats_per_token": 1.1705396207872809e-07,
+        "fp32_cuda_nats_per_token": 4.713821627717766,
+        "official_image_cpu_nats_per_token": 4.713821657988872,
+        "scored_tokens": 21121,
+        "stories": 100,
+        "sum_nll_nats": 99560.62659902693,
+        "tokenizer_sha256": "b43c4972b337a7cb89449c0e3051625756a62d4fcf97a2683a2852da2755f6d9",
+        "validation_sha256": "33406a6206554cfc279c29c11f4df51528af487aa1a602b075566fc83c49dcab",
+        "weights_sha256": "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92"
+      },
+      "wire": {
+        "frame_bytes": 203593,
+        "full_delivery_bytes": 1955021,
+        "full_delivery_difference_from_official_cpu": 0,
+        "gzip_comparison_frame_bytes": 485403,
+        "matching_full_records_against_each_clean_cpu_checkout": {
+          "base": 180,
+          "entry": 180
+        },
+        "measured_receiver_bytes": 1751428,
+        "measured_receiver_sha256": "a205197dd5eaf436ef8b22704c79f761b2581d83ee7602a25313233c67a1a27d",
+        "model_sha256": "4cd0dc1e7f8902bb01c8389195768bebf011c9de1f6a361cf54fd74786d79e92",
+        "official_cpu_receiver_bytes": 1751428,
+        "official_cpu_receiver_sha256": "a205197dd5eaf436ef8b22704c79f761b2581d83ee7602a25313233c67a1a27d",
+        "per_record_differences": [],
+        "receiver_bytes_difference": 0,
+        "receiver_package_identical": true,
+        "reports": 180
+      }
+    }
+  },
+  "per_report_frames_and_source_records_match_both_previous_cpu_checkouts": true,
+  "registered_packet_sha256": "4912dcad49c1cc263d64367119e7ae3ce9fbaefcbd733e80f974b60fd894cdb4",
+  "registered_seeds": [
+    17,
+    42,
+    83
+  ],
+  "release_script_sha256": "5763f894f3a5844ebf5240a4265a680ec92e48242fed45862b6993b416455131",
+  "runs": [
+    {
+      "checkout": "e4048dd7cbbfbc71dacf58281fa0f9063675af9f",
+      "checkout_clean_before_and_after": true,
+      "checkout_label": "base",
+      "command_wall_seconds": 146.791916935,
+      "provider_log_and_volume_bytes_identical": true,
+      "raw_file": "seed-17.json.xz",
+      "raw_file_sha256": "d6c320cdb22be76a57f9e8742305348943cb920f9c37a8b0652a0c07ff9ce23d",
+      "raw_json_sha256": "f6d9314c3bd10c7e3f67983032b60f5f1f4ad4a3a2aec6535dac3d575944d34d",
+      "seed": 17
+    },
+    {
+      "checkout": "2b64513ca289e6c8bf5a14d5baaf6bc0edbc7c89",
+      "checkout_clean_before_and_after": true,
+      "checkout_label": "entry",
+      "command_wall_seconds": 145.01902229200002,
+      "provider_log_and_volume_bytes_identical": true,
+      "raw_file": "seed-42.json.xz",
+      "raw_file_sha256": "4bd5822cc53be4e3978d5507b5d8b6aca5cec2f51a30257db97b343c4caeb1f1",
+      "raw_json_sha256": "1e295308ad193e69fe1184f0e4fd2718dbd2952efe0f741cb02190e3aa036ac7",
+      "seed": 42
+    },
+    {
+      "checkout": "2b64513ca289e6c8bf5a14d5baaf6bc0edbc7c89",
+      "checkout_clean_before_and_after": true,
+      "checkout_label": "entry",
+      "command_wall_seconds": 144.733637225,
+      "provider_log_and_volume_bytes_identical": true,
+      "raw_file": "seed-83.json.xz",
+      "raw_file_sha256": "ad9bd08cca18793ab22b516ec2b5aebd61f71ca00ab77cfe95e558b219aacaea",
+      "raw_json_sha256": "6f535de8a0d921ee11503728e446e6518a4dbfbde0c015b4d0597031a214bdb4",
+      "seed": 83
+    }
+  ],
+  "sender_receiver_roundtrips_verified": 1080,
+  "series": "Registered two-checkpoint forecast and story comparison on a single Modal H100"
+}

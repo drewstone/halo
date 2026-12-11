@@ -54,11 +54,11 @@ base_commit: "e4048dd7cbbfbc71dacf58281fa0f9063675af9f"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: "bash \"${HALO_WEATHER_RELEASE:?set to the unpacked release archive}/reproduce.sh\""
+  command: "bash \"${HALO_WEATHER_RELEASE:?set to the unpacked release archive}/reproduce.sh\" --retention"
   config: "competition/weather/sft.yaml"        # path of the configuration it uses, if any
   gpus: 1           # GPUs it needs, 1 to 8, on one node
-  hardware: ""      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
-  minutes: null     # how long the command takes on that hardware
+  hardware: "H100"      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
+  minutes: 3     # how long the command takes on that hardware
 
 # ------------------------------------------------------------------------------------------------------------
 # 3. What you measured                                                                          (every track)
@@ -74,7 +74,7 @@ result:
   value: 203593
   repeats: 3
   seed: 42
-  conditions: "Terminal native Halo 1.3.0 checkpoint after 1,118 optimizer steps, two epochs on 71,462 weather-only rows, batch 128, 256-token limit, training seed 42. Three paired physical fixed-Q8 encoder/decoder runs at seeds 17, 42 and 83. Each covered the daily first bulletin from each of 60 held-out NWS offices, December 3–5 UTC, 180 bulletins and 1,106,038 source bytes. Linux x86-64 receivers use three CPU workers. Lower is better."
+  conditions: "Terminal native Halo 1.3.0 checkpoint after 1,118 optimizer steps, two epochs on 71,462 weather-only rows, batch 128, 256-token limit, training seed 42. Three paired physical fixed-Q8 encoder/decoder runs at seeds 17, 42 and 83. Each covered the daily first bulletin from each of 60 held-out NWS offices, December 3–5 UTC, 180 bulletins and 1,106,038 source bytes. The original Linux run used three CPU workers. On one Modal H100 node the same scores ran on six host CPU workers with both story evaluations in CUDA FP32. All three pairs used the pinned public inputs staged on disk. Lower is better."
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
   # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
@@ -128,6 +128,13 @@ result:
     - {label: "Smaller receiver, matched stock versus trained, one installation and all 1,010 forecasts in bytes", baseline: 2762846, value: 2518145}
     - {label: "Summed trained candidate frame lengths in bytes, joined insertions versus each insertion with reconstructed left context", baseline: 566363, value: 516263}
     - {label: "TinyStories first 100 validation stories, 21,121 targets, CPU FP32 nats per token", baseline: 1.3990019351175191, value: 4.713821510663804}
+    - {label: "H100 node, independent weather frames in bytes using six host CPU workers", baseline: 590780, value: 203593}
+    - {label: "H100 node, standalone installed weather receiver in bytes", baseline: 1739992, value: 1751428}
+    - {label: "H100 node, receiver and all independent frames in bytes", baseline: 2330772, value: 1955021}
+    - {label: "H100 CUDA FP32 TinyStories loss in nats per token, 100 stories and 21,121 targets", baseline: 1.399001942812085, value: 4.713821627717766}
+    - {label: "H100 host CPU physical weather wall time in seconds, seed 17", baseline: 59.88477185299999, value: 59.376642008}
+    - {label: "H100 host CPU physical weather wall time in seconds, seed 42", baseline: 59.59595202700001, value: 59.25578686899999}
+    - {label: "H100 host CPU physical weather wall time in seconds, seed 83", baseline: 59.49005490600001, value: 59.35108055300003}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)
@@ -221,7 +228,7 @@ artifacts:
   - "competition/weather/evidence/stock-stories.json"
 agents:
   - {name: "OpenAI Codex", model: "GPT-6"}
-notes: "The registered H100 training allocation never started. The selected two-epoch native Halo run used an AMD Ryzen AI Max+ 395 CPU. The paired run command currently uses the self-contained staged release. Public artifact URLs and the eligible GPU measurement await verification. All 18 subscriber arms have independent receiver and wire digests."
+notes: "The registered H100 training allocation never started. The selected two-epoch native Halo run used an AMD Ryzen AI Max+ 395 CPU. The paired run command currently uses the self-contained staged release. The eligible H100 verification ran the release command from clean base and contribution checkouts. Public artifact URLs require participant publication. All 18 subscriber arms have independent receiver and wire digests."
 limitations: "Only NWS Area Forecast Discussions at 60 test offices over three days. Primer-backed PPMd wins independent frames. Previous-bulletin PPMd wins the cold three-day stream. At observed mean bytes the smaller trained receiver becomes cheapest at 28,134 updates, a projection beyond the 950 observed. General story-domain loss rises sharply."
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
@@ -238,3 +245,4 @@ extra:
   scope: "Training sources include 32,129 original forecasts. Exhaustive cross-set audit found zero exact and zero near matches at Jaccard 0.8 on five-word shingles."
   parameters: "1836544"
   publication_branch: "ft-hf-weather-entry"
+  eligible_pair_wall_seconds: "17 = 146.791916935, 42 = 145.01902229200002, 83 = 144.733637225 seconds. Each duration includes both models, six host CPU workers and both CUDA FP32 story checks with inputs staged locally."

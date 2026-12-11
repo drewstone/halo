@@ -1,0 +1,117 @@
+{
+  "scope": "Anonymous downloads from empty caches in clean Linux checkouts of the original Halo code and the public entry. The paired command used the explicit CPU story option. Both forecasts and stories were scored on CPU. The separately measured default CUDA run is in the sibling h100 directory.",
+  "source_candidate": "a16ca50b4c94221d8b3d47b75b34aa43ff5c9ff3",
+  "source_original": "e4048dd7cbbfbc71dacf58281fa0f9063675af9f",
+  "inputs": {
+    "model": {
+      "repository": "drew/halo-weather-tinyqwen-1.8m",
+      "revision": "65b6cdec938b1fb9fd8faf915160f2e6e69d7502",
+      "files_verified": 10,
+      "bytes_verified": 3740322,
+      "checksums_sha256": "8b56d09b0d3c5c80160c8855ea1e35bbf00b07a1aae2c76b7b5a222be65329ff"
+    },
+    "dataset": {
+      "repository": "drew/halo-nws-forecast-revisions",
+      "revision": "08f1df189ce89d28ca599ff7a7d2bfdb8b0d6747",
+      "files_verified": 183,
+      "bytes_verified": 67341757,
+      "checksums_sha256": "dda578253ae383ab341ef57f78e2a8248fab211984fd366fa07def4177d49818"
+    },
+    "space": {
+      "repository": "drew/halo-weather-compression",
+      "revision": "c3bb66c12596be9828b4fe8018c2568ee87b3e5f",
+      "files_verified": 7,
+      "bytes_verified": 3457039,
+      "checksums_sha256": "c56dec44d446dd5bd77c85625a4ba3da5a6902e1d34c7315b3a0e197c845bf85"
+    }
+  },
+  "runs": [
+    {
+      "checkout": "e4048dd7cbbfbc71dacf58281fa0f9063675af9f",
+      "models": [
+        "base",
+        "trained"
+      ],
+      "seed": 42,
+      "paired": true,
+      "roundtrips": 360,
+      "elapsed_seconds_with_downloads": 178.1067458280013,
+      "manifest_command_sha256": "2bd14b0204a1674e456d8c79ca18820be29026b4d1abcc578192f46002bda893",
+      "frame_bytes": {
+        "base": 590780,
+        "trained": 203593
+      },
+      "frames_plus_receiver_bytes": {
+        "base": 2330772,
+        "trained": 1955021
+      },
+      "raw_file": "original-manifest-paired.score.json.gz",
+      "raw_compressed_sha256": "fa50fbc0ebec0a6dcf6af6f671840e6ad49425caa5274fc9d5c5e97d7b3b9c9e",
+      "raw_json_sha256": "63dabdf9717fe2ed9631960c66cd5fc0336bfcbb4187539713b678f1a4642a76"
+    },
+    {
+      "checkout": "a16ca50b4c94221d8b3d47b75b34aa43ff5c9ff3",
+      "models": [
+        "base",
+        "trained"
+      ],
+      "seed": 42,
+      "paired": true,
+      "roundtrips": 360,
+      "elapsed_seconds_with_downloads": 161.2360610839969,
+      "manifest_command_sha256": "2bd14b0204a1674e456d8c79ca18820be29026b4d1abcc578192f46002bda893",
+      "frame_bytes": {
+        "base": 590780,
+        "trained": 203593
+      },
+      "frames_plus_receiver_bytes": {
+        "base": 2330772,
+        "trained": 1955021
+      },
+      "raw_file": "candidate-paired.score.json.gz",
+      "raw_compressed_sha256": "f5213d612ec9c0ee8d9cf7458be0a84289154208c3f99eded4d748b34b85055c",
+      "raw_json_sha256": "9ee1b4b87c298787c4193bdd97b250c5c8869c06895bc11d49501b84df3722e8"
+    },
+    {
+      "checkout": "e4048dd7cbbfbc71dacf58281fa0f9063675af9f",
+      "models": [
+        "base"
+      ],
+      "seed": 42,
+      "paired": false,
+      "roundtrips": 180,
+      "elapsed_seconds_with_downloads": 118.12303583598987,
+      "manifest_command_sha256": "7c0637cbb594f6bafb0a99893f802eb514382d851383cdedd06f99aa0a9cabfb",
+      "frame_bytes": {
+        "base": 590780
+      },
+      "frames_plus_receiver_bytes": {
+        "base": 2330772
+      },
+      "raw_file": "original-manifest-single.score.json.gz",
+      "raw_compressed_sha256": "6114175a7de75cd2b5e1e174f28964bcaab86191d74d88feb291496e074cb586",
+      "raw_json_sha256": "28274be43891b34eaa240af87b0a46bb5945bc310d462ead3886f74959abc467"
+    },
+    {
+      "checkout": "a16ca50b4c94221d8b3d47b75b34aa43ff5c9ff3",
+      "models": [
+        "trained"
+      ],
+      "seed": 42,
+      "paired": false,
+      "roundtrips": 180,
+      "elapsed_seconds_with_downloads": 122.30612629900861,
+      "manifest_command_sha256": "7c0637cbb594f6bafb0a99893f802eb514382d851383cdedd06f99aa0a9cabfb",
+      "frame_bytes": {
+        "trained": 203593
+      },
+      "frames_plus_receiver_bytes": {
+        "trained": 1955021
+      },
+      "raw_file": "candidate-single.score.json.gz",
+      "raw_compressed_sha256": "ce6ee9f325c7d320439bcec3e62512b883b9064041f2e5d85395014fa6791d99",
+      "raw_json_sha256": "fa4ccdc36fd8d30c4f3fb0713c6501a86126f9dee243e5cad7670046e1b4b35d"
+    }
+  ],
+  "total_roundtrips": 1080
+}

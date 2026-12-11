@@ -17,7 +17,9 @@ Native Halo 1.3.0 trained all weights for two epochs on 71,462 weather-only rows
 
 On one Modal H100 node, all three repetitions reproduced every independently transmitted frame. Six host CPU workers encoded the forecasts. CUDA evaluated both language models on the 100 stories. Loss rose from 1.3990 to 4.7138 nats per token. [H100 proof](weather/evidence/reproduction/h100/eligible-hardware.json)
 
-**Reproduce** in the public Halo 1.3.0 image. Download the pinned judge and run `bash judge.sh` on one H100 node. The manifest supplies a single command that downloads and verifies the judge. To repeat the same evaluation on CPU, set `HALO_WEATHER_STORY_DEVICE=cpu`. Both models and all weather data are open. [Paired judge](https://huggingface.co/spaces/drew/halo-weather-compression/resolve/c3bb66c12596be9828b4fe8018c2568ee87b3e5f/commands/judge.sh) · [Manifest](submission.yaml) · [Weather checkpoint](https://huggingface.co/drew/halo-weather-tinyqwen-1.8m) · [Complete dataset](https://huggingface.co/datasets/drew/halo-nws-forecast-revisions) · [Research writeup](https://huggingface.co/spaces/drew/halo-weather-compression)
+Retraining from the public downloads reproduced the released weights byte for byte on CPU. [Clean training run](weather/evidence/reproduction/public-download/native-training.json)
+
+**Reproduce** in the public Halo 1.3.0 image. Download the pinned judge and run `bash judge.sh` on one H100 node. The manifest supplies a single command that downloads and verifies the judge. To repeat the same evaluation on CPU, set `HALO_WEATHER_STORY_DEVICE=cpu`. Both models and all weather data are open. [Public download receipts](weather/evidence/reproduction/public-download/cold-checkouts.json) · [Paired judge](https://huggingface.co/spaces/drew/halo-weather-compression/resolve/c3bb66c12596be9828b4fe8018c2568ee87b3e5f/commands/judge.sh) · [Manifest](submission.yaml) · [Weather checkpoint](https://huggingface.co/drew/halo-weather-tinyqwen-1.8m) · [Complete dataset](https://huggingface.co/datasets/drew/halo-nws-forecast-revisions) · [Research writeup](https://huggingface.co/spaces/drew/halo-weather-compression)
 
 ## Acknowledgment
 

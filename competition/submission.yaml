@@ -249,3 +249,5 @@ extra:
   public_model_revision: "65b6cdec938b1fb9fd8faf915160f2e6e69d7502"
   public_dataset_revision: "08f1df189ce89d28ca599ff7a7d2bfdb8b0d6747"
   public_writeup_revision: "c3bb66c12596be9828b4fe8018c2568ee87b3e5f"
+  public_cold_replays: "Four anonymous invocations on original Halo and the published candidate started with empty model caches. The paired CPU option and the single-model evaluator reproduced 1,080 byte-exact reconstructions in total. Individual wall times include downloads in competition/weather/evidence/reproduction/public-download/cold-checkouts.json."
+  public_training_replay: "An empty-cache run trained all 71,462 public weather rows for 1,118 optimizer updates. The byte-identical checkpoint scored 203,593 encoded bytes on the 180 forecasts. Full measurements are in competition/weather/evidence/reproduction/public-download/native-training.json."

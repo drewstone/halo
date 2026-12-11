@@ -38,11 +38,20 @@ The official image already provides its dependencies. The working directory may 
 
 ## Paired story-domain check
 
+From either Halo checkout, set `HALO_WEATHER_RELEASE` to the unpacked release directory.
+
+```sh
+bash "$HALO_WEATHER_RELEASE/reproduce.sh" --retention
+```
+
+This command uses six CPU workers for the forecast frames and the visible CUDA device for both checkpoints' story losses. It reads both checkpoints and scorers from the release and downloads the pinned TinyStories validation file anonymously. For a disconnected run, append `--validation-url file:///absolute/path/to/validation.parquet` to use a byte-identical local copy. The JSON output includes each bulletin's frame and digest, both token losses and the reported devices. Set `SEED` to 17, 42 or 83 to replay an individual registered run. Running the script without arguments keeps the three-worker offline forecast comparison.
+
 The optional `run_retention_command.py` generator emits one command for both the lossless comparison and the preregistered TinyStories retention test. The forecast encoder and decoder use the CPU. The 100-story check runs both full checkpoints on CUDA by default and records the actual GPU, compute capability, runtime, checkpoint SHA-256 and number of target tokens. The command fails if that device is unavailable. Specify `--device cpu` for an explicitly labeled CPU comparison.
 
 ```sh
 python3 run_retention_command.py --url "$SCORER_URL" --sha256 "$SCORER_SHA" \
-  --story-url "$STORY_CODE_URL" --model "$TRAINED_AT_COMMIT" --compare-with "$BASE_AT_COMMIT"
+  --story-url "$STORY_CODE_URL" --model "$TRAINED_AT_COMMIT" --compare-with "$BASE_AT_COMMIT" \
+  --workers 6 --device cuda
 ```
 
 Host the unmodified `competition/weather/story_loss.py` at the pinned dataset path `judge/story_loss.py`, SHA-256 `7d6f434231465de5adf54fc9e5e9d86e8b8779e822cc7ef2f20f9bdc52166406`. The optional command retrieves TinyStories validation directly from revision `f54c09fd23315a6f9c86f9dc80f725de7d8f9c64` and verifies its SHA-256. A local byte-identical file is accepted with `--validation-url`. The dataset contains no redistributed story text. [Pinned TinyStories source](https://huggingface.co/datasets/roneneldan/TinyStories/tree/f54c09fd23315a6f9c86f9dc80f725de7d8f9c64/data)

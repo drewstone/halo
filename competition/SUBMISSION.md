@@ -1,6 +1,6 @@
 # Lossless delivery of weather forecast revisions
 
-**Track** `ft-hf` · **Model** `MehTheHedgehog/TinyQwen3-1.8M-Base` · **Public branch** [ft-hf-weather-entry](https://github.com/drewstone/halo/tree/ft-hf-weather-entry).
+**Track** `ft-hf` · **Model** `MehTheHedgehog/TinyQwen3-1.8M-Base` · **Public branch** [ft-hf-weather-entry](https://github.com/drewstone/halo/tree/ft-hf-weather-entry) · [Post on X](https://x.com/zknark/status/2131293263974088864).
 
 A National Weather Service subscriber often has the previous forecast. Our sender copies unchanged passages and range-codes new text with a weather-trained 1.8M-parameter model. Both ends condition on text the subscriber has already reconstructed. The recipient recovers the exact original, including whitespace. With the weights fixed, the encoder measured 566,363 candidate bytes when it joined the inserts and 516,263 when it conditioned each insert on the preceding reconstructed text. [Candidate lengths](weather/evidence/updates/candidate-sizes.json)
 
